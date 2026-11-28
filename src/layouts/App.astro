@@ -1,0 +1,40 @@
+---
+import '../ui/app/globals.css';
+import '@fontsource/geist/latin-400.css';
+import '@fontsource/geist/latin-500.css';
+import '@fontsource/geist/latin-600.css';
+---
+<!doctype html>
+<html lang="en" class="h-full antialiased" style="--font-geist-sans: Geist; --font-geist-mono: ui-monospace">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Simplehuman by Ceisium</title>
+  </head>
+  <body class="min-h-full">
+    <slot />
+    <!-- If the app cannot start, say so instead of showing a blank page. -->
+    <script is:inline>
+      (function () {
+        // Only the mail pages render #app; other pages are fine without it.
+        if (!/^\/(mail|preview)$/.test(location.pathname)) return;
+        var shown = false;
+        function show(message) {
+          if (shown || document.querySelector("#app")) return;
+          shown = true;
+          var box = document.createElement("div");
+          box.setAttribute("role", "alert");
+          box.style.cssText = "max-width:520px;margin:15vh auto;padding:24px;font:14px/1.5 system-ui,sans-serif;color:#3a2f28";
+          box.innerHTML = "<h1 style='font-size:18px;margin:0 0 8px'>Simplehuman could not start</h1><p style='margin:0 0 12px;color:#7a6a60'></p><button style='padding:8px 14px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer'>Reload</button>";
+          box.querySelector("p").textContent = message || "Reload the page. If this keeps happening, clear this site's data and try again.";
+          box.querySelector("button").onclick = function () { location.reload(); };
+          document.body.appendChild(box);
+        }
+        window.addEventListener("error", function (e) { setTimeout(function () { show(e.message); }, 1500); });
+        window.addEventListener("unhandledrejection", function (e) { setTimeout(function () { show(String((e.reason && e.reason.message) || e.reason)); }, 1500); });
+        setTimeout(function () { show(""); }, 15000);
+      })();
+    </script>
+  </body>
+</html>

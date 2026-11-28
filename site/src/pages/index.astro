@@ -1,0 +1,230 @@
+---
+// The project site. Plain HTML: no client framework.
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simplehuman — a keyboard-first Gmail client you host yourself</title>
+  <meta name="description" content="Simplehuman is a fast, keyboard-first Gmail client. Host it on your own Cloudflare account in about 20 minutes. Your mail goes only between Google, your browser and your account.">
+  <meta name="theme-color" content="#f8f5f2">
+  <meta property="og:title" content="Simplehuman">
+  <meta property="og:description" content="A fast, keyboard-first Gmail client you host yourself.">
+  <meta property="og:image" content="/screens/inbox.webp">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/geist-pixel-square.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/geist-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script is:inline>
+    try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-dots" aria-hidden="true"></div>
+    <div class="container header-row">
+      <a class="brand" href="/"><img src="/logo.png" alt="" width="28" height="28"><span>Simplehuman</span></a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#self-host">Self-host</a>
+          <a href="#privacy">Privacy</a>
+          <a href="https://github.com/Ceisium/simplehuman-oss">GitHub</a>
+        </nav>
+        <button class="button icon-button" type="button" id="theme" aria-label="Switch theme">
+          <svg class="theme-light-icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0Zm72 88a64 64 0 1 1-64-64 64.07 64.07 0 0 1 64 64Zm-16 0a48 48 0 1 0-48 48 48.05 48.05 0 0 0 48-48ZM58.34 69.66a8 8 0 0 0 11.32-11.32l-16-16a8 8 0 0 0-11.32 11.32Zm0 116.68-16 16a8 8 0 0 0 11.32 11.32l16-16a8 8 0 0 0-11.32-11.32ZM192 72a8 8 0 0 0 5.66-2.34l16-16a8 8 0 0 0-11.32-11.32l-16 16A8 8 0 0 0 192 72Zm5.66 114.34a8 8 0 0 0-11.32 11.32l16 16a8 8 0 0 0 11.32-11.32ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8Zm80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8Zm112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16Z"/></svg>
+          <svg class="theme-dark-icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M233.54 142.23a8 8 0 0 0-8-2 88.08 88.08 0 0 1-109.8-109.8 8 8 0 0 0-10-10 104.84 104.84 0 0 0-52.91 37A104 104 0 0 0 136 224a103.09 103.09 0 0 0 62.52-20.88 104.84 104.84 0 0 0 37-52.91 8 8 0 0 0-1.98-7.98Zm-44.64 48.11A88 88 0 0 1 65.66 67.11a89 89 0 0 1 31.4-26A106 106 0 0 0 96 56a104.11 104.11 0 0 0 104 104 106 106 0 0 0 14.92-1.06 89 89 0 0 1-26.02 31.4Z"/></svg>
+        </button>
+        <a class="button button-primary header-cta" href="#self-host">Host your own
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="m221.66 133.66-72 72a8 8 0 0 1-11.32-11.32L196.69 136H40a8 8 0 0 1 0-16h156.69l-58.35-58.34a8 8 0 0 1 11.32-11.32l72 72a8 8 0 0 1 0 11.32Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">A fast, keyboard-first Gmail client you host yourself<span class="mark">*</span></h1>
+      <div class="definition">
+        <p><strong>*Self-hosted</strong> <em>(adjective)</em></p>
+        <p>It runs on your own Cloudflare account. Your mail goes only between Google, your browser and you.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#self-host">Host your own
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="m221.66 133.66-72 72a8 8 0 0 1-11.32-11.32L196.69 136H40a8 8 0 0 1 0-16h156.69l-58.35-58.34a8 8 0 0 1 11.32-11.32l72 72a8 8 0 0 1 0 11.32Z"/></svg>
+        </a>
+        <a class="button button-secondary" href="https://github.com/Ceisium/simplehuman-oss">
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208.31 75.68A59.78 59.78 0 0 0 202.93 28a8 8 0 0 0-6.93-4 59.75 59.75 0 0 0-48 24h-24a59.75 59.75 0 0 0-48-24 8 8 0 0 0-6.93 4 59.78 59.78 0 0 0-5.38 47.68A58.14 58.14 0 0 0 56 104v8a56.06 56.06 0 0 0 48.44 55.47A39.8 39.8 0 0 0 96 192v8H72a24 24 0 0 1-24-24 40 40 0 0 0-40-40 8 8 0 0 0 0 16 24 24 0 0 1 24 24 40 40 0 0 0 40 40h24v16a8 8 0 0 0 16 0v-40a24 24 0 0 1 48 0v40a8 8 0 0 0 16 0v-40a39.8 39.8 0 0 0-8.44-24.53A56.06 56.06 0 0 0 216 112v-8a58.14 58.14 0 0 0-7.69-28.32ZM200 112a40 40 0 0 1-40 40h-48a40 40 0 0 1-40-40v-8a41.74 41.74 0 0 1 6.9-22.48 8 8 0 0 0 1.1-7.69 43.81 43.81 0 0 1 .79-33.58 43.88 43.88 0 0 1 32.32 20.06 8 8 0 0 0 6.71 3.69h32.35a8 8 0 0 0 6.74-3.69 43.87 43.87 0 0 1 32.32-20.06 43.81 43.81 0 0 1 .77 33.58 8.09 8.09 0 0 0 1 7.65 41.72 41.72 0 0 1 7 22.52Z"/></svg>
+          View on GitHub
+        </a>
+      </div>
+    </section>
+
+    <div class="pixel-field" aria-hidden="true"><svg id="pixels" viewBox="0 0 1260 396" preserveAspectRatio="xMidYMid slice"></svg></div>
+
+    <section class="container section first" id="features" aria-labelledby="inbox-heading">
+      <h2 id="inbox-heading">Your inbox, one key at a time. <span class="muted">Move with <kbd>J</kbd> and <kbd>K</kbd>. Archive with <kbd>E</kbd>. Reply with <kbd>R</kbd>. Every action has a key, and <kbd>⌘</kbd> <kbd>K</kbd> finds the rest.</span></h2>
+      <div class="frame lead-gap">
+        <img class="shot-light" src="/screens/inbox.webp" alt="The Simplehuman inbox with a list of conversations, grouped by day." width="2880" height="1800">
+        <img class="shot-dark" src="/screens/inbox-dark.webp" alt="The Simplehuman inbox in the dark theme." width="2880" height="1800" loading="lazy">
+      </div>
+    </section>
+
+    <section class="container section" aria-labelledby="daily-heading">
+      <h2 id="daily-heading">Everything you do every day. <span class="muted">Read, write, plan and come back later. No AI, no tracking pixels, no feed of promotions.</span></h2>
+      <div class="grid lead-gap">
+        <div class="feature">
+          <div class="frame">
+            <img class="shot-light" src="/screens/reader.webp" alt="A conversation open in the reader, with the sender details at the side." width="2880" height="1800" loading="lazy">
+            <img class="shot-dark" src="/screens/reader-dark.webp" alt="A conversation open in the reader, dark theme." width="2880" height="1800" loading="lazy">
+          </div>
+          <h3>A calm reader</h3>
+          <p>Long threads open at the newest message. Quoted history folds away. Email HTML is cleaned and shown in a sandbox.</p>
+        </div>
+        <div class="feature">
+          <div class="frame">
+            <img class="shot-light" src="/screens/compose.webp" alt="The composer with To, Cc, Bcc, subject and a formatting bar." width="2880" height="1800" loading="lazy">
+            <img class="shot-dark" src="/screens/compose-dark.webp" alt="The composer with To, Cc, Bcc, subject and a formatting bar. Dark theme." width="2880" height="1800" loading="lazy">
+          </div>
+          <h3>A composer that keeps up</h3>
+          <p>Drafts save as you type. Undo Send, Send Later, snippets and reminders. Rich text when you want it.</p>
+        </div>
+        <div class="feature">
+          <div class="frame">
+            <img class="shot-light" src="/screens/commands.webp" alt="The command menu listing Compose, Search, Mark as Done and other actions with their keys." width="2880" height="1800" loading="lazy">
+            <img class="shot-dark" src="/screens/commands-dark.webp" alt="The command menu listing Compose, Search, Mark as Done and other actions with their keys. Dark theme." width="2880" height="1800" loading="lazy">
+          </div>
+          <h3>One menu for every command</h3>
+          <p>Press <kbd>⌘</kbd> <kbd>K</kbd> to search every action. Each one shows its key, so you learn as you go.</p>
+        </div>
+        <div class="feature">
+          <div class="frame">
+            <img class="shot-light" src="/screens/calendar.webp" alt="The week view of the calendar next to the inbox." width="2880" height="1800" loading="lazy">
+            <img class="shot-dark" src="/screens/calendar-dark.webp" alt="The week view of the calendar next to the inbox. Dark theme." width="2880" height="1800" loading="lazy">
+          </div>
+          <h3>Calendar beside your mail</h3>
+          <p>Optional Google Calendar with day and week views, events and booking links. Press <kbd>0</kbd> to open it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" aria-labelledby="more-heading">
+      <h2 id="more-heading">Small things that add up. <span class="muted">Built for people who live in their inbox.</span></h2>
+      <ul class="list lead-gap">
+        <li><strong>Many Gmail accounts</strong><span>Connect work and personal Gmail. Switch with one key.</span></li>
+        <li><strong>Runs while you are away</strong><span>Scheduled sends, snoozes and reminders run on Cloudflare, with your browser closed.</span></li>
+        <li><strong>Split inbox</strong><span>Important, Calendar and Other by default. Make your own splits with Gmail search.</span></li>
+        <li><strong>Labels, stars, mute</strong><span>Every Gmail label works. Changes go straight to Gmail.</span></li>
+        <li><strong>Snippets and signatures</strong><span>Save text you type often. Insert it with <kbd>⌘</kbd> <kbd>;</kbd>.</span></li>
+        <li><strong>Light, dark and small screens</strong><span>The layout works on a phone, too.</span></li>
+      </ul>
+    </section>
+
+    <section class="container section" id="self-host" aria-labelledby="host-heading">
+      <h2 id="host-heading">Set up in about 20 minutes. <span class="muted">You need a Cloudflare account and a Google Cloud project. Use the button, run one command, or ask Claude Code or Codex to do it for you.</span></h2>
+      <div class="deploy lead-gap">
+        <a class="button button-primary" href="https://deploy.workers.cloudflare.com/?url=https://github.com/Ceisium/simplehuman-oss">Deploy to Cloudflare</a>
+        <p>No terminal. Cloudflare copies the code to your GitHub account and deploys it. The app stays locked until you turn on Cloudflare Access, then shows the values for your Google OAuth client. A weekly check brings each new version to your copy.</p>
+      </div>
+      <div class="setup lead-gap">
+        <div class="panel">
+          <h3>Do it yourself</h3>
+          <p>Use Node.js 24.</p>
+          <pre class="code"><button class="button button-secondary copy" type="button" data-copy="setup-commands">Copy</button><code id="setup-commands">git clone https://github.com/Ceisium/simplehuman-oss.git
+cd simplehuman-oss
+npm ci
+npx cf login
+npm run setup</code></pre>
+          <ol class="steps">
+            <li><strong>Setup asks</strong> for your app address and the Google accounts that may sign in.</li>
+            <li><strong>It shows</strong> the exact values to put in your Google OAuth client.</li>
+            <li><strong>It creates</strong> the database and file storage, then deploys the app.</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>Let your agent do it</h3>
+          <p>Paste this into Claude Code, Codex or another coding agent.</p>
+          <pre class="code wrap"><button class="button button-secondary copy" type="button" data-copy="agent-prompt">Copy</button><code id="agent-prompt">Set up Simplehuman for me from https://github.com/Ceisium/simplehuman-oss. Follow AGENTS.md. Ask me for anything you need.</code></pre>
+          <ol class="steps">
+            <li><strong>The agent</strong> runs the Cloudflare steps and makes the keys.</li>
+            <li><strong>With browser access,</strong> it can also click through Google Cloud for you. You approve the sign-ins.</li>
+            <li><strong>You sign in</strong> and see your inbox.</li>
+          </ol>
+        </div>
+      </div>
+      <p class="note">Full guide: <a href="https://github.com/Ceisium/simplehuman-oss/blob/main/docs/self-hosting.md">docs/self-hosting.md</a>. The Workers Free plan should be enough for one person.</p>
+    </section>
+
+    <section class="container section" id="privacy" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Your mail stays yours. <span class="muted">There is no Simplehuman server. You run the whole app, so nobody else can read your mail.</span></h2>
+      <ul class="list lead-gap">
+        <li><strong>Your Cloudflare account</strong><span>The app, its database and your uploaded files live in your account.</span></li>
+        <li><strong>Your Google client</strong><span>You make the OAuth client, so you control the access and can remove it at any time.</span></li>
+        <li><strong>Encrypted grants</strong><span>Google tokens are encrypted before they are saved. The browser never sees them.</span></li>
+        <li><strong>No copy of your mailbox</strong><span>Message bodies are read from Gmail when you open them.</span></li>
+        <li><strong>Only the people you approve</strong><span>Sign-in is limited to the emails you list. Add Cloudflare Access for a second lock.</span></li>
+        <li><strong>Open code</strong><span>Read every line on GitHub before you run it.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Simplehuman, made by <a href="https://ceisium.com">Ceisium</a>.</span>
+      <nav aria-label="Footer">
+        <a href="https://github.com/Ceisium/simplehuman-oss">GitHub</a>
+        <a href="https://github.com/Ceisium/simplehuman-oss/blob/main/docs/self-hosting.md">Self-hosting guide</a>
+        <a href="https://github.com/Ceisium/simplehuman-oss/blob/main/SECURITY.md">Security</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script is:inline>
+    // Theme toggle. The choice stays in this browser only.
+    document.getElementById('theme').addEventListener('click', () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      root.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+    });
+
+    // Copy buttons.
+    document.querySelectorAll('[data-copy]').forEach((button) => button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(document.getElementById(button.dataset.copy).textContent);
+        button.textContent = 'Copied';
+        setTimeout(() => (button.textContent = 'Copy'), 1500);
+      } catch {}
+    }));
+
+    // Pixel field: a seeded silhouette of squares, like ceisium.com.
+    (() => {
+      const svg = document.getElementById('pixels');
+      let state = crypto.getRandomValues(new Uint32Array(1))[0];
+      const random = () => ((state = (Math.imul(1664525, state) + 1013904223) >>> 0) / 4294967296);
+      const phase = random() * Math.PI * 2;
+      const ns = 'http://www.w3.org/2000/svg';
+      for (let column = 0; column < 70; column++) {
+        const wave = Math.sin(column * 0.17 + phase);
+        const top = -1 + wave + random() * 3, bottom = 17 + wave * 1.5 + random() * 4, gap = random() < 0.09;
+        for (let row = 0; row < 22; row++) {
+          const middle = (top + bottom) / 2;
+          const profile = Math.max(0, 1 - Math.abs(row - middle) / ((bottom - top) / 2));
+          const density = row >= top && row <= bottom ? 0.18 + profile * 0.78 : 0;
+          const fragment = (row > bottom && random() > 0.91) || (row < top && random() > 0.74);
+          if (random() > density * (gap ? 0.18 : 0.95) && !fragment) continue;
+          const rect = document.createElementNS(ns, 'rect');
+          rect.setAttribute('x', column * 18); rect.setAttribute('y', row * 18);
+          rect.setAttribute('width', 12); rect.setAttribute('height', 12); rect.setAttribute('fill', 'currentColor');
+          rect.setAttribute('opacity', Math.min(0.7, 0.1 + density * 0.32 + random() * 0.15 + (random() > 0.96 ? 0.15 : 0)).toFixed(3));
+          svg.appendChild(rect);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

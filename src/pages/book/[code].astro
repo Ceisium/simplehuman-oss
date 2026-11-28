@@ -1,0 +1,8 @@
+---
+import {env} from 'cloudflare:workers';
+import App from '../../layouts/App.astro';
+import {PublicBooking} from '../../ui/mail/public-booking';
+import {sessionFor} from '../../backend/http.mjs';
+if(!await sessionFor(env,Astro.request)) return Astro.redirect('/');
+---
+<App><PublicBooking code={Astro.params.code || ''} client:only="react" /></App>

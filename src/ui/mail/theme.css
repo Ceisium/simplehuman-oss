@@ -1,0 +1,70 @@
+/* Ceisium theme from apps/web/src/styles/global.css. Layout stays in styles.css. */
+:root {
+  --ceisium-background: oklch(0.978 0.006 60);
+  --ceisium-foreground: oklch(0.2161 0.0061 56.0434);
+  --ceisium-card: oklch(0.99 0.003 70);
+  --ceisium-primary: oklch(0.5026 0.0955 46.008);
+  --ceisium-primary-foreground: oklch(0.9848 0.0013 106.4233);
+  --ceisium-muted-foreground: oklch(0.5534 0.0116 58.0708);
+  --ceisium-accent: oklch(0.9404 0.0323 61.4241);
+  --ceisium-border: oklch(0.9232 0.0026 48.7171);
+  --ceisium-sidebar: oklch(0.97 0.006 60);
+  --ceisium-destructive: oklch(0.6368 0.2078 25.3313);
+}
+[data-theme="dark"] {
+  --ceisium-background: oklch(0.1648 0.0096 42.9675);
+  --ceisium-foreground: oklch(0.9629 0.0042 56.3745);
+  --ceisium-card: oklch(0.2067 0.0105 39.2828);
+  --ceisium-primary: oklch(0.5026 0.0955 46.008);
+  --ceisium-primary-foreground: oklch(0.9848 0.0013 106.4233);
+  --ceisium-muted-foreground: oklch(0.7161 0.0091 56.259);
+  --ceisium-accent: oklch(0.3319 0.0469 45.5805);
+  --ceisium-border: oklch(0.2594 0.0186 40.9283);
+  --ceisium-sidebar: oklch(0.1447 0.0076 35.752);
+  --ceisium-destructive: oklch(0.3958 0.1331 25.723);
+}
+
+:root,
+[data-theme="dark"] {
+  --bg: var(--ceisium-background);
+  --wash: var(--ceisium-sidebar);
+  --text: var(--ceisium-foreground);
+  --secondary: var(--ceisium-muted-foreground);
+  --muted: color-mix(
+    in oklch,
+    var(--ceisium-muted-foreground) 70%,
+    var(--ceisium-background)
+  );
+  --line: var(--ceisium-border);
+  --accent: var(--ceisium-primary);
+  --selected: var(--ceisium-accent);
+  --blue: var(--ceisium-primary);
+  --shadow: 0 3px 15px
+    color-mix(in oklch, var(--ceisium-foreground) 10%, transparent);
+  font-family: var(--font-geist-sans), Geist, ui-sans-serif, sans-serif;
+}
+.message-row.selected {
+  border-left-color: var(--accent);
+}
+.unread-dot.on {
+  background: var(--accent);
+}
+.row-meta .ph-star {
+  color: var(--accent);
+}
+.email-card,
+.compose-card {
+  border-left-color: var(--accent);
+}
+.avatar,
+.contact-avatar {
+  background: var(--selected);
+  color: var(--accent);
+}
+.primary:hover,
+.send-button:hover {
+  background: color-mix(in oklch, var(--accent) 85%, var(--text));
+}
+.pill {
+  color: var(--accent);
+}

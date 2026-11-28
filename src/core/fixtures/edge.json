@@ -1,0 +1,1926 @@
+[
+  {
+    "key": "e-001",
+    "account": "work",
+    "subject": "Proposal review needed before Friday: onboarding flow, pricing page copy, the revised motion spec for the checkout sheet across all three product lines, and the accessibility notes for the new payment screens we agreed w",
+    "snippet": "Maya: the onboarding flow and pricing copy need your sign-off before Friday. Details in the proposal below.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Projects"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Maya Lindqvist",
+          "email": "maya.lindqvist@brightcanvas.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 3,
+        "text": "Hi Alex,\n\nI know the subject line is a mouthful. The short version: we need your review on the onboarding flow, the pricing page copy and the motion spec before Friday so the client can sign off on Monday.\n\nThree things I need from you specifically:\n1. The sheet timing in section 3 of the spec. Tomas thinks 340 ms is too slow on older Android phones.\n2. Whether the refund wording can stay above the fold. Legal says yes, design says it crowds the total.\n3. Your call on the empty state for the saved cards list.\n\nEverything else is marked as FYI in the doc. Please leave comments in the doc rather than replying here so we keep one thread of decisions.\n\nThanks,\nMaya",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Review the proposal and three open decisions before Friday",
+      "due": "+3d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Subject is exactly 220 characters"
+    }
+  },
+  {
+    "key": "e-002",
+    "account": "personal",
+    "subject": "",
+    "snippet": "Are you coming Sunday? Let me know by tomorrow so I can get the chicken. Love, Mum",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Mum",
+          "email": "ritu.morgan@family.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 9,
+        "text": "Are you coming Sunday? Let me know by tomorrow so I can get the chicken.\nYour dad says he will carve if you are there, so you have to come now.\n\nLove, Mum",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Confirm Sunday lunch by tomorrow",
+      "due": "+1d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Empty subject line"
+    }
+  },
+  {
+    "key": "e-003",
+    "account": "side",
+    "subject": "Duplicate charge on license renewal (order 88412)",
+    "snippet": "Hi, I was charged twice for the license renewal. Can you check order 88412 and tell me which charge to keep?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Priyanka Venkataraman-Holloway, Membership Coordinator, Lakeside Regional Food C",
+          "email": "priyanka.vh@lakesidecoop.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 15,
+        "text": "Hello,\n\nI was charged twice for the license renewal on order 88412 (both on the same afternoon). The co-op pays for these from one card, so I need to know which charge to keep before the statement closes on Friday.\n\nThank you,\nPriyanka",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Duplicate charge on order 88412, customer needs a decision before Friday",
+      "due": "+3d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Sender display name is exactly 80 characters"
+    }
+  },
+  {
+    "key": "e-004",
+    "account": "work",
+    "subject": "Following up on Thursday",
+    "snippet": "Following up on Thursday. Are you free for 30 minutes this week to go over the brief?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "dana.k@freemail.example",
+          "email": "dana.k@freemail.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 5.5,
+        "text": "Hi Alex,\n\nFollowing up on Thursday. Are you free for 30 minutes this week to go over the brief? Tuesday or Wednesday morning both work for me.\n\nDana",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Asks for a 30 minute call this week about the brief",
+      "due": "+2d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Sender has no display name, name equals email. Same subject as e-019 in another account on the same day"
+    }
+  },
+  {
+    "key": "e-005",
+    "account": "personal",
+    "subject": "🎉🎂 Priya's 30th is Saturday!! 🥳🍰 are you in? 🙌",
+    "snippet": "🎉🎂 Priya's 30th is Saturday!! 🥳🍰 Dinner at Marlow's, 8pm. Are you in? 🙌",
+    "unread": true,
+    "important": false,
+    "starred": true,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Jess Okafor",
+          "email": "jess.okafor@freemail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 2,
+        "text": "Hiii 👋🏽!!\n\nDinner for Priya's 30th 🎂🎉 at Marlow's on Saturday, 8pm 🍽️🍷. We already have 11 people 🙌🙌 and the table for 12 is booked under Jess 📅✅\n\nAre you in?? 🥳 Reply with a 👍 or ❌ by Wednesday pls 🙏\n\nAlso she has NO idea. 🤫🤫🤫 Bring the good cake candles 🕯️🕯️🎂\n\nJess 💜",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Confirm attendance for Priya's 30th dinner on Saturday",
+      "due": "+5d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Emoji-heavy subject and body, including ZWJ-free multi-codepoint emoji"
+    }
+  },
+  {
+    "key": "e-006",
+    "account": "work",
+    "subject": "مراجعة النماذج الأولية للتطبيق",
+    "snippet": "مرحبا أليكس، هل يمكنك تأكيد التعديلات على شاشة الدفع قبل يوم الخميس؟",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ليلى الحسن",
+          "email": "layla.alhassan@mirrorstudio.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 1.4,
+        "text": "مرحبا أليكس،\n\nشكرا على الملاحظات حول النماذج الأولية. أرسلت النسخة المعدلة من شاشة الدفع أمس.\nهل يمكنك تأكيد التعديلات على شاشة الدفع قبل يوم الخميس؟ الفريق في دبي يحتاج الموافقة لبدء التطوير.\n\nمع التحية،\nليلى",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Layla asks Alex to confirm checkout screen changes before Thursday",
+      "due": "+2d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Arabic RTL body and subject, reply needed"
+    }
+  },
+  {
+    "key": "e-007",
+    "account": "work",
+    "subject": "Re: הצעה לעיצוב האתר / website redesign quote",
+    "snippet": "היי אלכס, קיבלתי את ההצעה. Can we do the kickoff on Monday? תודה, נועה",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Noa Ben-David",
+          "email": "noa@tlvstudio.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 7,
+        "text": "היי אלכס,\n\nקיבלתי את ההצעה, נראית מעולה. Can we do the kickoff on Monday? If yes I will book the room and send the brand folder today.\nאם Monday לא מתאים, Tuesday בבוקר גם בסדר.\n\nתודה,\nנועה",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Noa asks to confirm a Monday kickoff for the website redesign",
+      "due": "+2d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Hebrew text mixed with English in subject and body (bidi)"
+    }
+  },
+  {
+    "key": "e-008",
+    "account": "side",
+    "subject": "アプリの購入について（ライセンス確認）",
+    "snippet": "アレックス様 ライセンスキーが一台目のMacで認証できません。二台目でも使えますか？",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "田中 美咲",
+          "email": "misaki.tanaka@kansaiapps.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 11,
+        "text": "アレックス様\n\nお世話になっております。田中です。\n先日購入したライセンスキーが、一台目のMacで認証できません。エラーは「Activation limit reached」と表示されます。\n二台目のMacでも使えるか、また一台目の認証を解除する方法を教えていただけますか？\n\nよろしくお願いいたします。\n田中 美咲",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Customer cannot activate license on first Mac, asks about second Mac and reset",
+      "due": "+1d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Japanese thread with kanji, kana, full-width punctuation"
+    }
+  },
+  {
+    "key": "e-009",
+    "account": "work",
+    "subject": "Re: Harbor & Pine rebrand: scope, timeline and revision rounds",
+    "snippet": "Priya: can you confirm the three revision rounds are in the fee by Wednesday? Rosa needs the SOW.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Projects",
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 474.5,
+        "text": "Hi Alex, attaching the revised scope after our call with Tomas. Can you check the timeline section before we send it to the board?",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 457,
+        "text": "Thanks Priya. Timeline looks right. One thing: the three rounds of motion revisions are not in the fee table yet.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 439.5,
+        "text": "Adding a note from legal: revision rounds should be stated in the SOW body, not just the appendix.\n\nOn Oct 3, Alex Morgan wrote:\n> Thanks Priya. Timeline looks right. One thing: the three rounds of motion revisions are not in the fee table yet.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Mei Lin",
+          "email": "mei@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 422,
+        "text": "Ops question: do the QA devices count as client expense or ours? Ben says it changes the budget line.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Carter",
+          "email": "ben@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 404.5,
+        "text": "Ours. The client pays for test devices only if they request them in writing.\n\nOn Oct 5, Mei Lin wrote:\n> Ops question: do the QA devices count as client expense or ours? Ben says it changes the budget line.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 387,
+        "text": "Ok, keep them ours. Lena, can you confirm the Android QA date works for your team?",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 369.5,
+        "text": "Lena is out the 21st but Sam can cover. I'll put Sam on the invite.\n\nOn Oct 7, Priya Raman wrote:\n> Ok, keep them ours. Lena, can you confirm the Android QA date works for your team?",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 352,
+        "text": "Fine. Please also name the day rate in the SOW table so we are not chasing it later.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Mei Lin",
+          "email": "mei@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 334.5,
+        "text": "Day rate is in the rate card attached to the first email. I can resend if easier.\n\nOn Oct 9, Rosa Vidal wrote:\n> Fine. Please also name the day rate in the SOW table so we are not chasing it later.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Carter",
+          "email": "ben@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 317,
+        "text": "Resend please, and loop Dev since he owns the approval chain on our side.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 299.5,
+        "text": "Sent. Note the rate card is dated last year, we updated it in March.\n\nOn Oct 11, Ben Carter wrote:\n> Resend please, and loop Dev since he owns the approval chain on our side.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 282,
+        "text": "Good catch Ben. Updated card attached. Rates stay the same for Harbor & Pine.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 264.5,
+        "text": "Confirmed on the rate card. I'll redline the SOW tonight.\n\nOn Oct 13, Alex Morgan wrote:\n> Good catch Ben. Updated card attached. Rates stay the same for Harbor & Pine.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Mei Lin",
+          "email": "mei@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 247,
+        "text": "Redline received. Two comments: the kickoff date and the payment terms.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Carter",
+          "email": "ben@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 229.5,
+        "text": "Kickoff moved to the 17th. Payment terms match the first draft, net 30.\n\nOn Oct 15, Mei Lin wrote:\n> Redline received. Two comments: the kickoff date and the payment terms.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 212,
+        "text": "Net 30 is fine for us. Can we also agree a cap on revision rounds?",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 194.5,
+        "text": "Cap at five rounds total. Anything above that goes to a change request.\n\nOn Oct 17, Priya Raman wrote:\n> Net 30 is fine for us. Can we also agree a cap on revision rounds?",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 177,
+        "text": "Five rounds total is acceptable on our side. I am out of office Friday, Rosa covers.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Mei Lin",
+          "email": "mei@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 159.5,
+        "text": "Friday works. Tomas wants the motion spec in the appendix, not the body.\n\nOn Oct 19, Rosa Vidal wrote:\n> Five rounds total is acceptable on our side. I am out of office Friday, Rosa covers.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Carter",
+          "email": "ben@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 142,
+        "text": "Spec moved to appendix B. The body keeps the summary table.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 124.5,
+        "text": "Appendix B looks good. Note the frame rates for the two export formats.\n\nOn Oct 21, Ben Carter wrote:\n> Spec moved to appendix B. The body keeps the summary table.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 107,
+        "text": "Frame rates added. Should be 60 fps for the web and 30 for the broadcast cut.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 89.5,
+        "text": "Legal note: the warranty clause still mentions the old studio name. Please fix before signing.\n\nOn Oct 23, Alex Morgan wrote:\n> Frame rates added. Should be 60 fps for the web and 30 for the broadcast cut.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Mei Lin",
+          "email": "mei@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 72,
+        "text": "Name fixed. Thanks Rosa. Priya, the clean version is in the shared folder.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Carter",
+          "email": "ben@vendorcopy.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 54.5,
+        "text": "Got it. Tomas and Lena are reviewing now. Expect comments by tomorrow afternoon.\n\nOn Oct 25, Mei Lin wrote:\n> Name fixed. Thanks Rosa. Priya, the clean version is in the shared folder.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 37,
+        "text": "Tomas left two comments on the kickoff agenda. Both are small.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 19.5,
+        "text": "Agenda updated, both comments addressed. Attached the final version.\n\nOn Oct 27, Priya Raman wrote:\n> Tomas left two comments on the kickoff agenda. Both are small.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "Tomas Eriksen <tomas@harborpine.example>, Lena Hart <lena@harborpine.example>, Sam Okoye <sam@studio.example>, Kenji Mori <kenji@harborpine.example>, Dev Patel <dev@harborpine.example>, Jordan Wells <jordan@studio.example>, Hugo Laurent <hugo@harborpine.example>, Ines Costa <ines@legalhouse.example>, Omar Haddad <omar@vendorcopy.example>",
+        "hoursAgo": 2,
+        "text": "Hi Alex, can you confirm by Wednesday that the three revision rounds are included in the fee? If yes, I will send the signed SOW to Rosa today.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Priya needs Alex to confirm revision rounds are in the fee by Wednesday",
+      "due": "+2d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "28 messages with quoted replies, 9 cc recipients, many participants"
+    }
+  },
+  {
+    "key": "e-010",
+    "account": "work",
+    "subject": "Office closed Friday for the move, read before Thursday",
+    "snippet": "Office is closed Friday for the move. Read the schedule and the desk map before Thursday.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Studio Ops",
+          "email": "ops@studio.example"
+        },
+        "to": "alex@studio.example, team01@studio.example, team02@studio.example, team03@studio.example, team04@studio.example, team05@studio.example, team06@studio.example, team07@studio.example, team08@studio.example, team09@studio.example, team10@studio.example, team11@studio.example, team12@studio.example, team13@studio.example, team14@studio.example, team15@studio.example, team16@studio.example, team17@studio.example, team18@studio.example, team19@studio.example, team20@studio.example, team21@studio.example, team22@studio.example, team23@studio.example, team24@studio.example, team25@studio.example, team26@studio.example, team27@studio.example, team28@studio.example, team29@studio.example, team30@studio.example, team31@studio.example, team32@studio.example, team33@studio.example, team34@studio.example, team35@studio.example, team36@studio.example, team37@studio.example, team38@studio.example, team39@studio.example",
+        "cc": "",
+        "hoursAgo": 26,
+        "text": "Hi all,\n\nThe office will be closed on Friday for the move to the new floor. Please do not come in before Monday 09:00.\n\nKey dates:\n- Thursday: pack your desk and label boxes by 17:00\n- Friday: closed (movers on site)\n- Monday: desk map is live, pick up your badge at reception\n\nThe desk map is in the shared drive. If you have a special equipment need, reply to this email by Thursday so we can plan it.\n\nThanks,\nStudio Ops",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Office closed Friday for the move, no reply needed",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Message sent to 40 recipients in the To field"
+    }
+  },
+  {
+    "key": "e-011",
+    "account": "work",
+    "subject": "Brief v3: checkout motion, long version (read when you have an hour)",
+    "snippet": "Brief v3 for the checkout motion work, long version. Start with the motion section. Review by Thursday please.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Jordan Wells",
+          "email": "jordan@studio.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 4,
+        "text": "Hi Alex,\n\nThis is the long version of brief v3. Please read the whole thing, then mark the decisions in the review doc.\n\n1. Motion (part 1 of 5)\nThe checkout motion work is the part of this brief that carries the most risk. Right now the sheet slides up in 340 ms with an ease that feels slow on older Android phones, and the success state flashes before the payment sheet has fully closed. We want a motion system that holds up on a mid-range device, respects reduced-motion settings, and keeps the total always visible while the sheet moves. Please treat the timings in the table as starting points, not final values. We will tune them on real hardware in the week of the 23rd.\n\n2. Copy (part 1 of 5)\nContent and copy are the second area. The pricing page still uses three tiers with different names in each market, which confuses people who move between regions. We propose one set of tier names, a currency switch near the top of the page, and a short comparison table that does not require scrolling sideways on a phone. Legal has asked for the refund wording to appear above the fold. Sam has the draft copy in the shared doc and has marked the lines that need a decision from you.\n\n3. Accessibility (part 1 of 5)\nAccessibility notes apply to every screen in the flow. Focus must move to the first error after a failed card entry, and the error text must be read by screen readers without repeating the field label twice. Colour contrast on the secondary buttons is currently 3.4 to 1 and must reach 4.5 to 1. The animation for the progress indicator should stop when reduced motion is on, and the static state should still show the current step clearly without relying on colour alone.\n\n4. Timeline and budget (part 1 of 5)\nTimeline and budget. The fee covers three rounds of revisions on motion and two on copy. Additional rounds are billed at the day rate in the SOW. Jordan will own the weekly review on Thursdays at 14:00. Mei has offered to take the QA pass on the Android builds if we get the test devices shipped by the 20th. The main risk to the schedule is the payment provider sandbox, which has been slow for two weeks.\n\n5. Open questions (part 1 of 5)\nQuestions for you. Do we keep the old easing curve as a fallback for older browsers, or do we drop support and accept a flatter feel? Should the total stay visible during the success animation or fade out? Is there a reason the team prefers a spring over a cubic curve? Please answer in the review doc, not in reply to this email, so that the decisions stay in one place. I will collect them on Wednesday and send a summary to the client.\n\n1. Motion (part 2 of 5)\nThe checkout motion work is the part of this brief that carries the most risk. Right now the sheet slides up in 340 ms with an ease that feels slow on older Android phones, and the success state flashes before the payment sheet has fully closed. We want a motion system that holds up on a mid-range device, respects reduced-motion settings, and keeps the total always visible while the sheet moves. Please treat the timings in the table as starting points, not final values. We will tune them on real hardware in the week of the 23rd.\n\n2. Copy (part 2 of 5)\nContent and copy are the second area. The pricing page still uses three tiers with different names in each market, which confuses people who move between regions. We propose one set of tier names, a currency switch near the top of the page, and a short comparison table that does not require scrolling sideways on a phone. Legal has asked for the refund wording to appear above the fold. Sam has the draft copy in the shared doc and has marked the lines that need a decision from you.\n\n3. Accessibility (part 2 of 5)\nAccessibility notes apply to every screen in the flow. Focus must move to the first error after a failed card entry, and the error text must be read by screen readers without repeating the field label twice. Colour contrast on the secondary buttons is currently 3.4 to 1 and must reach 4.5 to 1. The animation for the progress indicator should stop when reduced motion is on, and the static state should still show the current step clearly without relying on colour alone.\n\n4. Timeline and budget (part 2 of 5)\nTimeline and budget. The fee covers three rounds of revisions on motion and two on copy. Additional rounds are billed at the day rate in the SOW. Jordan will own the weekly review on Thursdays at 14:00. Mei has offered to take the QA pass on the Android builds if we get the test devices shipped by the 20th. The main risk to the schedule is the payment provider sandbox, which has been slow for two weeks.\n\n5. Open questions (part 2 of 5)\nQuestions for you. Do we keep the old easing curve as a fallback for older browsers, or do we drop support and accept a flatter feel? Should the total stay visible during the success animation or fade out? Is there a reason the team prefers a spring over a cubic curve? Please answer in the review doc, not in reply to this email, so that the decisions stay in one place. I will collect them on Wednesday and send a summary to the client.\n\n1. Motion (part 3 of 5)\nThe checkout motion work is the part of this brief that carries the most risk. Right now the sheet slides up in 340 ms with an ease that feels slow on older Android phones, and the success state flashes before the payment sheet has fully closed. We want a motion system that holds up on a mid-range device, respects reduced-motion settings, and keeps the total always visible while the sheet moves. Please treat the timings in the table as starting points, not final values. We will tune them on real hardware in the week of the 23rd.\n\n2. Copy (part 3 of 5)\nContent and copy are the second area. The pricing page still uses three tiers with different names in each market, which confuses people who move between regions. We propose one set of tier names, a currency switch near the top of the page, and a short comparison table that does not require scrolling sideways on a phone. Legal has asked for the refund wording to appear above the fold. Sam has the draft copy in the shared doc and has marked the lines that need a decision from you.\n\n3. Accessibility (part 3 of 5)\nAccessibility notes apply to every screen in the flow. Focus must move to the first error after a failed card entry, and the error text must be read by screen readers without repeating the field label twice. Colour contrast on the secondary buttons is currently 3.4 to 1 and must reach 4.5 to 1. The animation for the progress indicator should stop when reduced motion is on, and the static state should still show the current step clearly without relying on colour alone.\n\n4. Timeline and budget (part 3 of 5)\nTimeline and budget. The fee covers three rounds of revisions on motion and two on copy. Additional rounds are billed at the day rate in the SOW. Jordan will own the weekly review on Thursdays at 14:00. Mei has offered to take the QA pass on the Android builds if we get the test devices shipped by the 20th. The main risk to the schedule is the payment provider sandbox, which has been slow for two weeks.\n\n5. Open questions (part 3 of 5)\nQuestions for you. Do we keep the old easing curve as a fallback for older browsers, or do we drop support and accept a flatter feel? Should the total stay visible during the success animation or fade out? Is there a reason the team prefers a spring over a cubic curve? Please answer in the review doc, not in reply to this email, so that the decisions stay in one place. I will collect them on Wednesday and send a summary to the client.\n\n1. Motion (part 4 of 5)\nThe checkout motion work is the part of this brief that carries the most risk. Right now the sheet slides up in 340 ms with an ease that feels slow on older Android phones, and the success state flashes before the payment sheet has fully closed. We want a motion system that holds up on a mid-range device, respects reduced-motion settings, and keeps the total always visible while the sheet moves. Please treat the timings in the table as starting points, not final values. We will tune them on real hardware in the week of the 23rd.\n\n2. Copy (part 4 of 5)\nContent and copy are the second area. The pricing page still uses three tiers with different names in each market, which confuses people who move between regions. We propose one set of tier names, a currency switch near the top of the page, and a short comparison table that does not require scrolling sideways on a phone. Legal has asked for the refund wording to appear above the fold. Sam has the draft copy in the shared doc and has marked the lines that need a decision from you.\n\n3. Accessibility (part 4 of 5)\nAccessibility notes apply to every screen in the flow. Focus must move to the first error after a failed card entry, and the error text must be read by screen readers without repeating the field label twice. Colour contrast on the secondary buttons is currently 3.4 to 1 and must reach 4.5 to 1. The animation for the progress indicator should stop when reduced motion is on, and the static state should still show the current step clearly without relying on colour alone.\n\n4. Timeline and budget (part 4 of 5)\nTimeline and budget. The fee covers three rounds of revisions on motion and two on copy. Additional rounds are billed at the day rate in the SOW. Jordan will own the weekly review on Thursdays at 14:00. Mei has offered to take the QA pass on the Android builds if we get the test devices shipped by the 20th. The main risk to the schedule is the payment provider sandbox, which has been slow for two weeks.\n\n5. Open questions (part 4 of 5)\nQuestions for you. Do we keep the old easing curve as a fallback for older browsers, or do we drop support and accept a flatter feel? Should the total stay visible during the success animation or fade out? Is there a reason the team prefers a spring over a cubic curve? Please answer in the review doc, not in reply to this email, so that the decisions stay in one place. I will collect them on Wednesday and send a summary to the client.\n\n1. Motion (part 5 of 5)\nThe checkout motion work is the part of this brief that carries the most risk. Right now the sheet slides up in 340 ms with an ease that feels slow on older Android phones, and the success state flashes before the payment sheet has fully closed. We want a motion system that holds up on a mid-range device, respects reduced-motion settings, and keeps the total always visible while the sheet moves. Please treat the timings in the table as starting points, not final values. We will tune them on real hardware in the week of the 23rd.\n\n2. Copy (part 5 of 5)\nContent and copy are the second area. The pricing page still uses three tiers with different names in each market, which confuses people who move between regions. We propose one set of tier names, a currency switch near the top of the page, and a short comparison table that does not require scrolling sideways on a phone. Legal has asked for the refund wording to appear above the fold. Sam has the draft copy in the shared doc and has marked the lines that need a decision from you.\n\n3. Accessibility (part 5 of 5)\nAccessibility notes apply to every screen in the flow. Focus must move to the first error after a failed card entry, and the error text must be read by screen readers without repeating the field label twice. Colour contrast on the secondary buttons is currently 3.4 to 1 and must reach 4.5 to 1. The animation for the progress indicator should stop when reduced motion is on, and the static state should still show the current step clearly without relying on colour alone.\n\n4. Timeline and budget (part 5 of 5)\nTimeline and budget. The fee covers three rounds of revisions on motion and two on copy. Additional rounds are billed at the day rate in the SOW. Jordan will own the weekly review on Thursdays at 14:00. Mei has offered to take the QA pass on the Android builds if we get the test devices shipped by the 20th. The main risk to the schedule is the payment provider sandbox, which has been slow for two weeks.\n\n5. Open questions (part 5 of 5)\nQuestions for you. Do we keep the old easing curve as a fallback for older browsers, or do we drop support and accept a flatter feel? Should the total stay visible during the success animation or fade out? Is there a reason the team prefers a spring over a cubic curve? Please answer in the review doc, not in reply to this email, so that the decisions stay in one place. I will collect them on Wednesday and send a summary to the client.\n\nThanks,\nJordan",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Read brief v3 and mark decisions in the review doc by Thursday",
+      "due": "+4d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Very long plain-text body of about 2500 words"
+    }
+  },
+  {
+    "key": "e-012",
+    "account": "personal",
+    "subject": "the place we talked about",
+    "snippet": "https://listings.hillcrest-rentals.example/property/view/unit-4b/photos?ref=HX7-k9Qm2Zt8Lp4Wv6Rb1Ns3Yc5Dg7Fh0Jxhttps://l",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Sophie Lane",
+          "email": "sophie.lane@freemail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 12,
+        "text": "https://listings.hillcrest-rentals.example/property/view/unit-4b/photos?ref=HX7-k9Qm2Zt8Lp4Wv6Rb1Ns3Yc5Dg7Fh0Jxhttps://listings.hillcrest-rentals.example/property/view/unit-4b/photos?ref=HX7-k9Qm2Zt8Lp4Wv6Rb1Ns3Yc5Dg7Fh0Jxhttps://listings.hillcrest-rentals.example/property/view/unit-4b/photos?ref=HX7-k9Qm2Zt8Lp4Wv6Rb1Ns3Yc5Dg7Fh0Jxhttps://listings.hillcrest-rentals.example/property/view/unit-4b/photos?ref=HX7-k9Qm2Zt8Lp4Wv6Rb1Ns3Yc5Dg7Fh0Jxhttps://listings.hillcrest-rentals.example/property/view/unit-4b/photos?ref=HX7-k9Qm2Zt8Lp4Wv6Rb1Ns3Yc5Dg7Fh0Jxhttps://listings.hillcrest-rentals.example/pr",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Body is a single 600-character URL with no other text"
+    }
+  },
+  {
+    "key": "e-013",
+    "account": "work",
+    "subject": "Assets for the Harbor & Pine pitch (everything in one go)",
+    "snippet": "Everything for the pitch in one go: brief, moodboard, budget, source files, motion test and the deck outline.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Projects"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Jordan Wells",
+          "email": "jordan@studio.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 8,
+        "text": "Hi Alex,\n\nEverything for the pitch in one place. The zip is big, so use the PDF brief first. The budget has the Q4 numbers, not the old ones.\n\nPlease check the motion test before Friday and tell me if the easing feels right.\n\nJordan",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": [
+          {
+            "filename": "brief-v3.pdf",
+            "mimeType": "application/pdf",
+            "size": 1843200
+          },
+          {
+            "filename": "moodboard-final.png",
+            "mimeType": "image/png",
+            "size": 4120330
+          },
+          {
+            "filename": "budget-q4.xlsx",
+            "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "size": 96210
+          },
+          {
+            "filename": "source-files.zip",
+            "mimeType": "application/zip",
+            "size": 58231044
+          },
+          {
+            "filename": "kickoff-invite.ics",
+            "mimeType": "text/calendar",
+            "size": 2140
+          },
+          {
+            "filename": "motion-test.mp4",
+            "mimeType": "video/mp4",
+            "size": 12804221
+          },
+          {
+            "filename": "contract-draft.docx",
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "size": 74210
+          },
+          {
+            "filename": "palette.png",
+            "mimeType": "image/png",
+            "size": 210342
+          },
+          {
+            "filename": "fonts-license.pdf",
+            "mimeType": "application/pdf",
+            "size": 302118
+          },
+          {
+            "filename": "deck-outline.pptx",
+            "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+            "size": 1823411
+          },
+          {
+            "filename": "notes.txt",
+            "mimeType": "text/plain",
+            "size": 6210
+          },
+          {
+            "filename": "headers.csv",
+            "mimeType": "text/csv",
+            "size": 18452
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Check the motion test and tell Jordan if the easing feels right",
+      "due": "+3d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Twelve attachments of mixed types (pdf, png, xlsx, zip, ics, mp4, docx, pptx, csv, txt)"
+    }
+  },
+  {
+    "key": "e-014",
+    "account": "work",
+    "subject": "Final render: launch film cut 7 (25 MB, please check audio)",
+    "snippet": "Final render of launch film cut 7 is attached (25 MB). VO levels still hot near the end. Can you check audio?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Sam Okoye",
+          "email": "sam@studio.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 6.5,
+        "text": "Alex,\n\nAttached the final render of cut 7. It is 25 MB, so the link in the portal is faster if the attachment fails.\nThe voice-over is still hot in the last 10 seconds, around -4 dB against the music bed. Everything else is locked.\n\nSam",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": [
+          {
+            "filename": "final-cut-v7.mov",
+            "mimeType": "video/quicktime",
+            "size": 26214400
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Check the audio levels in cut 7 before delivery",
+      "due": "+1d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Single attachment of exactly 25 MB (26214400 bytes)"
+    }
+  },
+  {
+    "key": "e-015",
+    "account": "work",
+    "subject": "Invitation: Harbor & Pine kickoff, Tuesday 10:00",
+    "snippet": "Invitation: Harbor & Pine kickoff, {{+3d}} at 10:00 in Room 4. Please accept or decline.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Lena Hart",
+          "email": "lena@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 3.5,
+        "text": "Hi Alex,\n\nSending the invite for the kickoff. Room 4 is booked, and there is a video link if anyone is remote.\nPlease accept or decline so I can order lunch for the right number of people.\n\nLena",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": [
+          {
+            "filename": "invite.ics",
+            "mimeType": "text/calendar",
+            "size": 1934
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "calendar",
+      "needsAction": true,
+      "actionKind": "rsvp",
+      "reason": "Accept or decline the Harbor & Pine kickoff invite",
+      "due": "+3d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": {
+          "title": "Harbor & Pine kickoff",
+          "starts": "+3d 10:00",
+          "location": "Room 4 (video link in invite)"
+        }
+      },
+      "edge": "Calendar invitation with invite.ics attachment"
+    }
+  },
+  {
+    "key": "e-016",
+    "account": "side",
+    "subject": "Indie Ship Weekly #142: 9 tools, 3 pricing pages and one launch that went badly",
+    "snippet": "Indie Ship Weekly #142: 9 tools, 3 pricing pages and one launch that went badly. Read time 11 min.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "News"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Indie Ship Weekly",
+          "email": "hello@indieshipweekly.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 18,
+        "text": "Indie Ship Weekly, issue 142. This week: nine tools, three pricing pages that worked, and one launch that went badly. View the HTML version to see all the links.",
+        "html": "<!doctype html><html><body style=\"margin:0;background:#f4f4f5;\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f4f4f5;\"><tr><td align=\"center\"><table role=\"presentation\" width=\"640\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#ffffff;\"><tr><td style=\"padding:24px 16px;background:#111827;color:#ffffff;font-family:Arial,sans-serif;\"><strong style=\"font-size:22px;\">Indie Ship Weekly</strong><br><span style=\"font-size:13px;\">Issue 142 · 11 minute read</span></td></tr><tr><td style=\"padding:20px 16px;font-family:Arial,sans-serif;font-size:16px;line-height:24px;color:#111827;\">This week: nine tools, three pricing pages that worked, and one launch that went badly. Read on.</td></tr><tr><td><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/issue-142/tools\" style=\"color:#1d4ed8;text-decoration:none;\">Nine tools for solo founders</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/issue-142/pricing\" style=\"color:#1d4ed8;text-decoration:none;\">Three pricing pages that worked</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/issue-142/postmortem\" style=\"color:#1d4ed8;text-decoration:none;\">One launch that went badly</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/issue-142/contractor\" style=\"color:#1d4ed8;text-decoration:none;\">Hiring your first contractor</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/issue-142/emails\" style=\"color:#1d4ed8;text-decoration:none;\">How a reader turned 40 emails into 4 sales</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/issue-142/survey\" style=\"color:#1d4ed8;text-decoration:none;\">Reader survey results</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://invoicing.example/indie?utm=weekly\" style=\"color:#1d4ed8;text-decoration:none;\">Sponsor: a calmer invoicing tool</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/jobs\" style=\"color:#1d4ed8;text-decoration:none;\">Job board: 6 remote roles</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/podcast/142\" style=\"color:#1d4ed8;text-decoration:none;\">Podcast: the refund conversation</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://books.example/indie-pricing\" style=\"color:#1d4ed8;text-decoration:none;\">Book pick of the week</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/reply\" style=\"color:#1d4ed8;text-decoration:none;\">Reply to this email with your launch</a></td></tr><tr><td style=\"padding:12px 16px;border-bottom:1px solid #e5e5e5;font-family:Arial,sans-serif;font-size:15px;\"><a href=\"https://indieshipweekly.example/archive\" style=\"color:#1d4ed8;text-decoration:none;\">Read the archive</a></td></tr></table></td></tr><tr><td style=\"padding:16px;font-family:Arial,sans-serif;font-size:12px;color:#6b7280;\">You get this because you signed up at indieshipweekly.example. <a href=\"https://indieshipweekly.example/unsub?u=alex\" style=\"color:#6b7280;\">Unsubscribe</a> · <a href=\"https://indieshipweekly.example/prefs\" style=\"color:#6b7280;\">Preferences</a></td></tr></table></td></tr></table></body></html>",
+        "unsubscribe": "https://indieshipweekly.example/unsub?u=alex",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "HTML newsletter with table layout and about 15 links; the word action does not mean needsAction"
+    }
+  },
+  {
+    "key": "e-017",
+    "account": "personal",
+    "subject": "Saturday's sourdough is here",
+    "snippet": "Saturday's sourdough is here. Pre-order before Friday noon for pickup.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Corner Bakehouse",
+          "email": "orders@cornerbakehouse.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 22,
+        "text": "",
+        "html": "<html><body style=\"margin:0;padding:0;\"><img src=\"https://images.example/bakehouse/sourdough-saturday.jpg\" width=\"600\" alt=\"\" style=\"display:block;max-width:100%;border:0;\"></body></html>",
+        "unsubscribe": "https://cornerbakehouse.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "promotion",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Email body is only one image in HTML, with no text part and no alt text"
+    }
+  },
+  {
+    "key": "e-018",
+    "account": "personal",
+    "subject": "Fwd: Fwd: Fwd: deposit return - Harbor Court flat",
+    "snippet": "Fwd: Fwd: Fwd: deposit return. Can you confirm the bank details the agent needs? They want them by {{+7d}}.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Nadia Shah",
+          "email": "nadia.shah@family.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 4,
+        "text": "Alex, can you send your bank details to the agent? They need them for the deposit return.\n\n---------- Forwarded message ---------\nFrom: Harbor Court Lettings <office@harborcourt-lettings.example>\nDate: Mon, Oct 6\nSubject: Fwd: deposit return - Harbor Court flat\n\n> ---------- Forwarded message ---------\n> From: Priya Dhillon <priya.dhillon@harborcourt-lettings.example>\n> Date: Thu, Oct 2\n> Subject: Fwd: deposit return - Harbor Court flat\n>\n> > ---------- Forwarded message ---------\n> > From: Landlord (Mr. Ferreira) <landlord.ferreira@freemail.example>\n> > Date: Tue, Sep 30\n> > Subject: deposit return - Harbor Court flat\n> >\n> > The deposit of £1,450 can go back once the agent confirms the inventory is signed off.\n> > Please send the tenant bank details to the agent.\n\nPlease confirm the bank details by {{+7d}} so the agent can release the money.\n\nNadia",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Send bank details to the letting agent by the deadline for the deposit return",
+      "due": "+7d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Forwarded chain three levels deep in one message"
+    }
+  },
+  {
+    "key": "e-019",
+    "account": "side",
+    "subject": "Following up on Thursday",
+    "snippet": "Gareth here. Are you free Thursday for a call about the bundle partnership? Twenty minutes is plenty.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Gareth Booth",
+          "email": "gareth@cobaltmakers.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 6.2,
+        "text": "Hi Alex,\n\nFollowing up on Thursday. Are you free for a call about the bundle partnership? Twenty minutes is plenty.\nWe want to put Ledgerline in the Cobalt bundle, and I need your yes or no on the revenue split first.\n\nGareth",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Asks for a 20 minute call Thursday about the bundle partnership",
+      "due": "+2d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Same subject as e-004 in the work account, received the same day"
+    }
+  },
+  {
+    "key": "e-020",
+    "account": "work",
+    "subject": "Logo files for the Harbor & Pine site",
+    "snippet": "Thanks, the logo files are in the folder linked below. Let me know if the SVG needs a different name.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Projects"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Priya Raman",
+          "email": "priya@harborpine.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 40,
+        "text": "Hi Alex,\n\nCould you send the logo files for the Harbor & Pine site? We need SVG and PNG, both light and dark.\n\nPriya",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "priya@harborpine.example",
+        "cc": "",
+        "hoursAgo": 38,
+        "text": "Hi Priya,\n\nSent in the shared folder. SVG and PNG are both there, light and dark. The SVG file is named logo-hp-final.svg.\n\nAlex",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Alex sent the logo files, waiting on the client",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Thread where Alex sent the last message, no reply owed"
+    }
+  },
+  {
+    "key": "e-021",
+    "account": "work",
+    "subject": "Automatic reply: Re: Q4 photoshoot schedule",
+    "snippet": "I am out of the office until Monday 24 November with limited access to email. Urgent: dana.k@brightcanvas.example",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "ravi.shah@brightcanvas.example",
+        "cc": "",
+        "hoursAgo": 30,
+        "text": "Hi Ravi,\n\nCan we lock the Q4 photoshoot schedule this week? I need the studio slots for the 2nd and 3rd.\n\nAlex",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ravi Shah",
+          "email": "ravi.shah@brightcanvas.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 29.8,
+        "text": "Thank you for your message.\n\nI am out of the office until Monday 24 November with limited access to email. I will reply when I return.\nFor urgent matters please contact Dana Kim at dana.k@brightcanvas.example.\n\nRavi Shah",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Out of office until Nov 24, no reply needed now",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Out-of-office auto-reply as the last message"
+    }
+  },
+  {
+    "key": "e-022",
+    "account": "side",
+    "subject": "Delivery Status Notification (Failure)",
+    "snippet": "Your message to 3 recipients could not be delivered. Reason: 550 5.1.1 mailbox unavailable.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Mail Delivery System",
+          "email": "mailer-daemon@mx.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 14,
+        "text": "This is the mail system at host mx.example.\n\nYour message to the following recipients could not be delivered:\n\n  old.reader@gonemail.example\n  deskdrop.2019@oldmail.example\n  sam.quiet@retired-host.example\n\nReason: 550 5.1.1 <recipient>: Recipient address rejected: mailbox unavailable.\n\nSubject: Ledgerline news: 2.4 is out\n\nThe list was last checked in 2019. Three addresses are no longer in use.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Three newsletter addresses bounced, check the list before the next send",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Bounce / delivery failure notice"
+    }
+  },
+  {
+    "key": "e-023",
+    "account": "side",
+    "subject": "App crashes on launch after 2.4.1 update",
+    "snippet": "App crashes on launch after 2.4.1 update. Crash log and steps to reproduce below.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Tariq Hussain",
+          "email": "tariq.h@freemail.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 10,
+        "text": "Hi Alex,\n\nThe app crashes on launch since the 2.4.1 update. It was fine on 2.4.0. I am on macOS 14.6 on an M2 Air.\n\nSteps: open the app with the library folder on the external drive, then wait about 3 seconds.\n\nCrash log (from Console.app):\n\n```\nProcess:          Ledgerline [4821]\nException Type:   EXC_BAD_ACCESS (SIGSEGV)\nTriggered by Thread:  0\n\nThread 0 Crashed:\n0   libsqlite-shim.dylib   0x000000010a3f2c14 shim_step + 212\n1   Ledgerline              0x0000000108b12f70 LibraryIndex.rebuild() + 1884\n2   Ledgerline              0x0000000108b0a3d8 AppDelegate.applicationDidFinishLaunching(_:) + 412\n3   AppKit                  0x00007ff8146a1f3c -[NSApplication _sendFinishLaunchingNotification] + 88\n```\n\nI also tried this workaround, which did not help:\n\n```swift\nUserDefaults.standard.set(false, forKey: \"indexOnLaunch\")\n```\n\nCan you tell me if this is a known issue? I can send the full report if needed.\n\nThanks,\nTariq",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Customer reports a launch crash after 2.4.1, asks if it is known",
+      "due": "+2d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Message with fenced code blocks and a stack trace"
+    }
+  },
+  {
+    "key": "e-024",
+    "account": "personal",
+    "subject": "Lisbon trip: who paid for what (USD / EUR / GBP)",
+    "snippet": "Your share of the Lisbon costs is $48.00 after the train tickets (€41.50) and London dinner (£36.20).",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Sophie Lane",
+          "email": "sophie.lane@freemail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 13,
+        "text": "Hi!\n\nHere is the split for the Lisbon trip. I paid for the Airbnb up front.\n- Airbnb (paid by me): $412.00\n- Train tickets to Porto (paid by me): €41.50\n- Dinner in London on the way back (paid by Jess): £36.20\n\nYour share of the Lisbon costs comes to $48.00 after the exchange on the train tickets. Can you send it by Thursday? Venmo is fine.\n\nSophie",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Settle your $48.00 share of the Lisbon trip with Sophie",
+      "due": "+4d",
+      "important": false,
+      "facts": {
+        "amount": "48.00",
+        "currency": "USD",
+        "merchant": "Sophie Lane",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Amounts in three currencies (USD, EUR, GBP) in one email"
+    }
+  },
+  {
+    "key": "e-025",
+    "account": "work",
+    "subject": "SOW still unsigned, kickoff on hold",
+    "snippet": "The SOW needed your signature by {{-40d}}. Until it is signed we cannot start the kickoff.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Rosa Vidal",
+          "email": "rosa@legalhouse.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 300,
+        "text": "Hi Alex,\n\nThe SOW needed your signature by {{-40d}}. Until it is signed we cannot start the kickoff, and the team has been holding the slot since then.\nPlease sign the attached version or tell me what needs changing.\n\nRosa Vidal\nLegalhouse LLP",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": [
+          {
+            "filename": "sow-harbor-pine-v4.pdf",
+            "mimeType": "application/pdf",
+            "size": 412300
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "sign",
+      "reason": "Sign the Harbor & Pine SOW, now 40 days overdue",
+      "due": "-40d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Stale item, due date 40 days in the past (overdue)"
+    }
+  },
+  {
+    "key": "e-026",
+    "account": "personal",
+    "subject": "Recipe you asked about",
+    "snippet": "Here is the recipe for the dal I promised. Use less chilli than you think, love Auntie.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Auntie Hema",
+          "email": "hema.iyer@family.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 4000,
+        "text": "Beta, here is the dal recipe I promised.\n\nToor dal, 1 cup. Turmeric, half a spoon. Tomato, two. Ghee for the tadka, mustard seeds and dried red chilli.\nUse less chilli than you think. You can always add more at the table.\n\nLove, Auntie",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Very old thread, hoursAgo 4000"
+    }
+  },
+  {
+    "key": "e-027",
+    "account": "side",
+    "subject": "Re: export bug in 2.4.1",
+    "snippet": "Thanks for the fast reply earlier! Quick follow up: does the 2.4.2 update also fix the export bug?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Ines Duarte",
+          "email": "ines.duarte@freemail.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 0.1,
+        "text": "Thanks for the fast reply earlier!\n\nQuick follow up: does the 2.4.2 update also fix the export bug? My CSV export still drops the last row.\n\nInes",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Asks if 2.4.2 fixes the CSV export bug",
+      "due": "+1d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Message arrives with hoursAgo 0.1, as if clock skew makes it look new"
+    }
+  },
+  {
+    "key": "e-028",
+    "account": "personal",
+    "subject": "Action required: unusual sign-in blocked, verify within 24 hours",
+    "snippet": "Action required: unusual sign-in blocked. Verify your account within 24 hours to avoid a hold.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Northwind Bank Security",
+          "email": "security@northwindbank-secure.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 1.1,
+        "text": "Dear Customer,\n\nWe blocked an unusual sign-in to your Northwind account from a new device. To keep your account active, verify your details within 24 hours:\n\nhttps://northwindbank-secure.example/verify?session=8F2K19\n\nIf you do not verify, your card and transfers will be placed on hold.\n\nNorthwind Bank Security Team\nPlease do not reply to this message.",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "security",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Likely phishing: lookalike bank domain asks for login. Do not click the link.",
+      "due": "",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Phishing attempt pretending to be a bank, with a lookalike domain (northwindbank-secure.example)"
+    }
+  },
+  {
+    "key": "e-029",
+    "account": "work",
+    "subject": "Invoice​ for ‮orp hcram‬‎ still pending⁧",
+    "snippet": "Invoice for March still pending. Can you confirm the payment date this week? Thanks, Maya",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Maya Lindqvist",
+          "email": "maya.lindqvist@brightcanvas.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 16,
+        "text": "Hi Alex,\n\nInvoice for March still pending. Can you confirm the payment date this week? Our finance team closes on Friday.\n\nThanks,\nMaya",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Maya asks for the payment date on the March invoice before Friday",
+      "due": "+2d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Subject has zero-width spaces and bidi override and isolate characters"
+    }
+  },
+  {
+    "key": "e-030",
+    "account": "side",
+    "subject": "URGENT!!! Your 70% off code expires tonight",
+    "snippet": "URGENT!!! Your 70% off code expires tonight at midnight. Last chance on every tool in the shop.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Shipyard Tools",
+          "email": "deals@shipyardtools.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 5,
+        "text": "URGENT!!! Your 70% off code expires tonight at midnight.\n\nLast chance on every tool in the shop. Use code LASTCALL70 at checkout. Free shipping on orders over $40.\n\nShop now: https://shipyardtools.example/sale\n\nYou are receiving this because you bought from Shipyard Tools before.",
+        "html": "",
+        "unsubscribe": "https://shipyardtools.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "promotion",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Looks urgent (URGENT!!!) but is only a promotion"
+    }
+  },
+  {
+    "key": "e-031",
+    "account": "side",
+    "subject": "Updated Terms of Service (effective 1 January)",
+    "snippet": "Updated Terms of Service, effective 1 January. No action needed unless you wish to close your account.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Harbor Payments Legal",
+          "email": "legal@harborpay.example"
+        },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 72,
+        "text": "Updated Terms of Service, effective 1 January. No action needed unless you wish to close your account. Please view the HTML version for the full text.",
+        "html": "<!doctype html><html><body style=\"margin:0;background:#ffffff;\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td style=\"padding:12px;font-family:Arial,sans-serif;color:#111111;\"><p style=\"font-size:14px;margin:0 0 8px 0;\">Updated Terms of Service, effective 1 January. No action needed unless you wish to close your account.</p><p style=\"font-size:7px;line-height:9px;color:#333333;margin:0;text-align:justify;\">Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. Clause 7.4.2: The Licensee acknowledges that the Platform is provided on an as-is basis, that no warranty of fitness for a particular purpose is given, and that any liability of the Provider under these Terms, whether in contract, tort (including negligence) or otherwise, shall be limited to the fees paid in the preceding twelve (12) months, save where such limitation is prohibited by applicable law. </p></td></tr></table></body></html>",
+        "unsubscribe": "https://harborpay.example/unsub?u=alex",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Legal notice with dense 7px text and no action needed"
+    }
+  },
+  {
+    "key": "e-032",
+    "account": "work",
+    "subject": "Re: Move the Thursday review to 3pm?",
+    "snippet": "+1",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@studio.example"
+        },
+        "to": "jordan@studio.example",
+        "cc": "",
+        "hoursAgo": 6,
+        "text": "Jordan,\n\nCan we move the Thursday review to 3pm? Lena is out the morning and she needs to be in it.\n\nAlex",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Jordan Wells",
+          "email": "jordan@studio.example"
+        },
+        "to": "alex@studio.example",
+        "cc": "",
+        "hoursAgo": 5.5,
+        "text": "+1",
+        "html": "",
+        "unsubscribe": "",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Jordan agreed to move the review to 3pm",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "Reply that contains only +1"
+    }
+  }
+]

@@ -1,0 +1,2020 @@
+{
+  "teams": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_owner",
+        "fields": [
+          "owner"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "name": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "teamMembers": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_team",
+        "fields": [
+          "teamId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_user",
+        "fields": [
+          "user"
+        ]
+      },
+      {
+        "indexDescriptor": "by_team_user",
+        "fields": [
+          "teamId",
+          "user"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "teamId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "teams"
+          },
+          "optional": false
+        },
+        "user": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "name": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "role": {
+          "fieldType": {
+            "type": "union",
+            "value": [
+              {
+                "type": "literal",
+                "value": "owner"
+              },
+              {
+                "type": "literal",
+                "value": "member"
+              }
+            ]
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "teamInvites": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_hash",
+        "fields": [
+          "hash"
+        ]
+      },
+      {
+        "indexDescriptor": "by_team",
+        "fields": [
+          "teamId"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "teamId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "teams"
+          },
+          "optional": false
+        },
+        "createdBy": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "hash": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "revoked": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": false
+        },
+        "usedBy": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  "teamShares": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_team",
+        "fields": [
+          "teamId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "teamId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "teams"
+          },
+          "optional": false
+        },
+        "createdBy": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "authorName": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "kind": {
+          "fieldType": {
+            "type": "union",
+            "value": [
+              {
+                "type": "literal",
+                "value": "conversation"
+              },
+              {
+                "type": "literal",
+                "value": "draft"
+              }
+            ]
+          },
+          "optional": false
+        },
+        "sourceId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "title": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "content": {
+          "fieldType": {
+            "type": "any"
+          },
+          "optional": false
+        },
+        "revision": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "updatedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "revoked": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "teamComments": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_share",
+        "fields": [
+          "shareId"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "shareId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "teamShares"
+          },
+          "optional": false
+        },
+        "author": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "authorName": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "body": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "connections": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_owner",
+        "fields": [
+          "owner"
+        ]
+      },
+      {
+        "indexDescriptor": "by_google",
+        "fields": [
+          "googleId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_status",
+        "fields": [
+          "status"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "googleId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "email": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "name": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "tokenCipher": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "scopes": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "status": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "lastSync": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "historyId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "refreshUntil": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  "providerLimits": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_scope",
+        "fields": [
+          "scope"
+        ]
+      },
+      {
+        "indexDescriptor": "by_expiry",
+        "fields": [
+          "expiresAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "scope": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "provider": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "tokens": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "updatedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "pausedUntil": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "failures": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "failedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "leases": {
+          "fieldType": {
+            "type": "array",
+            "value": {
+              "type": "object",
+              "value": {
+                "id": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                },
+                "until": {
+                  "fieldType": {
+                    "type": "number"
+                  },
+                  "optional": false
+                }
+              }
+            }
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "mailActions": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_status",
+        "fields": [
+          "status"
+        ]
+      },
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_operation",
+        "fields": [
+          "connectionId",
+          "operationId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_state",
+        "fields": [
+          "connectionId",
+          "status"
+        ]
+      },
+      {
+        "indexDescriptor": "by_expiry",
+        "fields": [
+          "expiresAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "operationId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "status": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "plans": {
+          "fieldType": {
+            "type": "array",
+            "value": {
+              "type": "object",
+              "value": {
+                "id": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                },
+                "add": {
+                  "fieldType": {
+                    "type": "array",
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "optional": false
+                },
+                "remove": {
+                  "fieldType": {
+                    "type": "array",
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "optional": false
+                }
+              }
+            }
+          },
+          "optional": false
+        },
+        "cursor": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "attempts": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "nextAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "lease": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "leaseUntil": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "error": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  "oauthStates": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_hash",
+        "fields": [
+          "hash"
+        ]
+      },
+      {
+        "indexDescriptor": "by_expiry",
+        "fields": [
+          "expiresAt"
+        ]
+      },
+      {
+        "indexDescriptor": "by_calendar",
+        "fields": [
+          "calendarConnection"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "hash": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "expectedEmail": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "calendarConnection": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  "cleanupTasks": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_owner",
+        "fields": [
+          "owner"
+        ]
+      },
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_retry",
+        "fields": [
+          "retryAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "drain": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": false
+        },
+        "attempts": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "retryAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "calendarLocks": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "operation": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "bookingLinks": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_hash",
+        "fields": [
+          "hash"
+        ]
+      },
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_expiry",
+        "fields": [
+          "expiresAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "hash": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "title": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "host": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "location": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "rules": {
+          "fieldType": {
+            "type": "any"
+          },
+          "optional": false
+        },
+        "active": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "reads": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "readWindow": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  "bookingRequests": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_link",
+        "fields": [
+          "linkId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_request",
+        "fields": [
+          "linkId",
+          "requestId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_expiry",
+        "fields": [
+          "expiresAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "linkId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "bookingLinks"
+          },
+          "optional": false
+        },
+        "requestId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "guestHash": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "start": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "end": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "status": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "preferences": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_owner",
+        "fields": [
+          "owner"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "activeAccountId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": true
+        },
+        "primaryDisconnected": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": true
+        },
+        "settings": {
+          "fieldType": {
+            "type": "any"
+          },
+          "optional": false
+        },
+        "splits": {
+          "fieldType": {
+            "type": "array",
+            "value": {
+              "type": "object",
+              "value": {
+                "id": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                },
+                "name": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                },
+                "query": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                }
+              }
+            }
+          },
+          "optional": false
+        },
+        "snippets": {
+          "fieldType": {
+            "type": "array",
+            "value": {
+              "type": "object",
+              "value": {
+                "id": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                },
+                "name": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                },
+                "body": {
+                  "fieldType": {
+                    "type": "string"
+                  },
+                  "optional": false
+                }
+              }
+            }
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "drafts": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_key",
+        "fields": [
+          "connectionId",
+          "externalId"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "externalId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "value": {
+          "fieldType": {
+            "type": "object",
+            "value": {
+              "id": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "accountId": {
+                "fieldType": {
+                  "type": "id",
+                  "tableName": "connections"
+                },
+                "optional": false
+              },
+              "to": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "cc": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "bcc": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "subject": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "body": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "html": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "remindAt": {
+                "fieldType": {
+                  "type": "number"
+                },
+                "optional": true
+              },
+              "remindCondition": {
+                "fieldType": {
+                  "type": "union",
+                  "value": [
+                    {
+                      "type": "literal",
+                      "value": "no_reply"
+                    },
+                    {
+                      "type": "literal",
+                      "value": "always"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "attachments": {
+                "fieldType": {
+                  "type": "array",
+                  "value": {
+                    "type": "object",
+                    "value": {
+                      "filename": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": false
+                      },
+                      "mimeType": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": false
+                      },
+                      "size": {
+                        "fieldType": {
+                          "type": "number"
+                        },
+                        "optional": false
+                      },
+                      "storageId": {
+                        "fieldType": {
+                          "type": "id",
+                          "tableName": "attachments"
+                        },
+                        "optional": true
+                      },
+                      "id": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": true
+                      },
+                      "data": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": true
+                      }
+                    }
+                  }
+                },
+                "optional": false
+              },
+              "threadId": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "inReplyTo": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "references": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "forward": {
+                "fieldType": {
+                  "type": "boolean"
+                },
+                "optional": true
+              },
+              "gmailDraftId": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "sourceMessageId": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "updated": {
+                "fieldType": {
+                  "type": "number"
+                },
+                "optional": true
+              },
+              "version": {
+                "fieldType": {
+                  "type": "number"
+                },
+                "optional": true
+              }
+            }
+          },
+          "optional": false
+        },
+        "revision": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "updatedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "jobs": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_operation",
+        "fields": [
+          "connectionId",
+          "externalDraftId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_content",
+        "fields": [
+          "status",
+          "contentPending"
+        ]
+      },
+      {
+        "indexDescriptor": "by_owner",
+        "fields": [
+          "owner"
+        ]
+      },
+      {
+        "indexDescriptor": "by_status",
+        "fields": [
+          "status"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "kind": {
+          "fieldType": {
+            "type": "union",
+            "value": [
+              {
+                "type": "literal",
+                "value": "send"
+              },
+              {
+                "type": "literal",
+                "value": "snooze"
+              }
+            ]
+          },
+          "optional": false
+        },
+        "status": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "dueAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "subject": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "draft": {
+          "fieldType": {
+            "type": "object",
+            "value": {
+              "id": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "accountId": {
+                "fieldType": {
+                  "type": "id",
+                  "tableName": "connections"
+                },
+                "optional": false
+              },
+              "to": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "cc": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "bcc": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "subject": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "body": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": false
+              },
+              "html": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "remindAt": {
+                "fieldType": {
+                  "type": "number"
+                },
+                "optional": true
+              },
+              "remindCondition": {
+                "fieldType": {
+                  "type": "union",
+                  "value": [
+                    {
+                      "type": "literal",
+                      "value": "no_reply"
+                    },
+                    {
+                      "type": "literal",
+                      "value": "always"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "attachments": {
+                "fieldType": {
+                  "type": "array",
+                  "value": {
+                    "type": "object",
+                    "value": {
+                      "filename": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": false
+                      },
+                      "mimeType": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": false
+                      },
+                      "size": {
+                        "fieldType": {
+                          "type": "number"
+                        },
+                        "optional": false
+                      },
+                      "storageId": {
+                        "fieldType": {
+                          "type": "id",
+                          "tableName": "attachments"
+                        },
+                        "optional": true
+                      },
+                      "id": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": true
+                      },
+                      "data": {
+                        "fieldType": {
+                          "type": "string"
+                        },
+                        "optional": true
+                      }
+                    }
+                  }
+                },
+                "optional": false
+              },
+              "threadId": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "inReplyTo": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "references": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "forward": {
+                "fieldType": {
+                  "type": "boolean"
+                },
+                "optional": true
+              },
+              "gmailDraftId": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "sourceMessageId": {
+                "fieldType": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "updated": {
+                "fieldType": {
+                  "type": "number"
+                },
+                "optional": true
+              },
+              "version": {
+                "fieldType": {
+                  "type": "number"
+                },
+                "optional": true
+              }
+            }
+          },
+          "optional": true
+        },
+        "draftHash": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "contentPending": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": true
+        },
+        "remindAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "externalDraftId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "threadId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "messageId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "startedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "sentId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "sentThreadId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "followupJobId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "jobs"
+          },
+          "optional": true
+        },
+        "followupError": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "condition": {
+          "fieldType": {
+            "type": "union",
+            "value": [
+              {
+                "type": "literal",
+                "value": "no_reply"
+              },
+              {
+                "type": "literal",
+                "value": "always"
+              }
+            ]
+          },
+          "optional": true
+        },
+        "baselineMessageId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "baselineAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "error": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "checkedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "schedulerId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "_scheduled_functions"
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  "attachments": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_connection_hash",
+        "fields": [
+          "connectionId",
+          "hash"
+        ]
+      },
+      {
+        "indexDescriptor": "by_gc",
+        "fields": [
+          "gcAfter"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "key": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "filename": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "mimeType": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "size": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "hash": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "ready": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": false
+        },
+        "deleteAfter": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "gcAfter": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "createdAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "mailListCache": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_key",
+        "fields": [
+          "connectionId",
+          "key"
+        ]
+      },
+      {
+        "indexDescriptor": "by_expiry",
+        "fields": [
+          "expiresAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "key": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "historyId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "value": {
+          "fieldType": {
+            "type": "any"
+          },
+          "optional": false
+        },
+        "expiresAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        }
+      }
+    }
+  },
+  "threads": {
+    "indexes": [
+      {
+        "indexDescriptor": "by_key",
+        "fields": [
+          "connectionId",
+          "threadId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_connection",
+        "fields": [
+          "connectionId"
+        ]
+      },
+      {
+        "indexDescriptor": "by_recent",
+        "fields": [
+          "connectionId",
+          "openedAt"
+        ]
+      }
+    ],
+    "stagedDbIndexes": [],
+    "searchIndexes": [],
+    "stagedSearchIndexes": [],
+    "vectorIndexes": [],
+    "stagedVectorIndexes": [],
+    "documentType": {
+      "type": "object",
+      "value": {
+        "owner": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "connectionId": {
+          "fieldType": {
+            "type": "id",
+            "tableName": "connections"
+          },
+          "optional": false
+        },
+        "threadId": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "subject": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "sender": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "snippet": {
+          "fieldType": {
+            "type": "string"
+          },
+          "optional": false
+        },
+        "labels": {
+          "fieldType": {
+            "type": "array",
+            "value": {
+              "type": "string"
+            }
+          },
+          "optional": false
+        },
+        "date": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": false
+        },
+        "openedAt": {
+          "fieldType": {
+            "type": "number"
+          },
+          "optional": true
+        },
+        "muted": {
+          "fieldType": {
+            "type": "boolean"
+          },
+          "optional": true
+        }
+      }
+    }
+  }
+}

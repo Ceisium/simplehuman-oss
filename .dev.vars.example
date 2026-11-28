@@ -1,0 +1,11 @@
+# Secrets for a copy made with the Deploy to Cloudflare button.
+# For local work, copy this file to .dev.vars and use test values only.
+#
+# The Google values come from an OAuth client that needs your app's address.
+# Keep "set-after-deploy" for now. After the first deploy, open your app:
+# it shows the exact values to use in Google Cloud and where to set them.
+ALLOWED_EMAILS=your-google-account@gmail.com
+BETTER_AUTH_SECRET=change-me
+MAIL_TOKEN_KEY=change-me
+GOOGLE_CLIENT_ID=set-after-deploy
+GOOGLE_CLIENT_SECRET=set-after-deploy

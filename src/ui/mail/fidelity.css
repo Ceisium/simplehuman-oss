@@ -1,0 +1,68 @@
+/* Desktop inbox geometry. Keep the compact layout and interaction model. */
+@media (min-width: 1151px) {
+  .navigation {
+    width: 30vw;
+    max-width: 460px;
+  }
+  .nav-account {
+    padding-left: 30px;
+  }
+  .nav-account small {
+    display: none;
+  }
+  .nav-compose {
+    display: none;
+  }
+  .navigation .nav-item {
+    min-height: 37px;
+  }
+  .navigation .nav-item > .ph {
+    visibility: hidden;
+  }
+  .nav-section {
+    margin-left: 30px;
+  }
+  .shell:has(#compose-form) .compose-sender {
+    display: none;
+  }
+  .shell:has(#compose-form) .thread-header {
+    min-height: 76px;
+  }
+  .shell:has(#compose-form) #compose-body {
+    height: 23vh;
+    min-height: 200px;
+  }
+  .shell:has(#compose-form) {
+    padding-bottom: 32px;
+  }
+  .shell:has(#compose-form) .compose-note {
+    position: fixed;
+    inset: auto 0 0;
+    height: 32px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: color-mix(in oklch, var(--accent) 10%, var(--bg));
+    font-size: 11px;
+  }
+  .shell:has(#compose-form) .compose-note > span {
+    display: inline;
+    margin: 0;
+  }
+  .focus-rail {
+    padding: 24px 32px;
+  }
+  .focus-controls .icon-button {
+    width: 42px;
+    height: 42px;
+  }
+  .focus-controls .icon-button:nth-child(2) {
+    width: 40px;
+    margin-left: 16px;
+  }
+  .focus-controls .icon-button:nth-child(3) {
+    width: 40px;
+  }
+}

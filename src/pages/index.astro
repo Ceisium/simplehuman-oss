@@ -1,0 +1,69 @@
+---
+import {env} from 'cloudflare:workers';
+import App from '../layouts/App.astro';
+import {SignIn} from '../ui/components/sign-in';
+import {setupStatus, siteOrigin} from '../site.mjs';
+// A new copy (for example from the Deploy to Cloudflare button) shows what it
+// still needs. This page shows only yes/no values, never a secret.
+const status = setupStatus(env);
+const origin = siteOrigin(env, Astro.request);
+const items = [
+  ['ALLOWED_EMAILS', status.items.allowedEmails, 'The Google accounts that may sign in, separated by commas.'],
+  ['BETTER_AUTH_SECRET', status.items.authSecret, 'A random key. Make one with: openssl rand -base64 32'],
+  ['MAIL_TOKEN_KEY', status.items.tokenKey, 'A random key of 64 hex characters. Make one with: openssl rand -hex 32. Keep a copy: without it, connected Gmail accounts must connect again.'],
+  ['GOOGLE_CLIENT_ID', status.items.googleClientId, 'From your Google OAuth client. It ends with .apps.googleusercontent.com.'],
+  ['GOOGLE_CLIENT_SECRET', status.items.googleClientSecret, 'From the same Google OAuth client.'],
+] as const;
+if (!status.ready) Astro.response.headers.set('Cache-Control', 'no-store');
+---
+{status.ready ? <App><SignIn client:only="react" /></App> : (
+<App>
+  <main class="setup">
+    <h1>Finish setting up Simplehuman</h1>
+    <p>This copy is running. Before anyone can sign in, it needs the values below.</p>
+
+    <h2>1. Make a Google OAuth client</h2>
+    <p>In Google Cloud, turn on the Gmail API (and the Google Calendar API if you want the calendar). Then make an OAuth client of type <strong>Web application</strong> with these values:</p>
+    <dl>
+      <dt>Authorized JavaScript origin</dt><dd><code>{origin}</code></dd>
+      <dt>Authorized redirect URIs</dt><dd><code>{origin}/api/auth/callback/google</code><br /><code>{origin}/api/gmail/callback</code></dd>
+    </dl>
+    <p>The self-hosting guide in the repository (<code>docs/self-hosting.md</code>) has each step.</p>
+
+    <h2>2. Set the secrets in Cloudflare</h2>
+    <p>In the Cloudflare dashboard, open <strong>Workers &amp; Pages</strong>, then this Worker, then <strong>Settings → Variables and Secrets</strong>. Add each missing value as a <strong>Secret</strong>. Cloudflare deploys the change at once.</p>
+    <ul>
+      {items.map(([name, done, help]) => (
+        <li class={done ? 'done' : 'todo'}>
+          <span class="state">{done ? 'Done' : 'Missing'}</span>
+          <code>{name}</code>
+          {!done && <small>{help}</small>}
+        </li>
+      ))}
+    </ul>
+
+    <h2>3. Reload this page</h2>
+    <p>When all five values are done, this page changes to the sign-in page.</p>
+  </main>
+</App>
+)}
+
+<style>
+  .setup { max-width: 44rem; margin: 0 auto; padding: 48px 20px 80px; line-height: 1.6; }
+  .setup h1 { font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 8px; }
+  .setup h2 { font-size: 1.05rem; font-weight: 600; margin: 36px 0 8px; }
+  .setup p { margin: 0 0 12px; color: var(--muted-foreground); }
+  .setup strong { color: var(--foreground); font-weight: 500; }
+  .setup code { font: 13px/1.5 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+  .setup dl { margin: 12px 0; padding: 16px; border: 1px solid var(--border); border-radius: 8px; }
+  .setup dt { font-size: 13px; color: var(--muted-foreground); }
+  .setup dd { margin: 2px 0 12px; }
+  .setup dd:last-child { margin-bottom: 0; }
+  .setup ul { list-style: none; margin: 12px 0; padding: 0; border: 1px solid var(--border); border-radius: 8px; }
+  .setup li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 2px 12px; padding: 12px 16px; border-top: 1px solid var(--border); }
+  .setup li:first-child { border-top: 0; }
+  .setup li small { grid-column: 2; color: var(--muted-foreground); font-size: 13px; }
+  .setup .state { font-size: 13px; font-weight: 500; }
+  .setup .done .state { color: var(--muted-foreground); }
+  .setup .todo .state { color: var(--destructive, #c2410c); }
+</style>

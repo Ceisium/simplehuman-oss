@@ -1,0 +1,10 @@
+---
+import {env} from 'cloudflare:workers';
+import App from '../layouts/App.astro';
+import {ConnectGmail} from '../ui/components/connect-gmail';
+import {sessionFor,workspace} from '../backend/http.mjs';
+const session=await sessionFor(env,Astro.request);
+if(!session) return Astro.redirect('/');
+const state=await workspace(env,session.user.id).call(session.user.id,'BOOT',{});
+---
+<App><ConnectGmail email={session.user.email} error={Astro.url.searchParams.get('error') || ''} primary={!state.accounts.length} client:only="react" /></App>

@@ -1,0 +1,8 @@
+---
+import {env} from 'cloudflare:workers';
+import App from '../layouts/App.astro';
+import {TeamWorkspace} from '../ui/mail/team-panel';
+import {sessionFor} from '../backend/http.mjs';
+if(!await sessionFor(env,Astro.request)) return Astro.redirect('/');
+---
+<App><TeamWorkspace client:only="react" /></App>

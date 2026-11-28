@@ -1,0 +1,10 @@
+{
+  "name": "simplehuman-site",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4321",
+    "build": "astro build"
+  }
+}

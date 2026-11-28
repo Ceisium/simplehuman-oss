@@ -1,0 +1,35 @@
+name: Update Simplehuman
+
+# Runs in your copy once a week. When a new Simplehuman release exists, it
+# opens a pull request with the new code. Merge it, and Workers Builds deploys
+# the new version. To update without the pull request, add the repository
+# variable SIMPLEHUMAN_AUTO_UPDATE with the value `on`.
+on:
+  schedule:
+    - cron: "23 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: simplehuman-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Copies only. The main repository makes the releases.
+    if: github.repository != 'Ceisium/simplehuman-oss'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version-file: .node-version
+      - run: node scripts/update.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIMPLEHUMAN_AUTO_UPDATE: ${{ vars.SIMPLEHUMAN_AUTO_UPDATE }}

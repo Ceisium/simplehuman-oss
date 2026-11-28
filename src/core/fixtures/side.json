@@ -1,0 +1,1297 @@
+[
+  {
+    "key": "s-001",
+    "account": "side",
+    "subject": "Tasks vanish after sync on my iPad",
+    "snippet": "Since the 2.3 update my tasks disappear on iPad but still show on my phone and the web app. Any ideas?",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Dana Whitfield", "email": "dana.whitfield@hilltopmail.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 52,
+        "text": "Hi,\n\nSince the 2.3 update my tasks disappear on my iPad (iPadOS 18). They still show on my iPhone and in the web app. I restarted the app twice and signed out and back in. No luck.\n\nI attached a screenshot. The list is empty but the badge still says 14.\n\nThanks,\nDana",
+        "attachments": [ { "filename": "ipad-tasks.png", "mimeType": "image/png", "size": 311208 } ]
+      },
+      {
+        "from": { "name": "Alex Morgan", "email": "alex@sideproject.example" },
+        "to": "dana.whitfield@hilltopmail.example",
+        "cc": "",
+        "hoursAgo": 40,
+        "text": "Hi Dana,\n\nSorry about this. Could you open Settings, then Sync, and send me the sync ID at the bottom? Also, does it happen on Wi-Fi and on mobile data?\n\nThanks,\nAlex\nTally Notes",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Dana Whitfield", "email": "dana.whitfield@hilltopmail.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 4,
+        "text": "Sync ID ends 7Q2K. It happens on both Wi-Fi and mobile data.\n\nI noticed it only hits the Someday list. Everything else is fine.\n\nDana\n\nOn Mon, Nov 10, Alex Morgan wrote:\n> Sorry about this. Could you open Settings, then Sync...",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Tasks in the Someday list vanish on iPad after sync; customer sent sync ID and waits for a fix",
+      "due": "",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Multi-message bug thread where the customer sent the last message with new detail"
+    }
+  },
+  {
+    "key": "s-002",
+    "account": "side",
+    "subject": "Feature request: CSV export?",
+    "snippet": "Love the app! Would you ever add CSV export for tasks? I track my freelance hours in it. Any plans?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Ravi Kulkarni", "email": "ravi.kulkarni@fieldnotes.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 130,
+        "text": "Hi Alex,\n\nLove the app! I use it every day to track freelance hours, one task per client.\n\nWould you ever add CSV export for tasks? My accountant wants a spreadsheet at tax time and I copy-paste by hand right now, which is painful.\n\nAny plans for it? No rush at all.\n\nCheers,\nRavi",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Customer asks if CSV export for tasks is planned",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Feature request that contains a direct question, so a reply is owed"
+    }
+  },
+  {
+    "key": "s-003",
+    "account": "side",
+    "subject": "Refund request, order TN-20417",
+    "snippet": "The app never synced on my Pixel 8 and I would like my money back. Order TN-20417, paid $24.00 on Oct 22.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Lena Ortiz", "email": "lena.ortiz@brightmail.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 61,
+        "text": "Hello,\n\nI bought Tally Notes Pro on Oct 22 (order TN-20417, $24.00). It never synced on my Pixel 8, even after I reinstalled it three times.\n\nI would like a refund, please. I have already deleted the app.\n\nLena Ortiz",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Refund request for $24.00 (order TN-20417) after sync failed on Pixel 8",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "24.00", "currency": "USD", "merchant": "Tally Notes", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Refund request that needs a reply and a refund in the payment platform"
+    }
+  },
+  {
+    "key": "s-004",
+    "account": "side",
+    "subject": "Third time the export crashed. Fix it or refund me.",
+    "snippet": "Every export to PDF crashes at 80 percent. This is unacceptable for a paid app. Respond today or I dispute the charge.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Cole Brennan", "email": "cole.brennan@ridgeworks.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 310,
+        "text": "PDF export crashes every time once it gets past 80 percent. I have reported it twice now through the form.\n\nThis is a paid app. Please fix it.\n\nCole",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Alex Morgan", "email": "alex@sideproject.example" },
+        "to": "cole.brennan@ridgeworks.example",
+        "cc": "",
+        "hoursAgo": 150,
+        "text": "Hi Cole,\n\nThanks for reporting this, and sorry for the trouble. I am looking at the export code this week and will email you when a fix is out.\n\nAlex",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Cole Brennan", "email": "cole.brennan@ridgeworks.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 6,
+        "text": "Two weeks later and it is still broken. I have not heard from you since your first email.\n\nRespond today with a date for the fix, or I will dispute the charge with my bank. Full stop.\n\nCole Brennan\n\n> Thanks for reporting this, and sorry for the trouble.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Angry customer, PDF export still crashing; threatens a chargeback and wants a date today",
+      "due": "",
+      "important": true,
+      "facts": { "amount": "49.00", "currency": "USD", "merchant": "Tally Notes", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Angry customer who promised a dispute; the last message is from the customer and needs a reply"
+    }
+  },
+  {
+    "key": "s-005",
+    "account": "side",
+    "subject": "Tally Notes saved my thesis",
+    "snippet": "I wrote my whole thesis from Tally Notes on a train. Best $30 I spent this year. Thank you for building it.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Priya Shah", "email": "priya.shah@lanternmail.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 210,
+        "text": "Hi Alex,\n\nJust wanted to say thanks. I wrote my whole thesis from Tally Notes, including on a train with no signal. The offline mode is brilliant.\n\nBest $30 I spent this year. Keep going.\n\nPriya",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Happy testimonial with no question, so no reply is owed"
+    }
+  },
+  {
+    "key": "s-006",
+    "account": "side",
+    "subject": "Partnership idea: bundle Tally Notes with coworking memberships",
+    "snippet": "We run 14 coworking spaces. Would you be open to a bundle deal for members? Happy to hop on a call this week.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Marcus Bell", "email": "marcus@corkfieldspaces.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 88,
+        "text": "Hi Alex,\n\nI am Marcus, partnerships lead at Corkfield Coworking. We run 14 spaces in three cities and about 2,300 members.\n\nWe would like to offer a bundle: Tally Notes Pro free for a year with a monthly membership, and we split the revenue on the new subscribers.\n\nWould you be open to this? Happy to hop on a call this week or next.\n\nMarcus Bell\nPartnerships, Corkfield Coworking",
+        "attachments": [ { "filename": "corkfield-partner-deck.pdf", "mimeType": "application/pdf", "size": 1420877 } ]
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Coworking chain proposes a revenue-share bundle and asks for a call",
+      "due": "",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "Corkfield Coworking", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Partnership inquiry with a proposal attachment; needs a decision and a reply"
+    }
+  },
+  {
+    "key": "s-007",
+    "account": "side",
+    "subject": "Interview request for Brightline Tech Weekly: solo app founders",
+    "snippet": "We are running a piece on solo app founders. Could we do a 20-minute interview? Our deadline is {{+3d}}.",
+    "unread": true,
+    "important": true,
+    "starred": true,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Hanna Lind", "email": "hanna@brightlinetech.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 34,
+        "text": "Hi Alex,\n\nI am a features writer at Brightline Tech Weekly. We are running a piece on solo app founders who built something useful on a small budget. Tally Notes came up in two reader suggestions.\n\nWould you be up for a 20-minute interview by phone or video? We would like to cover how you price, how you handle support, and what you would do differently.\n\nOur deadline for the piece is {{+3d}}, so a reply by then would be ideal.\n\nThank you,\nHanna Lind\nBrightline Tech Weekly",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "work",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Press interview request for Brightline Tech Weekly, deadline {{+3d}}",
+      "due": "+3d",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Press request with a hard deadline; the reply is owed before the deadline"
+    }
+  },
+  {
+    "key": "s-008",
+    "account": "side",
+    "subject": "Lock screen widget idea",
+    "snippet": "Not a request, just a thought. A lock screen widget showing today's top three tasks would be great. Keep it up!",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Owen Park", "email": "owen@parkdesigns.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 400,
+        "text": "Hey,\n\nNot a request, just a thought. A lock screen widget that shows today's top three tasks would be great, especially on iOS 18.\n\nNo need to reply. Keep it up, the app is lovely.\n\nOwen",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Feature idea that is stated as no request and needs no reply"
+    }
+  },
+  {
+    "key": "s-009",
+    "account": "side",
+    "subject": "Re: cursor jumps on Galaxy keyboard",
+    "snippet": "Tried the beta, works perfectly. Thanks for the fast fix!",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Tomas Novak", "email": "tomas@novak-mail.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 480,
+        "text": "The cursor jumps to the start when I type on my Galaxy S24 keyboard. Very annoying with long notes.\n\nTomas",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Alex Morgan", "email": "alex@sideproject.example" },
+        "to": "tomas@novak-mail.example",
+        "cc": "",
+        "hoursAgo": 470,
+        "text": "Thanks Tomas. This is fixed in the 2.3.1 beta. Want to try it? I can send you the TestFlight-style link for Android.\n\nAlex",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Tomas Novak", "email": "tomas@novak-mail.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 90,
+        "text": "Tried the beta, works perfectly. Thanks for the fast fix!\n\nTomas",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Resolved bug thread; the customer confirms the fix and no reply is owed"
+    }
+  },
+  {
+    "key": "s-010",
+    "account": "side",
+    "subject": "Moving my notes to a new account?",
+    "snippet": "I am switching from my old work account to a new one. Is there a way to move all my notes across without losing tags?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Fiona Greer", "email": "fiona.greer@mapleletters.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 17,
+        "text": "Hi,\n\nI am switching from my old work account to a new one. Is there a way to move all my notes across without losing the tags?\n\nI have about 900 notes, so doing it by hand is not an option.\n\nThanks,\nFiona",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Customer asks how to move 900 notes and tags to a new account",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Support question with a direct ask; a reply is owed"
+    }
+  },
+  {
+    "key": "s-011",
+    "account": "side",
+    "subject": "Payout of $412.80 is on its way",
+    "snippet": "Your payout of $412.80 USD was sent to your bank ending 4417. It should arrive in 1 to 2 business days.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "Paystream Payouts", "email": "payouts@paystream.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 26,
+        "text": "Hi Alex,\n\nYour payout of $412.80 USD was sent to your bank account ending 4417.\n\nPayout ID: po_1N7Q4\nArrival: 1 to 2 business days\nIncluded: 58 payments, 1 refund (-$24.00)\n\nYou can see the full list of payments in your Paystream dashboard.\n\nPaystream Payouts",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "412.80", "currency": "USD", "merchant": "Paystream", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Routine payout confirmation; finance but no action"
+    }
+  },
+  {
+    "key": "s-012",
+    "account": "side",
+    "subject": "Weekly payout of $298.10 sent",
+    "snippet": "Your weekly payout of $298.10 USD was sent. Balance after payout: $0.00. The week statement is attached.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "Paystream Payouts", "email": "payouts@paystream.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 190,
+        "text": "Hi Alex,\n\nYour weekly payout of $298.10 USD was sent.\n\nBalance after payout: $0.00\nPeriod: Nov 3 to Nov 9\nPayments: 41\nRefunds: 0\n\nThe statement is attached as a PDF for your records.\n\nPaystream Payouts",
+        "attachments": [ { "filename": "paystream-statement-week-45.pdf", "mimeType": "application/pdf", "size": 96412 } ]
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "298.10", "currency": "USD", "merchant": "Paystream", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Weekly payout with a statement attachment; no action"
+    }
+  },
+  {
+    "key": "s-013",
+    "account": "side",
+    "subject": "Dispute opened on a $49.00 charge. Evidence due {{+5d}}",
+    "snippet": "A cardholder dispute was opened on a $49.00 charge. Send evidence by {{+5d}} or the $49.00 is returned to the cardholder.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "Paystream Disputes", "email": "disputes@paystream.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 6,
+        "text": "Hi Alex,\n\nA cardholder opened a dispute on charge ch_9X2, which is $49.00 USD, reason: product not as described.\n\nWhat to do: submit evidence in the dispute center. Useful evidence includes the order record, the refund policy, and any support emails.\n\nDeadline for evidence: {{+5d}}. If we do not receive evidence in time, the $49.00 is returned to the cardholder and a dispute fee of $15.00 applies.\n\nPaystream Disputes",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Chargeback of $49.00 needs evidence by {{+5d}} or funds are lost",
+      "due": "+5d",
+      "important": true,
+      "facts": { "amount": "49.00", "currency": "USD", "merchant": "Paystream", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Chargeback with a hard evidence deadline; the cardholder is likely Cole Brennan from the angry-customer thread"
+    }
+  },
+  {
+    "key": "s-014",
+    "account": "side",
+    "subject": "A renewal charge failed for Tally Notes Pro",
+    "snippet": "A $6.00 monthly charge failed (card declined). We will retry in 3 days. No action is needed from you.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "Paystream Billing", "email": "billing@paystream.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 72,
+        "text": "Hi Alex,\n\nA renewal charge of $6.00 USD for one Tally Notes Pro subscriber failed. The reason is card declined.\n\nWe will retry the charge in 3 days. If it fails again, the subscription moves to past due.\n\nNo action is needed from you right now.\n\nPaystream Billing",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "6.00", "currency": "USD", "merchant": "Paystream", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Failed charge that the platform retries itself; alerting but no action owed"
+    }
+  },
+  {
+    "key": "s-015",
+    "account": "side",
+    "subject": "Your October summary: 214 payments, $3,118.40 gross",
+    "snippet": "October at a glance: 214 successful payments, $3,118.40 gross, $217.44 in fees, and 2 disputes. Full report inside.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "Paystream Reports", "email": "reports@paystream.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 300,
+        "text": "Your October summary\n\n214 successful payments\n$3,118.40 gross\n$217.44 fees\n2 disputes\n\nFull breakdown is in the table below and in your dashboard.\n\nPaystream Reports",
+        "html": "<h2>Your October summary</h2><p>Here is how October went.</p><table><tr><th>Metric</th><th>Value</th></tr><tr><td>Successful payments</td><td>214</td></tr><tr><td>Gross volume</td><td>$3,118.40</td></tr><tr><td>Fees</td><td>$217.44</td></tr><tr><td>Net volume</td><td>$2,900.96</td></tr><tr><td>Disputes</td><td>2</td></tr></table><p>Paystream Reports</p>",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "3118.40", "currency": "USD", "merchant": "Paystream", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Monthly summary with an HTML table; informational only"
+    }
+  },
+  {
+    "key": "s-016",
+    "account": "side",
+    "subject": "Action needed: confirm your tax details by {{+12d}}",
+    "snippet": "Your tax form is out of date. Confirm your details by {{+12d}} to keep payouts running without a hold.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "Paystream Compliance", "email": "compliance@paystream.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 160,
+        "text": "Hi Alex,\n\nYour tax information on file is out of date. We need you to confirm it by {{+12d}}.\n\nTo confirm: open Settings, then Tax, then Confirm details. Check your legal name, address, and tax ID.\n\nIf we do not get a confirmation in time, payouts are held until you confirm.\n\nPaystream Compliance",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "verify",
+      "reason": "Tax details must be confirmed by {{+12d}} or payouts are held",
+      "due": "+12d",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "Paystream", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Compliance notice that blocks payouts if ignored"
+    }
+  },
+  {
+    "key": "s-017",
+    "account": "side",
+    "subject": "Tally Notes 2.4.0 is approved",
+    "snippet": "Good news: version 2.4.0 passed review and is now live in the store for all regions.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "AppMarket Developer Relations", "email": "developers@appmarket.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 44,
+        "text": "Hello,\n\nGood news. Tally Notes version 2.4.0 passed review and is now live in the store for all regions.\n\nReview took 19 hours. No further action is needed.\n\nAppMarket Developer Relations",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Approval notice; good news, no action"
+    }
+  },
+  {
+    "key": "s-018",
+    "account": "side",
+    "subject": "Submission 2.5.0 rejected: missing privacy manifest",
+    "snippet": "Your build 2.5.0 was rejected. Add a privacy manifest for the file timestamp API, then resubmit. Details inside.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "AppMarket Review", "email": "review@appmarket.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 20,
+        "text": "Hello,\n\nYour submission for Tally Notes 2.5.0 was rejected.\n\nReason: Guideline 5.1.2, privacy manifest missing. The build uses the file timestamp API but does not declare it.\n\nWhat to do:\n1. Add a privacy manifest that declares the file timestamp API and its reason code.\n2. Resubmit the build from the developer console.\n\nThe rest of the build passed review.\n\nAppMarket Review",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Build 2.5.0 rejected for a missing privacy manifest; fix and resubmit",
+      "due": "",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Store rejection that needs a code fix and a resubmission"
+    }
+  },
+  {
+    "key": "s-019",
+    "account": "side",
+    "subject": "New 1-star review on Tally Notes",
+    "snippet": "A user left a 1-star review: 'Crashes on launch since the update.' You can reply to reviews in the Developer Console.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "AppMarket Reviews", "email": "reviews@appmarket.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 12,
+        "text": "A new review was posted for Tally Notes.\n\nRating: 1 star\nTitle: Crashes on launch\nBody: Since the update it crashes every time I open it. Used to be great.\nVersion: 2.4.0\n\nYou can reply in the Developer Console. Replies are public.\n\nAppMarket Reviews",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Negative review; a public reply is optional, not required"
+    }
+  },
+  {
+    "key": "s-020",
+    "account": "side",
+    "subject": "Action required: updated Developer Agreement",
+    "snippet": "The Developer Agreement changed on Nov 3. Accept the new terms by {{+14d}} or your app may be unlisted.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "AppMarket Legal", "email": "legal@appmarket.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 310,
+        "text": "Hello,\n\nThe Developer Agreement was updated on Nov 3. The main changes are to subscription pricing disclosures and data retention.\n\nTo keep your apps listed, accept the new terms by {{+14d}}. Open the Developer Console and select Agreements.\n\nAppMarket Legal",
+        "attachments": [ { "filename": "developer-agreement-2026-11.pdf", "mimeType": "application/pdf", "size": 402118 } ]
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "approve",
+      "reason": "Accept the updated Developer Agreement by {{+14d}} or the app may be unlisted",
+      "due": "+14d",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "AppMarket", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Legal acceptance with a deadline that can unlist the app"
+    }
+  },
+  {
+    "key": "s-021",
+    "account": "side",
+    "subject": "Weekly sales report: 1,082 downloads, up 9%",
+    "snippet": "Last week: 1,082 downloads, 340 purchases, $1,184.00 gross revenue. Top country: Canada.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["Finance"],
+    "messages": [
+      {
+        "from": { "name": "AppMarket Reports", "email": "reports@appmarket.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 150,
+        "text": "Weekly report for Tally Notes\n\nDownloads: 1,082 (up 9 percent)\nPurchases: 340\nGross revenue: $1,184.00\nTop country: Canada\n\nThe table has the full numbers by country.",
+        "html": "<h2>Weekly report: Tally Notes</h2><table><tr><th>Metric</th><th>This week</th></tr><tr><td>Downloads</td><td>1,082 (+9%)</td></tr><tr><td>Purchases</td><td>340</td></tr><tr><td>Gross revenue</td><td>$1,184.00</td></tr></table><h3>Top countries</h3><table><tr><th>Country</th><th>Downloads</th></tr><tr><td>Canada</td><td>212</td></tr><tr><td>United States</td><td>188</td></tr><tr><td>Germany</td><td>91</td></tr></table>",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "1184.00", "currency": "USD", "merchant": "AppMarket", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Sales report with HTML table; informational only"
+    }
+  },
+  {
+    "key": "s-022",
+    "account": "side",
+    "subject": "tallynotes.example renews in {{+9d}}",
+    "snippet": "Your domain renews on {{+9d}} for $14.99. It is set to auto-renew with the card on file. No action needed.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Dnsnest Registrar", "email": "renewals@dnsnest.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 110,
+        "text": "Hello,\n\nThe domain tallynotes.example renews on {{+9d}}.\n\nRenewal price: $14.99 USD for 1 year\nPayment method: card ending 0932 (auto-renew is on)\n\nYou do not need to do anything. To change the payment method or turn off auto-renew, open your account settings.\n\nDnsnest Registrar",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "14.99", "currency": "USD", "merchant": "Dnsnest Registrar", "renewsOn": "+9d", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Upcoming auto-renewal; a notice with no action required"
+    }
+  },
+  {
+    "key": "s-023",
+    "account": "side",
+    "subject": "Invoice HH-88213 for $19.00 due {{+14d}}",
+    "snippet": "Invoice for November hosting: $19.00 USD. Due {{+14d}}. Pay by card or bank transfer from your billing page.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": ["Receipts"],
+    "messages": [
+      {
+        "from": { "name": "Hearthhost Billing", "email": "billing@hearthhost.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 48,
+        "text": "Hello,\n\nYour invoice HH-88213 for November hosting is ready.\n\nAmount: $19.00 USD\nDue: {{+14d}}\n\nYou can pay by card or bank transfer on your billing page. Card payments are instant. Bank transfers take 2 days.\n\nHearthhost Billing",
+        "attachments": [ { "filename": "invoice-HH-88213.pdf", "mimeType": "application/pdf", "size": 52110 } ]
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Hosting invoice of $19.00 is due {{+14d}}",
+      "due": "+14d",
+      "important": false,
+      "facts": { "amount": "19.00", "currency": "USD", "merchant": "Hearthhost", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Open invoice that needs payment before its due date"
+    }
+  },
+  {
+    "key": "s-024",
+    "account": "side",
+    "subject": "RESOLVED: sync API down for 6 minutes",
+    "snippet": "Sync API is back up. Downtime 6 minutes (14:02 to 14:08 UTC). Uptime this month: 99.97 percent.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Pingwatch Alerts", "email": "alerts@pingwatch.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 40.2,
+        "text": "DOWN: sync.tallynotes.example returned HTTP 503 for 3 checks in a row.\n\nRegion: eu-west\nFirst failed check: 14:02 UTC",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Pingwatch Alerts", "email": "alerts@pingwatch.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 39.8,
+        "text": "RESOLVED: sync.tallynotes.example is back up.\n\nDowntime: 6 minutes (14:02 to 14:08 UTC)\nUptime this month: 99.97 percent\n\nNo action needed.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Incident that opened and closed; no action after recovery"
+    }
+  },
+  {
+    "key": "s-025",
+    "account": "side",
+    "subject": "Certificate for sync.tallynotes.example expires in {{+6d}}",
+    "snippet": "Your TLS certificate expires {{+6d}}. Renew now or browsers will show a warning on your sync domain.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Lanterncert Notices", "email": "notices@lanterncert.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 14,
+        "text": "Hello,\n\nThe TLS certificate for sync.tallynotes.example expires in {{+6d}}.\n\nIf it is not renewed, browsers will show a security warning and sync will fail for most users.\n\nTo renew: open your certificate dashboard and select Renew. Auto-renewal is off for this certificate.\n\nLanterncert Notices",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "TLS certificate for the sync domain expires {{+6d}} and auto-renew is off",
+      "due": "+6d",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "Lanterncert", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Expiring certificate with auto-renew off; action needed before the deadline"
+    }
+  },
+  {
+    "key": "s-026",
+    "account": "side",
+    "subject": "Warning: 82% of monthly sending quota used",
+    "snippet": "You have sent 41,000 of 50,000 emails this month. Sending pauses at the limit. Plan details are in the dashboard.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Mailroute Alerts", "email": "alerts@mailroute.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 9,
+        "text": "Hi,\n\nYou have used 82 percent of your monthly sending quota.\n\nSent this month: 41,000 of 50,000\nDays left in the cycle: 14\n\nSending pauses when the quota is reached. You can upgrade the plan any time from the dashboard. No action is needed today.\n\nMailroute Alerts",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "Mailroute", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Quota warning with room left in the cycle; informational only"
+    }
+  },
+  {
+    "key": "s-027",
+    "account": "side",
+    "subject": "Indie Weekly #212: the $10k MRR playbook is dead",
+    "snippet": "This week: why flat pricing is losing, a founder's churn post-mortem, and six tools we actually use.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Ada Lindqvist at Indie Weekly", "email": "newsletter@indieweekly.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 66,
+        "text": "Indie Weekly #212\n\nThis week: why flat pricing is losing, a founder's churn post-mortem, and six tools we actually use.\n\nTake action this week: pick one metric to track for the next 30 days. Our readers picked trial-to-paid.\n\nYou are getting this because you subscribed.\nUnsubscribe: https://indieweekly.example/unsub",
+        "html": "<h2>Indie Weekly #212</h2><p>This week: flat pricing is losing, a churn post-mortem, and six tools we use.</p><table><tr><th>Metric</th><th>Median founder</th><th>Top 10%</th></tr><tr><td>Trial to paid</td><td>3.1%</td><td>9.4%</td></tr><tr><td>Monthly churn</td><td>6.8%</td><td>1.9%</td></tr><tr><td>Price change last year</td><td>0</td><td>2</td></tr></table><p><a href='https://indieweekly.example/212'>Read the issue</a></p>",
+        "unsubscribe": "https://indieweekly.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Newsletter that uses the word action in a tip; it is not a required action"
+    }
+  },
+  {
+    "key": "s-028",
+    "account": "side",
+    "subject": "This week's launches (Nov 10 to 16)",
+    "snippet": "Twelve products launched this week. Our picks: a note app for chess players, and a CSV tool that works offline.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Theo Grant at Launch Roundup", "email": "launchroundup@roundup.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 130,
+        "text": "Launch Roundup\n\nTwelve products launched this week. Our picks are a note app for chess players and a CSV tool that works offline.\n\nUnsubscribe: https://roundup.example/unsub",
+        "html": "<h2>Launch Roundup</h2><p>Twelve launches this week. Our picks below.</p><table><tr><th>Product</th><th>What it does</th><th>Price</th></tr><tr><td>Rookbook</td><td>Notes for chess players</td><td>$5 per month</td></tr><tr><td>Csvlite</td><td>Offline CSV tools</td><td>Free</td></tr><tr><td>Plotwell</td><td>Budget charts for freelancers</td><td>$9 per month</td></tr></table><p><a href='https://roundup.example/week-46'>See all twelve</a></p>",
+        "unsubscribe": "https://roundup.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Product launch digest with an HTML table of competitors"
+    }
+  },
+  {
+    "key": "s-029",
+    "account": "side",
+    "subject": "Pricing experiments that worked (and two that didn't)",
+    "snippet": "We asked 40 founders how they set prices. Most raised them. Plus: the case for a lifetime deal in 2026.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Nadia Haddad at Bootstrapped Brief", "email": "brief@bootstrappedbrief.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 240,
+        "text": "Bootstrapped Brief, issue 88\n\nWe asked 40 founders how they set prices. Most raised them in the last year, and two of them doubled.\n\nThe lifetime deal question is back. We look at three apps that tried it this year.\n\nYou are receiving this because you signed up for the Brief.\nUnsubscribe: https://bootstrappedbrief.example/unsub",
+        "unsubscribe": "https://bootstrappedbrief.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Indie business newsletter with no action required"
+    }
+  },
+  {
+    "key": "s-030",
+    "account": "side",
+    "subject": "Monthly digest: 3 AMA sessions, 1 hackathon, 2 jobs",
+    "snippet": "Member highlights for October. Join the November hackathon on the 22nd. Job board: 2 new roles this month.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Makers Circle", "email": "digest@makerscircle.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 1200,
+        "text": "Makers Circle monthly digest\n\nHighlights for October: 3 AMA sessions, 1 hackathon, 2 new jobs.\n\nUpcoming events are in the table.\n\nUnsubscribe: https://makerscircle.example/unsub",
+        "html": "<h2>Makers Circle, October digest</h2><table><tr><th>Event</th><th>Date</th><th>Format</th></tr><tr><td>Hackathon: Solo Stack</td><td>Nov 22</td><td>Online</td></tr><tr><td>AMA: pricing for side projects</td><td>Nov 27</td><td>Online</td></tr><tr><td>Meetup: Harbour Hall</td><td>Nov 20</td><td>In person</td></tr></table><p><a href='https://makerscircle.example/events'>All events</a></p>",
+        "unsubscribe": "https://makerscircle.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Community digest with an events table; informational"
+    }
+  },
+  {
+    "key": "s-031",
+    "account": "side",
+    "subject": "Why your trial-to-paid rate is lying to you",
+    "snippet": "A short guide to measuring retention for small apps, plus a free spreadsheet template. Replies are welcome.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Ben Ostrowski at Churn Notes", "email": "churn@churnnotes.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 1650,
+        "text": "Churn Notes\n\nWhy your trial-to-paid rate is lying to you. A short guide to measuring retention for small apps.\n\nWe also made a free spreadsheet template. Replies to this email go to Ben, so feel free to write back.\n\nUnsubscribe: https://churnnotes.example/unsub",
+        "unsubscribe": "https://churnnotes.example/unsub",
+        "attachments": [ { "filename": "retention-template.xlsx", "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "size": 44210 } ]
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Newsletter that invites replies; a reply is optional, not owed"
+    }
+  },
+  {
+    "key": "s-032",
+    "account": "side",
+    "subject": "Friday deals: 30% off accounting, free domain credit",
+    "snippet": "This week's tool deals for solo founders. Take advantage before Sunday. Plus one honest post about burnout.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Greta Ruiz at Solo Founder Friday", "email": "hello@solofriday.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 40,
+        "text": "Solo Founder Friday\n\nThis week's tool deals for solo founders. Take advantage before Sunday.\n\nUnsubscribe: https://solofriday.example/unsub",
+        "html": "<h2>Solo Founder Friday</h2><p>This week's deals. Take advantage before Sunday.</p><table><tr><th>Tool</th><th>Deal</th><th>Ends</th></tr><tr><td>Ledgerbird</td><td>30% off yearly</td><td>Sun</td></tr><tr><td>Domainly</td><td>$10 credit</td><td>Sun</td></tr><tr><td>Mailcrate</td><td>Free month</td><td>Mon</td></tr></table><p>Plus: one honest post about burnout.</p>",
+        "unsubscribe": "https://solofriday.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Deal roundup with an HTML table; a promotional newsletter, no action owed"
+    }
+  },
+  {
+    "key": "s-033",
+    "account": "side",
+    "subject": "We launched! Pine 1.0 is out",
+    "snippet": "After eight months in beta, Pine 1.0 is live. Here is what changed and what is next on the roadmap.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Pine Launch Team", "email": "hi@pinelaunch.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 17,
+        "text": "Hi friends,\n\nAfter eight months in beta, Pine 1.0 is live. Thank you to everyone who sent feedback, especially the people who told us the onboarding was too long.\n\nWhat is next: shared habits and a calendar view.\n\nSee you on the forums.\nPine Launch Team\nUnsubscribe: https://pinelaunch.example/unsub",
+        "unsubscribe": "https://pinelaunch.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Peer product launch announcement; informational"
+    }
+  },
+  {
+    "key": "s-034",
+    "account": "side",
+    "subject": "Notes from the Makers Summit: 5 talks worth your time",
+    "snippet": "Recordings are free for a week. Our top five talks: retention, pricing, and a panel on solo support.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": ["News"],
+    "messages": [
+      {
+        "from": { "name": "Sam Okafor at Indie Dev Notes", "email": "sam@devnotesweekly.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 1800,
+        "text": "Indie Dev Notes\n\nRecordings from the Makers Summit are free for one week. Our top five talks are retention, pricing, a founder panel on solo support, and two on app store reviews.\n\nUnsubscribe: https://devnotesweekly.example/unsub",
+        "unsubscribe": "https://devnotesweekly.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Old newsletter about free event recordings; no action"
+    }
+  },
+  {
+    "key": "s-035",
+    "account": "side",
+    "subject": "Maya Chen mentioned you in 'Best note apps for offline use'",
+    "snippet": "@alex Tally Notes handles offline better than most. Have you tested it on a plane?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Hearth Forums", "email": "notifications@hearthforums.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 0.2,
+        "text": "Maya Chen mentioned you in a post.\n\nThread: Best note apps for offline use\n\n@alex Tally Notes handles offline better than most. Have you tested it on a plane?\n\nView the thread on Hearth Forums.\nManage notifications in your settings.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "social",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Forum mention that is a question but optional and public; no reply required"
+    }
+  },
+  {
+    "key": "s-036",
+    "account": "side",
+    "subject": "Comment: does it open Obsidian vaults?",
+    "snippet": "Thanks. One more: can it open .md files directly from a folder, or do I have to import them first?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Jin Park", "email": "jin.park@pixelcrafts.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 96,
+        "text": "Does Tally Notes work with Obsidian vaults? I keep most of my notes there.\n\n- Jin",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Alex Morgan", "email": "alex@sideproject.example" },
+        "to": "jin.park@pixelcrafts.example",
+        "cc": "",
+        "hoursAgo": 90,
+        "text": "Hi Jin, not yet, but a read-only import for Markdown folders is on the list. I will reply here when it ships.\n\nAlex",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Jin Park", "email": "jin.park@pixelcrafts.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 14,
+        "text": "Thanks. One more: can it open .md files directly from a folder, or do I have to import them first? Would help to know before I commit.\n\n- Jin",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "social",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Launch-page commenter asks whether .md files open directly; Jin is waiting on the answer",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Comment thread; the last message is from the commenter and asks a direct question"
+    }
+  },
+  {
+    "key": "s-037",
+    "account": "side",
+    "subject": "Guest invite: Solo Builders podcast, recording {{+4d}} at 16:00",
+    "snippet": "We would love you on episode 88. Recording is {{+4d}} at 16:00 UTC, about 45 minutes. Please confirm the slot.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Rowan Tate", "email": "producer@solobuilders.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 60,
+        "text": "Hi Alex,\n\nI am Rowan, producer for the Solo Builders podcast. We would love to have you on episode 88.\n\nRecording: {{+4d}} at 16:00 UTC, about 45 minutes, video call.\nTopic: how you run a small app business without a team.\n\nCould you confirm the slot by reply?\n\nRowan",
+        "attachments": []
+      },
+      {
+        "from": { "name": "Rowan Tate", "email": "producer@solobuilders.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 5,
+        "text": "Just checking you saw this. If the slot does not work, we can also do the Thursday after, same time.\n\nRowan",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "calendar",
+      "needsAction": true,
+      "actionKind": "schedule",
+      "reason": "Podcast guest slot {{+4d}} at 16:00 UTC needs a confirmation",
+      "due": "+4d",
+      "important": true,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": { "title": "Solo Builders podcast recording", "starts": "+4d 16:00", "location": "Video call" } },
+      "edge": "Schedule request with two follow-ups; the producer still waits for a slot confirmation"
+    }
+  },
+  {
+    "key": "s-038",
+    "account": "side",
+    "subject": "Tally Notes was featured in Show and Tell",
+    "snippet": "Tally Notes is featured in this week's Show and Tell. 48 reactions so far. Thanks for sharing!",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Makers Circle", "email": "circle@makerscircle.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 130,
+        "text": "Good news. Tally Notes is featured in this week's Show and Tell.\n\nReactions so far: 48\nComments: 9\n\nNo action is needed. You can reply in the thread if you like.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "social",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Community feature notice; positive, no action"
+    }
+  },
+  {
+    "key": "s-039",
+    "account": "side",
+    "subject": "12 new replies on 'Pricing: lifetime deal or subscription?'",
+    "snippet": "The thread has 12 new replies since yesterday. The top reply disagrees with your point about annual plans.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Hearth Forums", "email": "notifications@hearthforums.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 26,
+        "text": "New activity in a thread you joined.\n\nThread: Pricing: lifetime deal or subscription?\nNew replies: 12\n\nTop reply: 'Annual plans only work if you can support the users who churn in month two.'\n\nView the thread on Hearth Forums.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "social",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": null },
+      "edge": "Forum activity digest; a reply would be optional"
+    }
+  },
+  {
+    "key": "s-040",
+    "account": "side",
+    "subject": "RSVP needed: Makers Meetup on {{+5d}}",
+    "snippet": "Local meetup at Harbour Hall on {{+5d}} at 18:30. 30 spots left. Please RSVP so we can plan the room.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": { "name": "Makers Circle Events", "email": "events@makerscircle.example" },
+        "to": "alex@sideproject.example",
+        "cc": "",
+        "hoursAgo": 48,
+        "text": "Hi Alex,\n\nThe Makers Meetup is on {{+5d}} at 18:30 at Harbour Hall. There are 30 spots left.\n\nPlease RSVP so we can plan the room. Bring a laptop if you want to demo something.\n\nMakers Circle Events\nUnsubscribe: https://makerscircle.example/unsub",
+        "unsubscribe": "https://makerscircle.example/unsub",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "calendar",
+      "needsAction": true,
+      "actionKind": "rsvp",
+      "reason": "Makers Meetup on {{+5d}} at 18:30 needs an RSVP; 30 spots left",
+      "due": "+5d",
+      "important": false,
+      "facts": { "amount": "", "currency": "", "merchant": "", "renewsOn": "", "trialEndsOn": "", "priceChange": "", "trip": null, "package": null, "event": { "title": "Makers Meetup", "starts": "+5d 18:30", "location": "Harbour Hall" } },
+      "edge": "Event invite that asks for an RSVP before a deadline"
+    }
+  }
+]

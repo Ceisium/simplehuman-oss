@@ -1,0 +1,7 @@
+---
+import App from '../layouts/App.astro';
+import { MailHost } from '../ui/components/mail-host';
+// The fixture route is never part of a production release.
+if (!import.meta.env.DEV && !import.meta.env.SIMPLEHUMAN_DEMO_BUILD) return new Response('Not found', { status: 404 });
+---
+<App><MailHost client:only="react" /></App>

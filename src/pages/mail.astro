@@ -1,0 +1,11 @@
+---
+import {env} from 'cloudflare:workers';
+import App from '../layouts/App.astro';
+import {MailHost} from '../ui/components/mail-host';
+import {sessionFor,workspace} from '../backend/http.mjs';
+const session=await sessionFor(env,Astro.request);
+if(!session) return Astro.redirect('/');
+const state=await workspace(env,session.user.id).call(session.user.id,'BOOT',{});
+if(!state.accounts.length) return Astro.redirect('/connect');
+---
+<App><MailHost initial={{state,actions:[]}} client:only="react" /></App>

@@ -1,0 +1,2875 @@
+[
+  {
+    "key": "p-001",
+    "account": "personal",
+    "subject": "Your Northwind card statement is ready",
+    "snippet": "Statement balance $1,284.20 · Minimum due $35.00 · Due {{+6d}}",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Northwind Bank",
+          "email": "statements@northwindbank.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 5.2,
+        "text": "Hello Alex,\n\nYour Northwind Rewards card statement for the period ending October 31 is ready.\n\nStatement balance: $1,284.20\nMinimum payment due: $35.00\nPayment due date: {{+6d}}\n\nYou can pay in the app, online, or by phone. Paying the full balance avoids interest on new purchases.\n\nThe PDF statement is attached.\n\nNorthwind Bank Card Services",
+        "attachments": [
+          {
+            "filename": "statement-oct.pdf",
+            "mimeType": "application/pdf",
+            "size": 182340
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Card payment of $35.00 due {{+6d}}",
+      "due": "+6d",
+      "important": false,
+      "facts": {
+        "amount": "35.00",
+        "currency": "USD",
+        "merchant": "Northwind Bank",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-002",
+    "account": "personal",
+    "subject": "Payment overdue: Northwind card ending 4417",
+    "snippet": "Minimum payment of $60.00 was due {{-2d}}. Pay now to avoid a $39.00 late fee.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Northwind Bank",
+          "email": "alerts@northwindbank.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 52,
+        "text": "Hello Alex,\n\nWe did not receive your minimum payment of $60.00 for the card ending 4417. It was due {{-2d}}.\n\nPlease pay today. A late fee of $39.00 may be added if the payment is still missing after the next statement date.\n\nTo pay, sign in to the Northwind app and choose Pay now.\n\nIf you paid in the last two days, you can ignore this message. Payments can take up to two business days to post.\n\nNorthwind Bank Card Services",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Overdue minimum payment of $60.00, was due {{-2d}}",
+      "due": "-2d",
+      "important": true,
+      "facts": {
+        "amount": "60.00",
+        "currency": "USD",
+        "merchant": "Northwind Bank",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "overdue payment"
+    }
+  },
+  {
+    "key": "p-003",
+    "account": "personal",
+    "subject": "Your electricity bill for October is ready",
+    "snippet": "Electricity bill for October: $84.10 due {{+4d}}. Set up Direct Debit to avoid late fees.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Harbor Utilities",
+          "email": "billing@harborutilities.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 26,
+        "text": "Dear Alex Morgan,\n\nYour electricity bill for October is ready.\n\nAccount number: HU-220874\nService address: 18 Alder Street, Unit 3\nUsage: 412 kWh\nAmount due: $84.10\nDue date: {{+4d}}\n\nYou can pay online, by phone, or set up Direct Debit to avoid late fees.\n\nThank you,\nHarbor Utilities",
+        "attachments": [
+          {
+            "filename": "bill-oct.pdf",
+            "mimeType": "application/pdf",
+            "size": 96210
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Electricity bill of $84.10 due {{+4d}}",
+      "due": "+4d",
+      "important": false,
+      "facts": {
+        "amount": "84.10",
+        "currency": "USD",
+        "merchant": "Harbor Utilities",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-004",
+    "account": "personal",
+    "subject": "Fjord Fiber bill: $59.99 due {{+9d}}",
+    "snippet": "Your Fjord Fiber bill for November is ready. Auto-pay is off. Due {{+9d}}.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Fjord Fiber Billing",
+          "email": "billing@fjordfiber.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 130,
+        "text": "Hi Alex,\n\nYour November internet bill is ready.\n\nPlan: Fiber 500\nAmount: $59.99\nDue: {{+9d}}\n\nAuto-pay is currently off for your account. You can turn it on in My Fjord to get a $2 monthly credit.\n\nFjord Fiber Billing",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Internet bill of $59.99 due {{+9d}}",
+      "due": "+9d",
+      "important": false,
+      "facts": {
+        "amount": "59.99",
+        "currency": "USD",
+        "merchant": "Fjord Fiber",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-005",
+    "account": "personal",
+    "subject": "Rent reminder: $1,850.00 due {{+3d}}",
+    "snippet": "Hi Alex, your rent of $1,850.00 for November is due {{+3d}}. Pay in the tenant portal.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Oakridge Property Co",
+          "email": "leasing@oakridgeproperty.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 8,
+        "text": "Hi Alex,\n\nThis is a friendly reminder that your rent of $1,850.00 for Unit 3, 18 Alder Street is due {{+3d}}.\n\nYou can pay in the tenant portal under Payments. Bank transfer is free. Card payments carry a 2.9% fee.\n\nIf you have already paid, please ignore this message.\n\nThanks,\nOakridge Property Co. Tenant Services",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "November rent of $1,850.00 due {{+3d}}",
+      "due": "+3d",
+      "important": true,
+      "facts": {
+        "amount": "1850.00",
+        "currency": "USD",
+        "merchant": "Oakridge Property Co",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-006",
+    "account": "personal",
+    "subject": "Your 2026 year-to-date tax summary is available",
+    "snippet": "Pellham Tax Services: your year-to-date summary for 2026 is ready to download. No action needed yet.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Pellham Tax Services",
+          "email": "documents@pellhamtax.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 90,
+        "text": "Hello Alex,\n\nYour year-to-date tax summary for 2026 is now available in your client portal.\n\nIt includes interest, dividends and card payments that we have matched so far. It is not a final return. We will send the full pack in January.\n\nPlease check that the bank transfer from Dana Whitfield is listed as a gift or a split, not income.\n\nPellham Tax Services",
+        "attachments": [
+          {
+            "filename": "summary-2026-ytd.pdf",
+            "mimeType": "application/pdf",
+            "size": 143870
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "Pellham Tax Services",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-007",
+    "account": "personal",
+    "subject": "Transfer received: $420.00",
+    "snippet": "A transfer of $420.00 from Dana Whitfield was added to your checking account ending 0932.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Northwind Bank",
+          "email": "notices@northwindbank.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 61,
+        "text": "Hello Alex,\n\nYou received a bank transfer.\n\nAmount: $420.00\nFrom: Dana Whitfield\nReference: Rent split Oct\nAccount: Checking ending 0932\nDate: {{-2d}}\n\nThe funds are available now.\n\nNorthwind Bank",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "420.00",
+        "currency": "USD",
+        "merchant": "Dana Whitfield",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-008",
+    "account": "personal",
+    "subject": "Large purchase alert: $1,249.00 at Corvid Electronics",
+    "snippet": "A $1,249.00 purchase was made on card ending 4417. If this was not you, freeze the card now.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Northwind Bank Fraud Team",
+          "email": "alerts@northwindbank.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 3.5,
+        "text": "Hello Alex,\n\nWe flagged a purchase above your alert limit.\n\nMerchant: Corvid Electronics (online)\nAmount: $1,249.00\nCard: ending 4417\nTime: {{+0d}} 09:42\n\nIf you made this purchase, you do not need to do anything.\nIf you did not, tap Freeze card in the app right away, then call the number on the back of your card.\n\nNorthwind Bank Fraud Team",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Check a $1,249.00 card purchase you may not recognise",
+      "due": "",
+      "important": true,
+      "facts": {
+        "amount": "1249.00",
+        "currency": "USD",
+        "merchant": "Corvid Electronics",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "large purchase alert"
+    }
+  },
+  {
+    "key": "p-009",
+    "account": "personal",
+    "subject": "Your Maple & Pine Home receipt",
+    "snippet": "Order MP-88213 · Total $64.30 · Paid with Visa ending 4417. Thanks for shopping with us.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Maple & Pine Home",
+          "email": "hello@maplepine.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 300,
+        "text": "Thanks for your order, Alex.\n\nOrder MP-88213\n1 x Linen table runner, navy      $28.00\n2 x Ceramic tealight holders      $30.00\nShipping                           $4.90\nTax                                $1.40\nTotal                             $64.30\n\nPaid with Visa ending 4417.\n\nMaple & Pine Home",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "64.30",
+        "currency": "USD",
+        "merchant": "Maple & Pine Home",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-010",
+    "account": "personal",
+    "subject": "Receipt for order BB-40177",
+    "snippet": "Bluebird Books order BB-40177 · Total $38.75 · Thanks for reading with us.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Bluebird Books",
+          "email": "orders@bluebirdbooks.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 540,
+        "text": "Hi Alex,\n\nThanks for your order. Here is your receipt.\n\nOrder BB-40177\nThe Quiet Harbour (paperback)     $17.99\nField Notes on Tide Pools         $14.99\nShipping                           $3.99\nTax                                $1.78\nTotal                             $38.75\n\nBluebird Books",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "38.75",
+        "currency": "USD",
+        "merchant": "Bluebird Books",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-011",
+    "account": "personal",
+    "subject": "Your Kettle Street Coffee receipt",
+    "snippet": "Two bags of Ethiopia 250g beans. Total $22.00, paid on card ending 4417.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Kettle Street Coffee",
+          "email": "receipts@kettlestreet.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 170,
+        "text": "Thanks, Alex!\n\nEthiopia Yirgacheffe 250g x2     $20.00\nTax                                $2.00\nTotal                             $22.00\n\nBeans are roasted on Tuesdays. Grind at home for the best cup.\n\nKettle Street Coffee",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "22.00",
+        "currency": "USD",
+        "merchant": "Kettle Street Coffee",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-012",
+    "account": "personal",
+    "subject": "Quittung / Receipt: Bistro Nord, Berlin",
+    "snippet": "Bistro Nord Berlin · Table 7, 2 guests · Total €46.50 incl. 19% VAT.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts",
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Bistro Nord",
+          "email": "kassenbon@bistronord.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 900,
+        "text": "Thank you for dining with us.\n\nBistro Nord, Berlin Mitte\nTable 7 · 2 guests · Server: Jonas\nSchnitzel with potato salad      EUR 18.50\nPilsner x2                       EUR 9.00\nApple strudel                    EUR 9.00\nCoffee x2                        EUR 10.00\n\nTotal                            EUR 46.50\nIncludes 19% VAT: EUR 7.42\n\nCard payment accepted. Have a lovely evening.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "46.50",
+        "currency": "EUR",
+        "merchant": "Bistro Nord",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-013",
+    "account": "personal",
+    "subject": "Order receipt SB-5521 from Saffron Bazaar",
+    "snippet": "Saffron Bazaar order SB-5521 · Total ₹3,450.00 · Shipped to Alex Morgan.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Saffron Bazaar",
+          "email": "orders@saffronbazaar.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 1210,
+        "text": "Dear Alex,\n\nThank you for your order SB-5521.\n\nCast-iron tawa, 26 cm       INR 2,100.00\nSpice tin set (7 pcs)       INR 1,200.00\nShipping                    INR   150.00\nTotal                       INR 3,450.00\n\nYour parcel will be shipped within 3 working days.\n\nSaffron Bazaar Customer Care",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "3450.00",
+        "currency": "INR",
+        "merchant": "Saffron Bazaar",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-014",
+    "account": "personal",
+    "subject": "Trailhead Outfitters: your receipt",
+    "snippet": "Order TH-70342 · Rain shell and wool socks · Total $112.40 on card ending 4417.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Trailhead Outfitters",
+          "email": "receipts@trailheadoutfitters.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 260,
+        "text": "Hi Alex,\n\nHere is your receipt for order TH-70342.\n\nRain shell, size M            $89.00\nWool socks (2 pair)           $14.00\nSubtotal                     $103.00\nSales tax                      $9.40\nTotal                        $112.40\n\nNeed to exchange something? You have 60 days from delivery.\n\nTrailhead Outfitters",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "112.40",
+        "currency": "USD",
+        "merchant": "Trailhead Outfitters",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-015",
+    "account": "personal",
+    "subject": "Refund issued for order BB-39902",
+    "snippet": "Refund of $48.20 issued for order BB-39902 to Visa ending 4417. Allow 3 to 5 business days.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Bluebird Books",
+          "email": "orders@bluebirdbooks.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 88,
+        "text": "Hi Alex,\n\nWe have issued a refund of $48.20 for order BB-39902. One hardcover arrived damaged, and we received the return.\n\nThe refund goes back to your Visa ending 4417. Most banks show it in 3 to 5 business days.\n\nThanks for your patience,\nBluebird Books Customer Care",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "48.20",
+        "currency": "USD",
+        "merchant": "Bluebird Books",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-016",
+    "account": "personal",
+    "subject": "You sent Sam Okafor $25.00",
+    "snippet": "Payment of $25.00 to Sam Okafor accepted. Note: pizza for Friday.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Finance"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "PayPing",
+          "email": "notify@payping.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 19,
+        "text": "You sent $25.00 to Sam Okafor.\n\nNote: Pizza for Friday\nPaid from: Checking ending 0932\nTransaction ID: PP-7710482\n\nThe payment was accepted, so it can no longer be cancelled.\n\nPayPing",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "25.00",
+        "currency": "USD",
+        "merchant": "Sam Okafor",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-017",
+    "account": "personal",
+    "subject": "Your StreamHaus plan renews in 4 days",
+    "snippet": "Standard plan renews {{+4d}} for $15.49. Change or cancel before then in Account settings.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "StreamHaus",
+          "email": "no-reply@streamhaus.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 72,
+        "text": "Hi Alex,\n\nYour Standard plan renews on {{+4d}}.\n\nPlan: Standard (HD)\nPrice: $15.49 per month\nCard: Visa ending 4417\n\nNo action is needed if you want to keep watching. To change plans or cancel, go to Account, then Plan.\n\nStreamHaus Billing",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "StreamHaus renews {{+4d}} at $15.49",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "15.49",
+        "currency": "USD",
+        "merchant": "StreamHaus",
+        "renewsOn": "+4d",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-018",
+    "account": "personal",
+    "subject": "Heads up: TuneWave Premium is going up to $12.99",
+    "snippet": "Your TuneWave Premium price changes from $10.99 to $12.99 a month on {{+20d}}. No action needed.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "TuneWave",
+          "email": "hello@tunewave.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 150,
+        "text": "Hi Alex,\n\nWe are writing about a small change to your plan.\n\nFrom {{+20d}}, TuneWave Premium will cost $12.99 per month, up from $10.99.\n\nYou do not need to do anything. Your music, playlists and offline downloads stay the same.\n\nIf you would rather keep the old price, you can switch to the Basic plan any time before the change.\n\nThanks for listening,\nThe TuneWave team",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "TuneWave Premium rises to $12.99 on {{+20d}}",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "12.99",
+        "currency": "USD",
+        "merchant": "TuneWave",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "10.99 to 12.99 from +20d",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-019",
+    "account": "personal",
+    "subject": "CloudVault annual renewal: $99.99 on {{+12d}}",
+    "snippet": "Your 2 TB CloudVault plan renews yearly on {{+12d}} for $99.99 to Visa ending 4417.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "CloudVault Billing",
+          "email": "billing@cloudvault.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 40,
+        "text": "Hello Alex,\n\nThis is a reminder that your 2 TB CloudVault plan renews on {{+12d}}.\n\nAnnual price: $99.99 (plus tax where it applies)\nPayment method: Visa ending 4417\n\nIf you want the 1 TB plan at $49.99 a year, change it before the renewal date. Your files stay safe either way.\n\nCloudVault Billing",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "CloudVault renews {{+12d}} at $99.99",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "99.99",
+        "currency": "USD",
+        "merchant": "CloudVault",
+        "renewsOn": "+12d",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-020",
+    "account": "personal",
+    "subject": "Your FocusLedger trial ends in 2 days",
+    "snippet": "Your free trial of FocusLedger Pro ends {{+2d}}. Cancel before then to avoid the $6.99 monthly charge.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "FocusLedger",
+          "email": "team@focusledger.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 30,
+        "text": "Hi Alex,\n\nYour 14-day free trial of FocusLedger Pro ends on {{+2d}}.\n\nAfter that, the plan costs $6.99 a month on the card you saved.\n\nWant to keep it? Do nothing.\nWant to stop? Go to Settings, then Billing, then Cancel trial.\n\nThanks for trying us out,\nJess at FocusLedger",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Keep or cancel FocusLedger Pro before {{+2d}}",
+      "due": "+2d",
+      "important": true,
+      "facts": {
+        "amount": "6.99",
+        "currency": "USD",
+        "merchant": "FocusLedger",
+        "renewsOn": "",
+        "trialEndsOn": "+2d",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-021",
+    "account": "personal",
+    "subject": "Membership renewed: Iron Pier Gym, Monthly",
+    "snippet": "Thanks, Alex. Your Iron Pier monthly membership renewed for $29.00. Next renewal {{+30d}}.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Iron Pier Gym",
+          "email": "hello@ironpiergym.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 96,
+        "text": "Hi Alex,\n\nYour monthly membership has renewed.\n\nPlan: Standard (all clubs)\nAmount charged: $29.00\nNext renewal: {{+30d}}\n\nThe East Dock club has new evening yoga classes from Monday. Book them in the app.\n\nSee you on the floor,\nIron Pier Gym",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Iron Pier membership renewed for $29.00",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "29.00",
+        "currency": "USD",
+        "merchant": "Iron Pier Gym",
+        "renewsOn": "+30d",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-022",
+    "account": "personal",
+    "subject": "Your The Daily Ledger subscription has been cancelled",
+    "snippet": "We have cancelled your Weekend Digital plan. Access ends {{+12d}}. Sorry to see you go.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "The Daily Ledger",
+          "email": "subscriptions@dailyledger.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 44,
+        "text": "Hello Alex,\n\nWe have cancelled your Weekend Digital subscription, as you asked.\n\nAccess ends on {{+12d}}. You will not be charged again.\n\nIf you change your mind, you can restart from our website at any time. We keep your reading history for 90 days.\n\nThank you for reading us,\nThe Daily Ledger",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Daily Ledger cancelled, access ends {{+12d}}",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "The Daily Ledger",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-023",
+    "account": "personal",
+    "subject": "Your AppHarbor receipt: Pixel Garden Pro",
+    "snippet": "Pixel Garden Pro (monthly) renewed · $4.99 charged · Order AH-30055-1174.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "AppHarbor",
+          "email": "no-reply@appharbor.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 66,
+        "text": "Thanks for subscribing.\n\nApp: Pixel Garden Pro\nPlan: Monthly\nAmount: $4.99\nDate: {{-2d}}\nOrder ID: AH-30055-1174\n\nTo manage or cancel, open Settings on your device, tap your name, then Subscriptions.\n\nAppHarbor",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "4.99",
+        "currency": "USD",
+        "merchant": "AppHarbor (Pixel Garden Pro)",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-024",
+    "account": "personal",
+    "subject": "Action needed: we could not renew your Mapwise Plus",
+    "snippet": "Your payment of $9.99 failed. Update your card by {{+3d}} to keep Mapwise Plus.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Mapwise Billing",
+          "email": "billing@mapwise.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 9,
+        "text": "Hi Alex,\n\nWe tried to renew your Mapwise Plus subscription today, but the payment of $9.99 was declined.\n\nCard: Visa ending 4417\nReason: declined by your bank\n\nPlease update your payment details by {{+3d}}. After that, Plus features pause and your offline maps stop updating.\n\nUpdate payment method: https://mapwise.example/billing\n\nMapwise Billing",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Mapwise Plus renewal of $9.99 failed, update card by {{+3d}}",
+      "due": "+3d",
+      "important": true,
+      "facts": {
+        "amount": "9.99",
+        "currency": "USD",
+        "merchant": "Mapwise",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "failed renewal payment"
+    }
+  },
+  {
+    "key": "p-025",
+    "account": "personal",
+    "subject": "Skip next week's box by Friday?",
+    "snippet": "Your next FreshCrate box ships {{+5d}}. Skip by {{+2d}} if you are away. Skipped weeks are free.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "FreshCrate",
+          "email": "hello@freshcrate.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 14,
+        "text": "Hi Alex,\n\nYour next box is packed on {{+4d}} and ships {{+5d}}.\n\nAway that week? Skip it by {{+2d}} at 6 pm and you will not be charged. You can also swap meals.\n\nTo skip or swap: open the app, then Upcoming boxes.\n\nHappy cooking,\nThe FreshCrate team",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": true,
+      "actionKind": "schedule",
+      "reason": "Skip the box by {{+2d}} to avoid the charge",
+      "due": "+2d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "FreshCrate",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "skip-week reminder"
+    }
+  },
+  {
+    "key": "p-026",
+    "account": "personal",
+    "subject": "Your Pagewise Notes annual plan renews on {{+25d}}",
+    "snippet": "Annual plan renews {{+25d}} at $48.00 on your Visa ending 4417. No action needed.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Pagewise Notes",
+          "email": "support@pagewise.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 230,
+        "text": "Hi Alex,\n\nQuick heads up: your Pagewise Notes annual plan renews on {{+25d}}.\n\nAmount: $48.00 plus tax\nPayment: Visa ending 4417\n\nIf you do not want to renew, turn off auto-renew in Settings, then Billing. Your notes stay in your account for 30 days after that.\n\nThanks,\nPagewise",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "subscription",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Pagewise Notes renews {{+25d}} at $48.00",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "48.00",
+        "currency": "USD",
+        "merchant": "Pagewise Notes",
+        "renewsOn": "+25d",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-027",
+    "account": "personal",
+    "subject": "Your Skyline Air trip is booked: SFO and JFK",
+    "snippet": "Confirmation QX7P2L · Round trip SFO to JFK · Outbound {{+9d}} at 08:15.",
+    "unread": false,
+    "important": false,
+    "starred": true,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Skyline Air Reservations",
+          "email": "reservations@skylineair.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 180,
+        "text": "Hi Alex,\n\nYour round trip is booked. Here are the details.\n\nConfirmation: QX7P2L\n\nOutbound\nSFO to JFK, flight SK 218\nDeparts {{+9d}} at 08:15\n\nReturn\nJFK to SFO, flight SK 231\nDeparts {{+14d}} at 17:40\n\nTotal paid: $486.20\nCarry-on bag included. Checked bags can be added in the app.\n\nWe look forward to flying you.\nSkyline Air Reservations",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "486.20",
+        "currency": "USD",
+        "merchant": "Skyline Air",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": {
+          "from": "SFO",
+          "to": "JFK",
+          "departs": "+9d 08:15",
+          "confirmation": "QX7P2L",
+          "carrier": "Skyline Air"
+        },
+        "package": null,
+        "event": null
+      },
+      "edge": "round-trip booking with trip facts"
+    }
+  },
+  {
+    "key": "p-028",
+    "account": "personal",
+    "subject": "Online check-in opens {{+1d}} for your Harbor Air flight",
+    "snippet": "Check-in for HA 402 to Denver opens {{+1d}} at 06:40. Flight departs {{+2d}}.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Harbor Air",
+          "email": "alerts@harborair.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 20,
+        "text": "Hi Alex,\n\nOnline check-in for your flight opens 24 hours before departure.\n\nFlight: HA 402, Seattle (SEA) to Denver (DEN)\nDeparts: {{+2d}} at 06:40\nCheck-in opens: {{+1d}} at 06:40\nConfirmation: KMB4T9\n\nCheck in on our app or website. Please arrive at the airport 2 hours before departure.\n\nHarbor Air",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Online check-in opens {{+1d}} at 06:40",
+      "due": "+1d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": {
+          "from": "SEA",
+          "to": "DEN",
+          "departs": "+2d 06:40",
+          "confirmation": "KMB4T9",
+          "carrier": "Harbor Air"
+        },
+        "package": null,
+        "event": null
+      },
+      "edge": "check-in window opens 24 hours before departure"
+    }
+  },
+  {
+    "key": "p-029",
+    "account": "personal",
+    "subject": "Gate change: HA 118 now leaves from B14",
+    "snippet": "Gate changed from A7 to B14 for HA 118 to Portland. Boarding starts 15:50 today.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Harbor Air",
+          "email": "alerts@harborair.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 1.1,
+        "text": "Gate change notice\n\nFlight HA 118, Seattle (SEA) to Portland (PDX)\nNew gate: B14 (was A7)\nDeparts: today at 16:20\nBoarding starts: 15:50\n\nCheck the departure board before you go to security. The walk from the main hall to B14 takes about 12 minutes.\n\nHarbor Air",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Gate changed to B14, boarding 15:50 today",
+      "due": "",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": {
+          "from": "SEA",
+          "to": "PDX",
+          "departs": "+0d 16:20",
+          "confirmation": "LM3Z8D",
+          "carrier": "Harbor Air"
+        },
+        "package": null,
+        "event": null
+      },
+      "edge": "same-day gate change"
+    }
+  },
+  {
+    "key": "p-030",
+    "account": "personal",
+    "subject": "Booking confirmed: Northgate Hotel, Denver",
+    "snippet": "Check in {{+2d}}, check out {{+5d}}. 3 nights, king room. Total $412.00. Confirmation NG-448812.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Northgate Hotel",
+          "email": "reservations@northgatehotel.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 110,
+        "text": "Dear Alex Morgan,\n\nYour booking is confirmed.\n\nConfirmation: NG-448812\nCheck-in: {{+2d}} from 15:00\nCheck-out: {{+5d}} by 11:00\nRoom: King, non-smoking\nTotal: $412.00 including taxes\n\nFree parking for guests. Cancel free of charge until 24 hours before arrival.\n\nNorthgate Hotel Reservations",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "412.00",
+        "currency": "USD",
+        "merchant": "Northgate Hotel",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-031",
+    "account": "personal",
+    "subject": "Your Northline Rail e-ticket for {{+5d}}",
+    "snippet": "Boston South to New York Penn, departs {{+5d}} 09:30. Coach seat 14C. Confirmation NR4QZ7.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Northline Rail Tickets",
+          "email": "tickets@northlinerail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 52,
+        "text": "Your e-ticket is attached.\n\nBoston South Station to New York Penn\nDate: {{+5d}}\nDeparts: 09:30\nSeat: Coach 14C\nConfirmation: NR4QZ7\nPrice: $68.50\n\nShow the QR code on your phone when you board. Arrive 10 minutes before departure.\n\nNorthline Rail Customer Service",
+        "attachments": [
+          {
+            "filename": "ticket-NR4QZ7.pdf",
+            "mimeType": "application/pdf",
+            "size": 88211
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "68.50",
+        "currency": "USD",
+        "merchant": "Northline Rail",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": {
+          "from": "Boston South Station",
+          "to": "New York Penn",
+          "departs": "+5d 09:30",
+          "confirmation": "NR4QZ7",
+          "carrier": "Northline Rail"
+        },
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-032",
+    "account": "personal",
+    "subject": "Your rental car reservation: pickup {{+2d}}",
+    "snippet": "Compact SUV at Denver Airport. Pick up {{+2d}} at 13:00, return {{+5d}}. Confirmation RC-7730-DN.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Ridgeway Car Rental",
+          "email": "reservations@ridgewaycars.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 70,
+        "text": "Hi Alex,\n\nYour rental is confirmed.\n\nPick-up: Denver International Airport, Terminal A, Ridgeway desk\nDate: {{+2d}} at 13:00\nReturn: {{+5d}} at 10:00\nVehicle: Compact SUV or similar\nTotal: $231.60 including taxes and fees\nConfirmation: RC-7730-DN\n\nBring your driver license and the card you booked with. Fuel policy: full to full.\n\nRidgeway Car Rental",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "231.60",
+        "currency": "USD",
+        "merchant": "Ridgeway Car Rental",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-033",
+    "account": "personal",
+    "subject": "Schedule change on HA 402: please confirm",
+    "snippet": "Your flight to Denver now departs {{+2d}} at 07:15 (was 06:40). Confirm by {{+1d}}.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Harbor Air",
+          "email": "alerts@harborair.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 5,
+        "text": "Hi Alex,\n\nWe have changed the departure time of your flight.\n\nFlight: HA 402, Seattle (SEA) to Denver (DEN)\nNew time: {{+2d}} at 07:15\nOld time: {{+2d}} at 06:40\nConfirmation: KMB4T9\n\nPlease confirm the new time in the app by {{+1d}}. If you do not confirm, we will move you to the next flight, which may leave later.\n\nYou can also pick a different flight with no change fee.\n\nHarbor Air",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": true,
+      "actionKind": "verify",
+      "reason": "Confirm new HA 402 departure time of 07:15",
+      "due": "+1d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": {
+          "from": "SEA",
+          "to": "DEN",
+          "departs": "+2d 07:15",
+          "confirmation": "KMB4T9",
+          "carrier": "Harbor Air"
+        },
+        "package": null,
+        "event": null
+      },
+      "edge": "itinerary change needs confirmation"
+    }
+  },
+  {
+    "key": "p-034",
+    "account": "personal",
+    "subject": "Receipt for your trip to Lisbon (HT8WQ3)",
+    "snippet": "Trip SFO to LIS on {{-40d}} · Total paid $1,142.60 · E-receipt attached for your expenses.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts",
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Skyline Air Receipts",
+          "email": "receipts@skylineair.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 960,
+        "text": "Thank you for flying with Skyline Air.\n\nReceipt for confirmation HT8WQ3\nFlight SK 9, San Francisco (SFO) to Lisbon (LIS)\nDate: {{-40d}}\nFare: $1,042.60\nTaxes and fees: $100.00\nTotal paid: $1,142.60 on Visa ending 4417\n\nThe e-receipt is attached for your expense report.\n\nSkyline Air",
+        "attachments": [
+          {
+            "filename": "receipt-HT8WQ3.pdf",
+            "mimeType": "application/pdf",
+            "size": 74520
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "travel",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "1142.60",
+        "currency": "USD",
+        "merchant": "Skyline Air",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": {
+          "from": "SFO",
+          "to": "LIS",
+          "departs": "-40d 10:05",
+          "confirmation": "HT8WQ3",
+          "carrier": "Skyline Air"
+        },
+        "package": null,
+        "event": null
+      },
+      "edge": "past trip receipt"
+    }
+  },
+  {
+    "key": "p-035",
+    "account": "personal",
+    "subject": "Order placed: Lantern Goods LG-55102",
+    "snippet": "Order LG-55102 placed. Brass desk lamp. Expected delivery {{+5d}}. We will email when it ships.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Lantern Goods",
+          "email": "orders@lanterngoods.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 2.4,
+        "text": "Thanks for your order, Alex.\n\nOrder: LG-55102\nItem: Brass desk lamp, matte black x1   $89.00\nShipping: free\nEstimated delivery: {{+5d}}\n\nWe will send tracking when your parcel leaves our warehouse.\n\nLantern Goods",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "89.00",
+        "currency": "USD",
+        "merchant": "Lantern Goods",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "ordered",
+          "eta": "+5d",
+          "tracking": ""
+        },
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-036",
+    "account": "personal",
+    "subject": "Shipped: Hearthside Pottery order is on its way",
+    "snippet": "Tracking PG2208114 with ParcelGo. Your parcel is shipped and arrives {{+2d}}.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ParcelGo Tracking",
+          "email": "tracking@parcelgo.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 30,
+        "text": "Your parcel has shipped.\n\nSender: Hearthside Pottery\nCarrier: ParcelGo\nTracking number: PG2208114\nStatus: Shipped\nExpected delivery: {{+2d}}\n\nTrack your parcel at parcelgo.example/track.\n\nParcelGo",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "Hearthside Pottery",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "shipped",
+          "eta": "+2d",
+          "tracking": "PG2208114"
+        },
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-037",
+    "account": "personal",
+    "subject": "Out for delivery today: ParcelGo PG2208115",
+    "snippet": "Your Maple & Pine parcel is out for delivery today. Expected by 18:00. Tracking PG2208115.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ParcelGo Tracking",
+          "email": "tracking@parcelgo.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 0.2,
+        "text": "Good news. Your parcel is out for delivery.\n\nSender: Maple & Pine Home\nTracking: PG2208115\nStatus: Out for delivery\nExpected: today by 18:00\n\nIf you are not home, add a safe place note in the app. Your driver is Marisol.\n\nParcelGo",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "Maple & Pine Home",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "out_for_delivery",
+          "eta": "+0d",
+          "tracking": "PG2208115"
+        },
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-038",
+    "account": "personal",
+    "subject": "Delivered: your Bluebird Books parcel",
+    "snippet": "ParcelGo delivered PG2208116 at 11:24 yesterday. Left at the front door, photo proof in the app.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ParcelGo Tracking",
+          "email": "tracking@parcelgo.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 20,
+        "text": "Your parcel has been delivered.\n\nTracking: PG2208116\nDelivered: {{-1d}} at 11:24\nLeft at: front door, Unit 3\nProof: photo in the app\n\nIf this is not right, reply in the app within 48 hours.\n\nParcelGo",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "Bluebird Books",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "delivered",
+          "eta": "-1d",
+          "tracking": "PG2208116"
+        },
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-039",
+    "account": "personal",
+    "subject": "Delay: your ParcelGo parcel is running late",
+    "snippet": "PG2208117 is delayed by a weather hold at the regional hub. New estimate {{+4d}}.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ParcelGo Customer Care",
+          "email": "care@parcelgo.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 60,
+        "text": "We are sorry. Your parcel is delayed.\n\nTracking: PG2208117\nReason: weather hold at the regional hub\nNew estimate: {{+4d}}\n\nNo action is needed. We will notify you when it is out for delivery. You can change the delivery address in the app while the parcel is still with us.\n\nParcelGo Customer Care",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "Hearthside Pottery",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "delayed",
+          "eta": "+4d",
+          "tracking": "PG2208117"
+        },
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-040",
+    "account": "personal",
+    "subject": "Missed delivery: reschedule your ParcelGo parcel",
+    "snippet": "We missed you today. Pick a new date by {{+1d}} or the parcel goes back to the sender.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ParcelGo",
+          "email": "alerts@parcelgo.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 7,
+        "text": "Hi Alex,\n\nWe tried to deliver your parcel today, but no one was home and no safe place was set.\n\nTracking: PG2208118\nAttempt: today at 13:12\nStatus: failed attempt\n\nPlease choose a new delivery date by {{+1d}}. If you do not choose, the parcel returns to the depot and then to the sender.\n\nReschedule in the ParcelGo app or at parcelgo.example/reschedule.\n\nParcelGo",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": true,
+      "actionKind": "schedule",
+      "reason": "Failed delivery: choose a new date by {{+1d}}",
+      "due": "+1d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "failed_attempt",
+          "eta": "",
+          "tracking": "PG2208118"
+        },
+        "event": null
+      },
+      "edge": "failed delivery attempt needs reschedule"
+    }
+  },
+  {
+    "key": "p-041",
+    "account": "personal",
+    "subject": "Your return label for Corvid Electronics order CE-66019",
+    "snippet": "Return label ready. Drop off the box at any ParcelGo point by {{+7d}}. Refund follows arrival.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Corvid Electronics Returns",
+          "email": "returns@corvidelectronics.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 140,
+        "text": "Hi Alex,\n\nYour return label is ready.\n\nOrder: CE-66019\nItem: USB-C dock (returned)\nCarrier: ParcelGo\nReturn tracking: PG2208119\nDrop off by: {{+7d}}\n\nPrint the attached label, or show the QR code at any ParcelGo point. Your refund goes to Visa ending 4417 within 5 days of arrival.\n\nCorvid Electronics Returns",
+        "attachments": [
+          {
+            "filename": "return-label.pdf",
+            "mimeType": "application/pdf",
+            "size": 53120
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Return label ready, drop off by {{+7d}}",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "Corvid Electronics",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "return_label_ready",
+          "eta": "+7d",
+          "tracking": "PG2208119"
+        },
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-042",
+    "account": "personal",
+    "subject": "Customs fee to pay before your parcel can be delivered",
+    "snippet": "Import duty of $18.60 is due. Pay by {{+3d}} or the parcel goes back to the sender.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "ParcelGo Customs Desk",
+          "email": "customs@parcelgo.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 15,
+        "text": "Hi Alex,\n\nYour parcel is held at customs.\n\nTracking: PG2208120\nDeclared item value: $142.00\nDuties and handling fee: $18.60\nPay by: {{+3d}}\n\nPay in the ParcelGo app or at parcelgo.example/duty. If the fee is not paid in time, the parcel goes back to the sender.\n\nParcelGo Customs Desk",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "package",
+      "needsAction": true,
+      "actionKind": "pay",
+      "reason": "Pay $18.60 customs duty by {{+3d}}",
+      "due": "+3d",
+      "important": true,
+      "facts": {
+        "amount": "18.60",
+        "currency": "USD",
+        "merchant": "ParcelGo",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": {
+          "carrier": "ParcelGo",
+          "status": "customs_hold",
+          "eta": "+3d",
+          "tracking": "PG2208120"
+        },
+        "event": null
+      },
+      "edge": "customs fee to pay"
+    }
+  },
+  {
+    "key": "p-043",
+    "account": "personal",
+    "subject": "New sign-in to your Cobalt Mail account",
+    "snippet": "New sign-in from a Windows laptop near Chicago, IL. Not you? Change your password now.",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Cobalt Mail Security",
+          "email": "security@cobaltmail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 2.7,
+        "text": "Hi Alex,\n\nWe noticed a new sign-in to your account.\n\nDevice: Windows laptop (Chrome)\nLocation: Chicago, Illinois (approximate)\nTime: {{+0d}}\n\nIf this was you, you do not need to do anything.\nIf it was not you, open Security, then Devices, and sign out that device. Then change your password.\n\nCobalt Mail Security",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "security",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-044",
+    "account": "personal",
+    "subject": "Your Cobalt Mail password was changed",
+    "snippet": "The password for alex@personal.example was changed {{-1d}}. If this was not you, recover your account.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Cobalt Mail Security",
+          "email": "security@cobaltmail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 22,
+        "text": "Hi Alex,\n\nThe password for your account was changed {{-1d}}.\n\nIf you made this change, you do not need to do anything.\n\nIf you did not, use Account recovery at cobaltmail.example/recover. Your other devices have been signed out.\n\nCobalt Mail Security",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "security",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-045",
+    "account": "personal",
+    "subject": "Your verification code: 482910",
+    "snippet": "Use code 482910 to sign in. It expires in 10 minutes. Do not share it with anyone.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Cobalt Mail Security",
+          "email": "security@cobaltmail.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 1400,
+        "text": "Your verification code is 482910.\n\nIt expires in 10 minutes. Do not share this code with anyone. Cobalt Mail will never call you to ask for it.\n\nIf you did not try to sign in, you can ignore this email.\n\nCobalt Mail Security",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "security",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Code expired, no action needed",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "expired 2FA code"
+    }
+  },
+  {
+    "key": "p-046",
+    "account": "personal",
+    "subject": "Urgent: unusual activity. Your account will be locked",
+    "snippet": "Verify within 24 hours or your account will be locked. Click the link to confirm your details.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Northwind Security",
+          "email": "security-alert@northwind-bank-verify.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 11,
+        "text": "Dear Customer,\n\nWe detected unusual sign-in activity on your Northwind account. To protect your funds, your account will be LOCKED within 24 hours unless you verify your identity now.\n\nClick here and enter your card number, PIN and online banking password:\nhttps://northwind-bank-verify.example/secure/login\n\nFailure to verify will result in permanent suspension.\n\nNorthwind Security Team",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "security",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Likely phishing: do not click or enter details",
+      "due": "",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "phishing"
+    }
+  },
+  {
+    "key": "p-047",
+    "account": "personal",
+    "subject": "Thanksgiving plans?",
+    "snippet": "Are you coming home for the holidays? Dad needs the turkey size. Let me know by Friday. Love, Mom",
+    "unread": true,
+    "important": true,
+    "starred": false,
+    "userLabels": [
+      "Family"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Linda Morgan",
+          "email": "linda.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 14,
+        "text": "Hi sweetheart,\n\nAre you coming home for the holidays this year? Your dad wants to know whether to order the big turkey or the small one. Let me know by Friday so I can plan.\n\nAlso, can you bring the cranberry sauce from the farm shop? The good one.\n\nLove, Mom",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Mom asks if you are coming for the holidays, by Friday",
+      "due": "+4d",
+      "important": true,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-048",
+    "account": "personal",
+    "subject": "Re: Japan in March, are you in?",
+    "snippet": "Rough dates are 14 to 26 March. Are you in? I need to book flights by the 25th of November.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Travel"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Priya Nair",
+          "email": "priya.nair@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 70,
+        "text": "Hey! I am thinking about Japan in the spring. Kyoto, then Tokyo for a few days. Are you interested?\n\nPriya",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@personal.example"
+        },
+        "to": "priya.nair@mailbox.example",
+        "cc": "",
+        "hoursAgo": 50,
+        "text": "Maybe. Depends on dates and money. Can you send a rough list of cities?\n\nAlex",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Priya Nair",
+          "email": "priya.nair@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 3,
+        "text": "Ok. Rough dates are 14 to 26 March, Kyoto, Osaka and Tokyo. Flights are about $900 return from SFO.\n\nAre you in? I need to book flights by the 25th of November, so let me know!\n\nPriya",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Priya asks if you are in for the March trip; flights to book by Nov 25",
+      "due": "+9d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-049",
+    "account": "personal",
+    "subject": "Re: radiator in the bedroom",
+    "snippet": "We can send a plumber. Are you free the morning of {{+5d}}? I need a yes or no by Wednesday.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Family"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Alex Morgan",
+          "email": "alex@personal.example"
+        },
+        "to": "greg.halvorsen@oakridgeproperty.example",
+        "cc": "",
+        "hoursAgo": 60,
+        "text": "Hi Greg,\n\nThe radiator in the bedroom is making a knocking noise when the heating comes on. Is it something you can look at?\n\nThanks, Alex",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Greg Halvorsen",
+          "email": "greg.halvorsen@oakridgeproperty.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 6,
+        "text": "Hi Alex,\n\nWe can send a plumber. Are you free the morning of {{+5d}}, between 9 and 12? I need a yes or no by Wednesday, as the plumber books up fast.\n\nGreg Halvorsen\nOakridge Property Co.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Landlord asks if you can give access for the plumber, by Wednesday",
+      "due": "+5d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-050",
+    "account": "personal",
+    "subject": "Re: Dad's 70th: final plan",
+    "snippet": "Ben: Booked the room at the Harbour Inn. See everyone there. Nadia and Tom both confirmed.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Family"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Nadia Khan",
+          "email": "nadia.khan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 200,
+        "text": "Ok, I can host the lunch at mine. Who is bringing the cake?",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Tom Reilly",
+          "email": "tom.reilly@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 170,
+        "text": "I will bring the cake. Can someone do drinks? I cannot carry more than one crate.",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Linda Morgan",
+          "email": "linda.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 150,
+        "text": "Thank you all. Dad thinks we are doing this for him, which is the plan. Ben, can you find a room for the evening?",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Morgan",
+          "email": "ben.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 110,
+        "text": "Looking at the Harbour Inn. Room for 22 people, with a late check-out. Holding it until Friday.",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ayesha Morgan",
+          "email": "ayesha.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 80,
+        "text": "Can we get the time right? I have a flight that lands at 14:30. Lunch at 13:00 is fine for me.",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Nadia Khan",
+          "email": "nadia.khan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 30,
+        "text": "Lunch at 13:00 works. Alex, are you still bringing the speaker?",
+        "attachments": []
+      },
+      {
+        "from": {
+          "name": "Ben Morgan",
+          "email": "ben.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 4,
+        "text": "Great, booked the room. See everyone there.",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "group thread with six or more messages"
+    }
+  },
+  {
+    "key": "p-051",
+    "account": "personal",
+    "subject": "Owen's housewarming: RSVP by Thursday",
+    "snippet": "Housewarming on {{+5d}} at 19:00. Please RSVP by {{+3d}}. Bring a bottle and your old board games.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Owen Hart",
+          "email": "owen.hart@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 90,
+        "text": "Hi Alex,\n\nWe finally have keys. Come to the housewarming on {{+5d}} at 7 pm.\n\nWhere: 41 Ferncliff Road, Apt 2B\nWhen: {{+5d}}, 19:00 onwards\n\nPlease RSVP by {{+3d}} so I know how much pasta to make. Reply yes or no is fine.\n\nOwen",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "calendar",
+      "needsAction": true,
+      "actionKind": "rsvp",
+      "reason": "RSVP to Owen's housewarming by {{+3d}}",
+      "due": "+3d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": {
+          "title": "Owen's housewarming",
+          "starts": "+5d 19:00",
+          "location": "41 Ferncliff Road, Apt 2B"
+        }
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-052",
+    "account": "personal",
+    "subject": "Diwali photos are in the family album",
+    "snippet": "Uploaded the Diwali photos to the shared family album. Look under Diwali 2026. Lots of cousins.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Family"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Ravi Morgan",
+          "email": "ravi.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 180,
+        "text": "Hi all,\n\nI uploaded the Diwali photos to the shared family album. They are under Diwali 2026. Some are blurry, sorry about that.\n\nThanks for coming. Ben, the sparklers were your idea. We have the evidence.\n\nDad",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-053",
+    "account": "personal",
+    "subject": "Can I borrow your ladder this weekend?",
+    "snippet": "I'm painting the hallway. Could I pick up your ladder Saturday morning and return it Sunday night?",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Dev Patel",
+          "email": "dev.patel@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 12,
+        "text": "Hey Alex,\n\nAre you around this weekend? I'm painting the hallway and I need a ladder. I can pick it up Saturday morning and bring it back Sunday night.\n\nNo worries if not. I'll ask around.\n\nDev",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Dev asks to borrow your ladder this weekend",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-054",
+    "account": "personal",
+    "subject": "Did the garage look at the front tyre?",
+    "snippet": "Beta, the car was pulling left on the highway. Did the garage look at the front tyre? Dad",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Ravi Morgan",
+          "email": "ravi.morgan@mailbox.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 30,
+        "text": "Beta,\n\nDid the garage look at the front tyre? The car was pulling left on the highway last weekend. Let me know when you have a minute.\n\nDad",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "person",
+      "needsAction": true,
+      "actionKind": "reply",
+      "reason": "Dad asks if the garage checked the front tyre",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-055",
+    "account": "personal",
+    "subject": "Reminder: appointment with Dr. Hale on {{+3d}}",
+    "snippet": "Annual check-up with Dr. Hale on {{+3d}} at 10:30. Please arrive 10 minutes early.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Ashfield Medical Centre",
+          "email": "reminders@ashfieldmedical.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 20,
+        "text": "Hello Alex,\n\nThis is a reminder of your appointment.\n\nDoctor: Dr. Hale\nDate: {{+3d}}\nTime: 10:30\nLocation: Ashfield Medical Centre, Room 4\n\nPlease arrive 10 minutes early with your insurance card. To cancel, call the front desk.\n\nAshfield Medical Centre",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "calendar",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "Check-up with Dr. Hale on {{+3d}} at 10:30",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": {
+          "title": "Annual check-up with Dr. Hale",
+          "starts": "+3d 10:30",
+          "location": "Ashfield Medical Centre, Room 4"
+        }
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-056",
+    "account": "personal",
+    "subject": "Brookfield Weekly: winter concert, bake sale and lost property",
+    "snippet": "Winter concert on 4 December. Song sign-up is open until {{+10d}}. Bake sale on Friday after pick-up.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Family",
+      "News"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Brookfield Primary PTA",
+          "email": "news@brookfieldprimary.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 36,
+        "text": "Dear families,\n\nHere is what is happening this week.\n\n- Winter concert: Thursday 4 December, 6 pm, in the gym. Song sign-up is open until {{+10d}}.\n- Bake sale: Friday after pick-up. Cookie donations welcome.\n- Lost property: a blue raincoat, size 8, is in the office.\n\nThank you,\nBrookfield PTA\n\nYou receive this because your child attends Brookfield Primary.",
+        "attachments": [],
+        "unsubscribe": "https://brookfieldprimary.example/unsub"
+      }
+    ],
+    "expect": {
+      "category": "newsletter",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": "newsletter mentions a deadline but needs no reply"
+    }
+  },
+  {
+    "key": "p-057",
+    "account": "personal",
+    "subject": "Thank you for your donation: receipt HAT-20417",
+    "snippet": "Donation of $50.00 received {{-3d}}. Receipt for your tax records is attached.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [
+      "Receipts"
+    ],
+    "messages": [
+      {
+        "from": {
+          "name": "Harbor Animal Trust",
+          "email": "receipts@harboranimaltrust.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 74,
+        "text": "Dear Alex,\n\nThank you for your gift of $50.00 on {{-3d}}.\n\nReceipt number: HAT-20417\nAmount: $50.00\nPayment: Visa ending 4417\nGift type: one-time\n\nHarbor Animal Trust is a registered charity. No goods or services were given in return, so the gift may be tax deductible. Keep this email for your records.\n\nWith thanks,\nHarbor Animal Trust",
+        "attachments": [
+          {
+            "filename": "receipt-HAT-20417.pdf",
+            "mimeType": "application/pdf",
+            "size": 61002
+          }
+        ]
+      }
+    ],
+    "expect": {
+      "category": "finance",
+      "needsAction": false,
+      "actionKind": "none",
+      "reason": "",
+      "due": "",
+      "important": false,
+      "facts": {
+        "amount": "50.00",
+        "currency": "USD",
+        "merchant": "Harbor Animal Trust",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-058",
+    "account": "personal",
+    "subject": "Reminder: 'The Glass Orchard' is due {{+1d}}",
+    "snippet": "Your library book is due {{+1d}}. Renew it online or return it to any branch to avoid fines.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Riverside Public Library",
+          "email": "notices@riverside-library.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 26,
+        "text": "Hello Alex,\n\nThis is a reminder that the following item is due back on {{+1d}}:\n\nTitle: The Glass Orchard\nBarcode: 3390042117\nBranch: Riverside Central\n\nYou can renew it once more in the library app or at riverside-library.example/account. Overdue items cost $0.25 per day.\n\nRiverside Public Library",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Return or renew The Glass Orchard by {{+1d}}",
+      "due": "+1d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-059",
+    "account": "personal",
+    "subject": "Your car is due for a service in 2 weeks",
+    "snippet": "Your blue hatchback is due for its 30,000 mile service by {{+14d}}. Book online or reply with a day.",
+    "unread": false,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Hillcrest Motors Service Desk",
+          "email": "service@hillcrestmotors.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 48,
+        "text": "Hi Alex,\n\nYour vehicle is due for its 30,000 mile service.\n\nVehicle: blue hatchback (plate on file)\nService due: by {{+14d}}, or at 30,000 miles, whichever comes first\nEstimate: from $189\n\nBook a slot in our online calendar, or reply to this email with a day that suits you.\n\nHillcrest Motors Service Desk",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "schedule",
+      "reason": "Book the 30,000 mile service by {{+14d}}",
+      "due": "+14d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  },
+  {
+    "key": "p-060",
+    "account": "personal",
+    "subject": "Register your Brightwave kettle to activate your warranty",
+    "snippet": "Your warranty is not active yet. Register the Pulse kettle by {{+20d}}. Takes about two minutes.",
+    "unread": true,
+    "important": false,
+    "starred": false,
+    "userLabels": [],
+    "messages": [
+      {
+        "from": {
+          "name": "Brightwave Appliances",
+          "email": "support@brightwave.example"
+        },
+        "to": "alex@personal.example",
+        "cc": "",
+        "hoursAgo": 510,
+        "text": "Hi Alex,\n\nThank you for buying the Brightwave Pulse kettle.\n\nYour extended warranty is not active yet. To activate it, register the product by {{+20d}}.\n\nRegistration takes about two minutes. You will need the serial number on the base (BW-PK-22018744) and your purchase date.\n\nIf you do not register, you keep the standard 1-year warranty.\n\nBrightwave Appliances",
+        "attachments": []
+      }
+    ],
+    "expect": {
+      "category": "notification",
+      "needsAction": true,
+      "actionKind": "review",
+      "reason": "Register the Brightwave kettle warranty by {{+20d}}",
+      "due": "+20d",
+      "important": false,
+      "facts": {
+        "amount": "",
+        "currency": "",
+        "merchant": "",
+        "renewsOn": "",
+        "trialEndsOn": "",
+        "priceChange": "",
+        "trip": null,
+        "package": null,
+        "event": null
+      },
+      "edge": ""
+    }
+  }
+]

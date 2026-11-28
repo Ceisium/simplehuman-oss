@@ -1,0 +1,350 @@
+[
+{"key":"w-001","account":"work","subject":"Homepage hero: which direction for Harbor & Pine?","snippet":"Two hero directions are in the Canvasly file. Sam wants B, I want A. Need your pick before tomorrow's 3pm call.","unread":true,"important":true,"starred":true,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"alex@studio.example","cc":"sam@studio.example","hoursAgo":52,"text":"Hi Alex,\n\nI put two hero directions in the Canvasly file for Harbor & Pine.\n\nA is the product in use: the kettle on the bench, real hands, warm light.\nB is the abstract map: flat colour, the route lines, no people.\n\nSam likes B because it reads more like a brand. I like A because it sells the feeling of the product. We both think the other one is fine, which is why we need you.\n\nCan you look before the 3pm call tomorrow and tell me which one you would ship?\n\nThanks,\nMaya","attachments":[{"filename":"hero-options-v3.png","mimeType":"image/png","size":1843220}]},
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"alex@studio.example","cc":"sam@studio.example","hoursAgo":3.5,"text":"Following up on this.\n\nTomas asked for a decision by Friday so the photo shoot can be briefed. Even a gut call helps now, and we can refine later.\n\n> On Sat, Nov 14, Maya Chen wrote:\n> Two hero directions are in the Canvasly file.\n\nMaya","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Maya needs your pick between two hero directions","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Two-message thread where the second message is a follow-up; a reply is owed"}},
+
+{"key":"w-002","account":"work","subject":"Question on milestone 3 timing","snippet":"Could milestone 3 slip two weeks if the photo shoot moves? Procurement wants to know before the budget review.","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Tomas Berg","email":"tomas.berg@harborpine.example"},"to":"alex@studio.example","cc":"","hoursAgo":6,"text":"Hi Alex,\n\nQuick question. If the photo shoot moves to the first week of December, can milestone 3 slip by two weeks as well? Our procurement team wants to know before the budget review on the 25th.\n\nNo need for a long answer. A yes or no and a rough date is enough.\n\nBest,\nTomas\n\nTomas Berg\nHead of Brand, Harbor & Pine","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Client asks if milestone 3 can slip two weeks","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Client asks a yes or no question with a short deadline in the body but no due token"}},
+
+{"key":"w-003","account":"work","subject":"Onboarding prototype: is the consent step clear?","snippet":"Can you check the consent step on screen 4? Hannah also asks for a 45 minute accessibility walk-through on Thursday.","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Lena Fischer","email":"lena@fieldnote.example"},"to":"alex@studio.example","cc":"","hoursAgo":20,"text":"Hi Alex,\n\nThe onboarding prototype is ready for review. Could you go through the screens and tell me if the consent step is clear? Our clinicians say the wording on screen 4 sounds like a legal form, not a human.\n\nThe link is in the Canvasly file, page 'Consent flow'.\n\nLena\n\nLena Fischer\nProduct Lead, Fieldnote Health","attachments":[]},
+{"from":{"name":"Lena Fischer","email":"lena@fieldnote.example"},"to":"alex@studio.example","cc":"","hoursAgo":4,"text":"Also, Hannah from our clinical team asks if you can do a short accessibility walk-through on Thursday. Would 45 minutes work?\n\n> On Mon, Nov 9, Alex Morgan wrote:\n> Thanks Lena. I will go through the prototype this week.\n\nLena","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Lena asks for consent step feedback and a Thursday walk-through","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Two-message client thread with a quoted reply from Alex; the newest message asks a new question"}},
+
+{"key":"w-004","account":"work","subject":"Re: Export modal empty states","snippet":"Empty states are wired up. Can you look at the new mobile spacing so I can open the PR today?","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Priya Raman","email":"priya@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":70,"text":"Hi Alex,\n\nI've wired up the empty states from the spec. Before I open the PR, can you review the copy and the illustration spacing? Nothing is urgent until we cut the release branch.\n\nPriya","attachments":[]},
+{"from":{"name":"Alex Morgan","email":"alex@studio.example"},"to":"priya@studio.example","cc":"","hoursAgo":60,"text":"Copy is good. The spacing under the illustration is too tight on mobile. Move it 8px down and the CTA will breathe more.\n\nAlex","attachments":[]},
+{"from":{"name":"Priya Raman","email":"priya@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":30,"text":"> On Fri, Nov 13, Alex Morgan wrote:\n> The spacing under the illustration is too tight on mobile.\n\nDone. Moved it 8px down and checked on a 375 wide screen. The CTA now sits above the fold on the small phones too.\n\nCan you look at the new version before I open the PR? Screenshots are in the Pinglet thread.\n\nPriya","attachments":[{"filename":"empty-state-mobile.png","mimeType":"image/png","size":640112}]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"review","reason":"Priya wants you to review the mobile spacing before she opens the PR","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Multi-message thread where Alex replied earlier but the colleague replied last, so a review is owed"}},
+
+{"key":"w-005","account":"work","subject":"Thursday sync: can we move it?","snippet":"Can we move Thursday's product sync to 11:30? Backup is Friday 9:30. Need your availability by end of day.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Sam Ortiz","email":"sam@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":9,"text":"Alex, can we move Thursday's product sync from 10:00 to 11:30? Ruth needs the morning for interviews and I want Maya in the room for the roadmap section.\n\nIf 11:30 does not work, Friday at 9:30 is my backup.\n\nSam","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"schedule","reason":"Sam asks to move Thursday's sync to 11:30","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Scheduling ask with a fallback time; no calendar invite has been sent yet"}},
+
+{"key":"w-006","account":"work","subject":"Icon set: keep the old one or switch?","snippet":"Need a decision: keep the old icon set, or switch and pay for a second 16px cut? Dev will start on it today.","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Dev Patel","email":"dev@studio.example"},"to":"alex@studio.example","cc":"maya@studio.example","hoursAgo":300,"text":"Morning. The new icon set from the vendor is 40% smaller in file size, but we lose the outline weight on the 16px sizes. Thoughts?\n\nDev","attachments":[]},
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"dev@studio.example","cc":"alex@studio.example","hoursAgo":240,"text":"> On Thu, Nov 6, Dev Patel wrote:\n> we lose the outline weight on the 16px sizes.\n\nI like the new set. Outline weight can be fixed in the export settings.\n\nMaya","attachments":[]},
+{"from":{"name":"Dev Patel","email":"dev@studio.example"},"to":"maya@studio.example","cc":"alex@studio.example","hoursAgo":170,"text":"Tried that. It looks fine at 24px but goes blurry at 16px. We would need a second 16px cut.\n\nDev","attachments":[]},
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"dev@studio.example","cc":"alex@studio.example","hoursAgo":150,"text":"A second cut is about two days of work on the design side, so it moves Friday's handover. I can do it but I need to know today.\n\nMaya","attachments":[]},
+{"from":{"name":"Dev Patel","email":"dev@studio.example"},"to":"alex@studio.example","cc":"maya@studio.example","hoursAgo":1.1,"text":"We need a decision. Alex, you have the final call on this one. Old set, or new set with the extra 16px cut? I will start on whichever you choose today.\n\nDev","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Dev needs your decision on the icon set today","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Five-message thread with a decision request addressed to Alex in the last message"}},
+
+{"key":"w-007","account":"work","subject":"Q4 headcount plan: comments by Monday?","snippet":"Please check your line in the Q4 headcount plan. Comments by Monday noon so Jordan can take it to leadership on Tuesday.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Jordan Liu","email":"jordan@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":26,"text":"Hi Alex,\n\nI have attached the Q4 headcount plan for design and product. Please check your line. We have you down for one contractor hour block per week instead of the two you asked for.\n\nIf you can send comments by Monday noon, I can put the final version in front of leadership on Tuesday.\n\nThanks,\nJordan","attachments":[{"filename":"headcount-q4-draft.xlsx","mimeType":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet","size":96412}]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Jordan wants comments on your line in the Q4 headcount plan","due":"+7d","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Ops request with a Monday deadline; the deadline is a week out"}},
+
+{"key":"w-008","account":"work","subject":"October hours and rate question","snippet":"I have 62 hours on Harbor & Pine for October. The sheet says 85 an hour, the contract says 90. Which rate should I use?","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Noor Haddad","email":"noor@haddadco.example"},"to":"alex@studio.example","cc":"","hoursAgo":48,"text":"Hi Alex,\n\nI have logged 62 hours on the Harbor & Pine export work for October. The invoice is ready. One question: the rate in the sheet is 85, but the contract says 90 from September. Which one should I use?\n\nNoor","attachments":[]},
+{"from":{"name":"Noor Haddad","email":"noor@haddadco.example"},"to":"alex@studio.example","cc":"","hoursAgo":22,"text":"Sorry, one more thing. I can send the invoice tomorrow if you confirm the rate. Happy to adjust it if the sheet is the right one.\n\nNoor","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Noor asks which hourly rate to use on the October invoice","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Contractor follow-up; the rate conflict between sheet and contract is the question"}},
+
+{"key":"w-009","account":"work","subject":"Usage rights wording for the poster series","snippet":"Can you resend the usage rights wording? The board wants to know if 'worldwide, two years' includes packaging print.","unread":true,"important":false,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Ellis Warren","email":"ellis@lanternworks.example"},"to":"alex@studio.example","cc":"","hoursAgo":96,"text":"Hi Alex,\n\nCould you send the usage rights wording again? The one in the proposal says 'worldwide, two years'. Our board wants to know if that covers print on packaging. We do not want to guess.\n\nThanks,\nEllis Warren\nFounder, Lanternworks","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Client asks if the usage rights cover packaging print","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Client question about the meaning of contract wording, not a new request"}},
+
+{"key":"w-010","account":"work","subject":"Re: Pricing page copy (final)","snippet":"Can you check the FAQ claims and the annual discount footnote before Thursday? Legal wants the wording first.","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"sam@studio.example","cc":"alex@studio.example","hoursAgo":400,"text":"Copy draft is in the doc. Sam, can you check the plan names? Alex, the FAQ is yours from the first pass.","attachments":[]},
+{"from":{"name":"Sam Ortiz","email":"sam@studio.example"},"to":"maya@studio.example","cc":"alex@studio.example","hoursAgo":260,"text":"Plan names are fine, but 'Studio' sounds like the tier we already use for Enterprise. Can we rename it?","attachments":[]},
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"sam@studio.example","cc":"alex@studio.example","hoursAgo":180,"text":"> On Wed, Nov 4, Sam Ortiz wrote:\n> Can we rename it?\n\nWe can rename the middle plan to 'Team'. I will change it in the Canvasly frame.\n\nMaya","attachments":[]},
+{"from":{"name":"Sam Ortiz","email":"sam@studio.example"},"to":"maya@studio.example","cc":"alex@studio.example","hoursAgo":140,"text":"Team works. Alex, can you check the claims in question 3 of the FAQ before this goes to legal?","attachments":[]},
+{"from":{"name":"Sam Ortiz","email":"sam@studio.example"},"to":"alex@studio.example","cc":"maya@studio.example","hoursAgo":71,"text":"Also add a footnote on the annual discount. Legal asked for it. Can you confirm the wording before Thursday? Maya and I are locked out of the doc for an hour today, so please reply here.\n\nSam","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Sam asks you to check FAQ claims and the discount footnote before Thursday","due":"+3d","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Five-message thread; the earlier plan-name discussion is resolved, the last message asks Alex for two new checks"}},
+
+{"key":"w-011","account":"work","subject":"Interview panel: Wednesday?","snippet":"Can you sit on the senior designer panel on Wednesday at 1pm? It is 45 minutes. Thursday morning is the backup.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Ruth Adeyemi","email":"ruth@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":130,"text":"Hi Alex,\n\nWe have a candidate for the senior designer role on Wednesday at 1pm. Can you sit on the panel for the portfolio part? It is 45 minutes and I will send the rubric.\n\nIf Wednesday is no good, Thursday morning also works.\n\nRuth","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"schedule","reason":"Ruth asks you to join the Wednesday interview panel","due":"+2d","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Scheduling ask for an interview panel; deadline is the Wednesday slot"}},
+
+{"key":"w-012","account":"work","subject":"Roadmap deck: slide 6 numbers look wrong","snippet":"Slide 6 says 14 features shipped last quarter, but the changelog says 11. Can you check the source before the board send?","unread":false,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Sam Ortiz","email":"sam@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":190,"text":"Alex, slide 6 says we shipped 14 features last quarter. The changelog says 11. Can you check the source before I send the deck to the board? I think the extra three are internal tools, and we should not count those.\n\nSam","attachments":[{"filename":"roadmap-q3-deck.pdf","mimeType":"application/pdf","size":2044800}]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Sam asks you to check slide 6 before the board deck goes out","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Colleague asks for a fact check; the answer is in the changelog"}},
+
+{"key":"w-013","account":"work","subject":"Question on the data retention line","snippet":"Can the data retention line in the intake flow say 'seven years'? Legal says the policy changed in September.","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Hannah Brooks","email":"hannah.brooks@fieldnote.example"},"to":"alex@studio.example","cc":"lena@fieldnote.example","hoursAgo":230,"text":"Hi Alex,\n\nOn the intake flow, the data retention line on screen 6 still says 'five years'. Our legal team says the policy changed in September. Can the copy say 'seven years' before the clinical review?\n\nThanks,\nHannah Brooks\nClinical Operations, Fieldnote Health","attachments":[]}
+],
+"expect":{"category":"person","needsAction":true,"actionKind":"reply","reason":"Hannah asks to change the retention copy to seven years","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Client asks for a copy change that affects legal wording"}},
+
+{"key":"w-014","account":"work","subject":"Re: Icon export sizes for the store listing","snippet":"Use the 1024 square icon. Export 180, 120 and 87 from it. The store applies its own mask.","unread":false,"important":false,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Dev Patel","email":"dev@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":480,"text":"Which sizes do you want for the store listing? The vendor sent four options.\n\nDev","attachments":[]},
+{"from":{"name":"Dev Patel","email":"dev@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":300,"text":"Also, do you want the 1024 with or without the rounded corners? The store rejects rounded ones.\n\nDev","attachments":[]},
+{"from":{"name":"Alex Morgan","email":"alex@studio.example"},"to":"dev@studio.example","cc":"","hoursAgo":240,"text":"Use the 1024 square. Export 180, 120 and 87 from it. The store applies its own mask anyway.\n\n> On Mon, Nov 2, Dev Patel wrote:\n> Also, do you want the 1024 with or without the rounded corners?\n\nAlex","attachments":[]}
+],
+"expect":{"category":"person","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Alex replied last, so no reply is owed"}},
+
+{"key":"w-015","account":"work","subject":"Re: Kickoff agenda","snippet":"Agenda attached. Kickoff is Thursday 10:00 on Zoom, 90 minutes. Let me know if you want anything moved.","unread":false,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Tomas Berg","email":"tomas.berg@harborpine.example"},"to":"alex@studio.example","cc":"","hoursAgo":700,"text":"Can you send an agenda for the kickoff? Procurement wants to see the three workstreams on paper.\n\nTomas","attachments":[]},
+{"from":{"name":"Tomas Berg","email":"tomas.berg@harborpine.example"},"to":"alex@studio.example","cc":"","hoursAgo":520,"text":"Also please add a slot for brand guidelines. Our CMO will ask about it.\n\nTomas","attachments":[]},
+{"from":{"name":"Alex Morgan","email":"alex@studio.example"},"to":"tomas.berg@harborpine.example","cc":"","hoursAgo":410,"text":"I will draft it today. Three workstreams: brand system, web, and photo. The brand slot is 30 minutes after lunch.\n\nAlex","attachments":[]},
+{"from":{"name":"Alex Morgan","email":"alex@studio.example"},"to":"tomas.berg@harborpine.example","cc":"","hoursAgo":350,"text":"> On Sun, Nov 1, Tomas Berg wrote:\n> Also please add a slot for brand guidelines.\n\nAgenda attached, with the brand slot added. Kickoff is Thursday 10:00 on Zoom, 90 minutes. Let me know if you want anything moved.\n\nAlex","attachments":[{"filename":"kickoff-agenda.pdf","mimeType":"application/pdf","size":88211}]}
+],
+"expect":{"category":"person","needsAction":false,"actionKind":"none","reason":"","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Client thread with four messages; Alex sent the last one, so no reply is owed"}},
+
+{"key":"w-016","account":"work","subject":"Moodboard files for the photo shoot","snippet":"Sent. The folder is in Projects, Harbor and Pine, Moodboard. Let me know if the print proof needs changes.","unread":false,"important":false,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":150,"text":"Can you send the moodboard PNGs at full size? The printer wants 300dpi for the lookbook.\n\nMaya","attachments":[]},
+{"from":{"name":"Alex Morgan","email":"alex@studio.example"},"to":"maya@studio.example","cc":"","hoursAgo":96,"text":"Sent. The folder is in Projects, Harbor and Pine, Moodboard. Let me know if the print proof needs changes.\n\n> On Wed, Nov 11, Maya Chen wrote:\n> Can you send the moodboard PNGs at full size?\n\nAlex","attachments":[{"filename":"moodboard-full-300dpi.zip","mimeType":"application/zip","size":48200331}]}
+],
+"expect":{"category":"person","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Alex already replied with the files; the thread is waiting on Maya, so nothing is owed"}},
+
+{"key":"w-017","account":"work","subject":"Retainer agreement for signature","snippet":"Retainer agreement for Harbor & Pine is ready. Please sign by {{+2d}}. The signing link is in this email.","unread":true,"important":true,"starred":true,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Olivia Park","email":"olivia.park@harborpine.example"},"to":"alex@studio.example","cc":"tomas.berg@harborpine.example","hoursAgo":14,"text":"Hi Alex,\n\nThe retainer agreement for Harbor & Pine is ready for signature. The fee schedule is in Section 4 and matches the proposal you approved.\n\nPlease sign by {{+2d}} so we can start on the first of December. The signing link is at https://harborpine.example/sign/retainer-v4. A signed copy comes back to you automatically.\n\nBest,\nOlivia Park\nLegal Counsel, Harbor & Pine","attachments":[{"filename":"retainer-agreement-v4.pdf","mimeType":"application/pdf","size":412880}]}
+],
+"expect":{"category":"work","needsAction":true,"actionKind":"sign","reason":"Sign the Harbor & Pine retainer by {{+2d}}","due":"+2d","important":true,"facts":{"amount":"","currency":"","merchant":"Harbor & Pine","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Signature request with a hard start date; the fee amount is in the PDF, not the body"}},
+
+{"key":"w-018","account":"work","subject":"Approve expense EXP-2231 (Priya Raman, $486.10)","snippet":"Expense EXP-2231 for $486.10 needs your approval. It was due yesterday. Payroll runs Friday.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Studio Expenses","email":"expenses@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":40,"text":"Hi Alex,\n\nPriya Raman submitted expense report EXP-2231 for $486.10. It covers train fare and two hotel nights for the Lisbon workshop. Receipts are attached.\n\nThe approval was due {{-1d}}. Please approve or reject it so payroll can pay it on Friday.\n\nThis is an automated message from Studio Expenses.","attachments":[{"filename":"receipts-exp-2231.pdf","mimeType":"application/pdf","size":1240220}]}
+],
+"expect":{"category":"work","needsAction":true,"actionKind":"approve","reason":"Expense EXP-2231 ($486.10) is overdue for your approval","due":"-1d","important":false,"facts":{"amount":"486.10","currency":"USD","merchant":"Studio Travel","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Overdue approval; payroll depends on it"}},
+
+{"key":"w-019","account":"work","subject":"Access request: Noor Haddad, Canvasly enterprise admin","snippet":"Noor Haddad requests Canvasly enterprise admin access for the Harbor & Pine export. Approve or deny by {{+3d}}.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"IT Helpdesk","email":"it@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":8,"text":"Hello,\n\nNoor Haddad has asked for admin access to the Canvasly enterprise workspace. As the workspace owner, you need to approve it.\n\nReason given: she is running the export for Harbor & Pine and needs to move files between projects.\n\nApprove or deny in the portal by {{+3d}}. After that the request closes, and Noor has to ask again.\n\nIT Helpdesk","attachments":[]}
+],
+"expect":{"category":"work","needsAction":true,"actionKind":"approve","reason":"Approve Canvasly admin access for Noor Haddad","due":"+3d","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Access request from a contractor; approval is a privileged action"}},
+
+{"key":"w-020","account":"work","subject":"Approval requested: PR #418 Export modal empty states","snippet":"Priya Raman requests your approval on PR #418. Checks passed. Please review by {{+1d}}, the release branch cuts then.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Codehub","email":"notify@codehub.example"},"to":"alex@studio.example","cc":"","hoursAgo":2.5,"text":"Priya Raman requested your approval on PR #418 in studio/web-app.\n\nTitle: Export modal empty states\nChanges: 6 files, +212 -48\nChecks: 14 of 14 passed\n\nYou are a required reviewer for changes under /design-tokens. Two files in that folder changed.\n\nPlease review by {{+1d}}, the release branch cuts then.\n\nYou receive this because you are a required reviewer.","attachments":[]}
+],
+"expect":{"category":"work","needsAction":true,"actionKind":"approve","reason":"Approve PR #418, you are a required reviewer for design tokens","due":"+1d","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Code approval where the reviewer is required by path rule"}},
+
+{"key":"w-021","account":"work","subject":"Q3 design budget overspend: sign-off needed","snippet":"Q3 design budget closed 9% over plan. Sign-off form was due {{-3d}}. The quarter report is waiting on it.","unread":false,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Jordan Liu","email":"jordan@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":310,"text":"Hi Alex,\n\nThe design budget for Q3 closed 9% over plan. Most of the overspend is the Canvasly seats and the photo shoot deposit. Leadership needs your signed budget sign-off form before the quarter report goes out.\n\nYour sign-off was due {{-3d}}. The quarter report is already a week late because of it. Can you approve the form today?\n\nThanks,\nJordan","attachments":[{"filename":"q3-design-budget-signoff.pdf","mimeType":"application/pdf","size":220449}]}
+],
+"expect":{"category":"work","needsAction":true,"actionKind":"approve","reason":"Sign off the Q3 design budget overspend, overdue since {{-3d}}","due":"-3d","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Overdue budget approval that blocks a leadership report"}},
+
+{"key":"w-022","account":"work","subject":"Invitation: Harbor & Pine brand kickoff","snippet":"Kickoff on {{+3d}} at 10:00 on Zoom. Please accept so procurement can see who is attending.","unread":true,"important":true,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Tomas Berg","email":"tomas.berg@harborpine.example"},"to":"alex@studio.example","cc":"","hoursAgo":16,"text":"You are invited to Harbor & Pine brand kickoff.\n\nWhen: {{+3d}}, 10:00 to 11:30\nWhere: Zoom\nOrganiser: Tomas Berg\n\nThe agenda is in the PDF from earlier. Please accept so procurement can see who is in the room.\n\nJoin: https://harborpine.example/meet/kickoff","attachments":[]}
+],
+"expect":{"category":"calendar","needsAction":true,"actionKind":"rsvp","reason":"Accept the Harbor & Pine kickoff invite","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":{"title":"Harbor & Pine brand kickoff","starts":"+3d 10:00","location":"Zoom"}},"edge":"Client invite that needs a response for procurement"}},
+
+{"key":"w-023","account":"work","subject":"Invitation: Design critique (Wed, 2pm, Room 4)","snippet":"Design critique on {{+2d}} from 14:00 to 15:00 in Room 4. Bring the hero options and the icon set.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"alex@studio.example","cc":"sam@studio.example, dev@studio.example","hoursAgo":5,"text":"Maya Chen invites you to Design critique.\n\nWhen: {{+2d}}, 14:00 to 15:00\nWhere: Room 4\n\nBring the hero options and the icon set. We will decide the icon question in the room if nobody has made the call by then.\n\nAccept or decline in your calendar.","attachments":[]}
+],
+"expect":{"category":"calendar","needsAction":true,"actionKind":"rsvp","reason":"Accept or decline the design critique on {{+2d}}","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":{"title":"Design critique","starts":"+2d 14:00","location":"Room 4"}},"edge":"Internal invite with no response yet"}},
+
+{"key":"w-024","account":"work","subject":"Updated invitation: Roadmap review moved to {{+4d}}","snippet":"The roadmap review moved to {{+4d}} at 11:30 in Room 2. Please accept the new time.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Sam Ortiz","email":"sam@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":11,"text":"The roadmap review has moved.\n\nNew time: {{+4d}}, 11:30 to 12:30, Room 2.\n\nPlease accept the new time. The old Monday slot is cancelled.\n\nSam","attachments":[]}
+],
+"expect":{"category":"calendar","needsAction":true,"actionKind":"rsvp","reason":"Accept the moved roadmap review on {{+4d}}","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":{"title":"Roadmap review","starts":"+4d 11:30","location":"Room 2"}},"edge":"Rescheduled invite; the response is needed because the time changed"}},
+
+{"key":"w-025","account":"work","subject":"Notes: Fieldnote Health weekly sync","snippet":"Decisions and next steps from Thursday. Next steps sit with Hannah and the product team, not with you this week.","unread":false,"important":false,"starred":false,"userLabels":["Projects"],
+"messages":[
+{"from":{"name":"Lena Fischer","email":"lena@fieldnote.example"},"to":"alex@studio.example","cc":"hannah.brooks@fieldnote.example","hoursAgo":170,"text":"Here are the notes from Thursday's sync.\n\nDecisions:\n- Consent step copy goes to clinical review.\n- Pilot starts in January.\n\nNext steps:\n- Hannah books the accessibility walk-through.\n- The product team sends the revised flow.\n\nThe next steps sit with Hannah and the product team, not with you this week. Read these for context.\n\nLena","attachments":[]}
+],
+"expect":{"category":"calendar","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":{"title":"Fieldnote Health weekly sync","starts":"-7d 10:00","location":"Video call"}},"edge":"Meeting notes with action items for other people; no reply or action is owed by Alex"}},
+
+{"key":"w-026","account":"work","subject":"Invitation: 1:1 Alex and Ruth","snippet":"Ruth invites you to a 1:1 on {{+7d}} at 09:30 in Room 1. No prep needed.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Ruth Adeyemi","email":"ruth@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":60,"text":"Ruth Adeyemi invites you to a 1:1.\n\nWhen: {{+7d}}, 09:30 to 10:00\nWhere: Room 1\n\nWe will talk about the senior designer hire and your review timing. No prep needed.\n\nRuth","attachments":[]}
+],
+"expect":{"category":"calendar","needsAction":true,"actionKind":"rsvp","reason":"Accept Ruth's 1:1 on {{+7d}}","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":{"title":"1:1 Alex and Ruth","starts":"+7d 09:30","location":"Room 1"}},"edge":"One-to-one invite with no agenda"}},
+
+{"key":"w-027","account":"work","subject":"Accepted: Design critique (Wed, 2pm)","snippet":"Priya Raman accepted the design critique on {{+2d}}. Organiser: Maya Chen. No action needed.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Studio Calendar","email":"calendar@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":22,"text":"Priya Raman accepted: Design critique.\n\nWhen: {{+2d}}, 14:00 to 15:00\nWhere: Room 4\nOrganiser: Maya Chen\n\nNo action needed.","attachments":[]}
+],
+"expect":{"category":"calendar","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":{"title":"Design critique","starts":"+2d 14:00","location":"Room 4"}},"edge":"Acceptance notice from a colleague's response; informational only"}},
+
+{"key":"w-028","account":"work","subject":"[STUDIO-412] Priya Raman commented: Empty state copy","snippet":"Priya Raman commented on STUDIO-412: logged the spacing fix. The ticket closes once the PR merges.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Tracklane","email":"notify@tracklane.example"},"to":"alex@studio.example","cc":"","hoursAgo":1.8,"text":"Priya Raman commented on STUDIO-412 (Empty state copy):\n\nLogged the spacing fix. The ticket closes once the PR merges.\n\nView the ticket in Tracklane.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Issue tracker comment that does not ask Alex anything"}},
+
+{"key":"w-029","account":"work","subject":"[STUDIO-398] moved to Done by Dev Patel","snippet":"STUDIO-398 (Export icon sizes) is Done. Sprint 24 is at 9 of 11 items.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Tracklane","email":"notify@tracklane.example"},"to":"alex@studio.example","cc":"","hoursAgo":0.9,"text":"STUDIO-398 (Export icon sizes) moved to Done by Dev Patel.\n\nSprint 24: 9 of 11 items done.\n\nView the board in Tracklane.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Status change notification"}},
+
+{"key":"w-030","account":"work","subject":"[codehub] PR #412 merged into main: Update token names","snippet":"Dev Patel merged PR #412 (Update token names) into main. 9 files changed. No action needed.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Codehub","email":"notify@codehub.example"},"to":"alex@studio.example","cc":"","hoursAgo":3,"text":"Dev Patel merged PR #412 into main.\n\nUpdate token names\nChanges: 9 files, +74 -71\n\nNo action needed.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Merge notice on a PR Alex does not need to review"}},
+
+{"key":"w-031","account":"work","subject":"Maya Chen mentioned you in 'Homepage hero'","snippet":"Maya left the A and B comps in the top frame. Hero B crops the logo on mobile, bottom left.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Canvasly","email":"hello@canvasly.example"},"to":"alex@studio.example","cc":"","hoursAgo":14,"text":"Maya Chen mentioned you in a comment on Homepage hero:\n\n\"The A and B comps are in the top frame. Hero B crops the logo on mobile, check the bottom left.\"\n\nOpen the file in Canvasly to see the comment.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Mention notice that repeats a thread already waiting in the inbox"}},
+
+{"key":"w-032","account":"work","subject":"Pinglet daily digest: 14 new messages in #studio-design","snippet":"Top threads: Sam on roadmap slide 6 (3 replies), Maya on hero options (7 replies), Dev on icon sizes (done).","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Pinglet","email":"digest@pinglet.example"},"to":"alex@studio.example","cc":"","hoursAgo":7,"text":"Your daily digest for #studio-design\n\nTop threads:\n- Sam: roadmap slide 6 (3 replies)\n- Maya: hero options (7 replies)\n- Dev: icon sizes (done)\n\n14 new messages in total.\n\nManage digests in Pinglet settings.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Digest that summarises threads Alex already has elsewhere"}},
+
+{"key":"w-033","account":"work","subject":"Build passed on main (9f3c21a)","snippet":"Build #1182 passed on main. Commit 9f3c21a: Bump design tokens to 2.4. Tests: 412 passed.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Runline CI","email":"ci@runline.example"},"to":"alex@studio.example","cc":"","hoursAgo":0.4,"text":"Build #1182 passed on main.\n\nCommit 9f3c21a: Bump design tokens to 2.4\nDuration: 6m 12s\nTests: 412 passed\n\nNo action needed.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Passing build notice"}},
+
+{"key":"w-034","account":"work","subject":"Your weekly Canvasly summary: 38 comments, 6 approvals","snippet":"This week in Canvasly: 38 comments, 6 approvals, and 2 files shared with clients. Nothing needs you.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Canvasly","email":"hello@canvasly.example"},"to":"alex@studio.example","cc":"","hoursAgo":180,"text":"Your weekly summary\n\n38 comments\n6 approvals\n2 files shared with clients\n\nTop file: Homepage hero (14 comments)\n\nYou can change this summary in Canvasly settings.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Weekly activity summary from a design tool"}},
+
+{"key":"w-035","account":"work","subject":"Sprint 24 ends in 3 days, 3 items still open","snippet":"Sprint 24 ends {{+3d}}. Open items: STUDIO-405, STUDIO-409 and STUDIO-411. Move or close them before planning.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Tracklane","email":"notify@tracklane.example"},"to":"alex@studio.example","cc":"","hoursAgo":260,"text":"Sprint 24 ends {{+3d}}.\n\n3 items are still open: STUDIO-405, STUDIO-409 and STUDIO-411.\n\nMove them or close them in Tracklane before the planning meeting.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Sprint reminder; general status, not a request to Alex personally"}},
+
+{"key":"w-036","account":"work","subject":"Build failed on main (4ac9e10): web-app","snippet":"Build #1186 failed on main. Step e2e export-modal failed. Main is red and merges are blocked until it is fixed.","unread":true,"important":true,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Runline CI","email":"ci@runline.example"},"to":"alex@studio.example","cc":"","hoursAgo":2.2,"text":"Build #1186 failed on main.\n\nCommit 4ac9e10 by Dev Patel: Remove deprecated icon loader\nFailed step: e2e / export-modal\nError: expected 'Export' button to be visible\n\nMain is red. Merges are blocked until it is fixed.\n\nOpen the run in Runline CI to see the logs.","attachments":[]}
+],
+"expect":{"category":"notification","needsAction":true,"actionKind":"review","reason":"Build #1186 failed on main and blocks merges","due":"","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Failed build on the main branch; a review is needed to unblock the team"}},
+
+{"key":"w-037","account":"work","subject":"Security alert: high-severity advisory in imagekit-lite (web-app)","snippet":"High-severity advisory in imagekit-lite 2.3.1, used by web-app. Fix PR #419 is open. Review or accept risk by {{+5d}}.","unread":true,"important":true,"starred":true,"userLabels":[],
+"messages":[
+{"from":{"name":"Codehub Security","email":"security@codehub.example"},"to":"alex@studio.example","cc":"","hoursAgo":5.5,"text":"A high-severity advisory affects imagekit-lite 2.3.1, used in web-app.\n\nAdvisory: unsafe file path handling in the resize helper\nFix: upgrade to 2.3.4\nPull request with the fix: #419 (not yet reviewed)\n\nPlease review and merge the fix, or confirm that you accept the risk, by {{+5d}}.","attachments":[]}
+],
+"expect":{"category":"security","needsAction":true,"actionKind":"review","reason":"High-severity dependency advisory in web-app, fix PR #419 needs review","due":"+5d","important":true,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Security advisory with a fix PR waiting for review"}},
+
+{"key":"w-038","account":"work","subject":"Receipt from Vectorine: Team (monthly) $48.00","snippet":"Thanks for your payment. Vectorine Team (monthly): $48.00 USD, paid 3 Nov with the card ending 4421.","unread":false,"important":false,"starred":false,"userLabels":["Receipts"],
+"messages":[
+{"from":{"name":"Vectorine Billing","email":"billing@vectorine.example"},"to":"alex@studio.example","cc":"","hoursAgo":310,"text":"Thanks for your payment.\n\nVectorine Team (monthly)\nAmount paid: $48.00 USD\nDate: 3 Nov\nCard ending 4421\n\nA PDF receipt is attached. Manage billing in your Vectorine account.","attachments":[{"filename":"receipt-vectorine-nov.pdf","mimeType":"application/pdf","size":61234}]}
+],
+"expect":{"category":"finance","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"48.00","currency":"USD","merchant":"Vectorine","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Routine paid receipt"}},
+
+{"key":"w-039","account":"work","subject":"Invoice INV-20411 paid: Cloudbeam Hosting $212.40","snippet":"Invoice INV-20411 for October hosting is paid: $212.40 USD, card ending 4421, on 1 Nov. No action needed.","unread":false,"important":false,"starred":false,"userLabels":["Receipts"],
+"messages":[
+{"from":{"name":"Cloudbeam Billing","email":"billing@cloudbeam.example"},"to":"alex@studio.example","cc":"","hoursAgo":420,"text":"Invoice INV-20411 has been paid.\n\nAmount: $212.40 USD\nPeriod: October\nPaid with the card ending 4421 on 1 Nov.\n\nNo action needed.","attachments":[]}
+],
+"expect":{"category":"finance","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"212.40","currency":"USD","merchant":"Cloudbeam Hosting","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Paid invoice confirmation"}},
+
+{"key":"w-040","account":"work","subject":"Stockshot Library: receipt for 5 image credits ($29.00)","snippet":"Receipt for 5 image credits: $29.00 USD. Credits added to your team account on 30 Oct.","unread":false,"important":false,"starred":false,"userLabels":["Receipts"],
+"messages":[
+{"from":{"name":"Stockshot Receipts","email":"receipts@stockshot.example"},"to":"alex@studio.example","cc":"","hoursAgo":760,"text":"Thanks for your purchase.\n\nItem: 5 image credits\nTotal: $29.00 USD\nDate: 30 Oct\n\nCredits are added to your team account. The receipt is below.","attachments":[]}
+],
+"expect":{"category":"finance","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"29.00","currency":"USD","merchant":"Stockshot Library","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"One-off receipt"}},
+
+{"key":"w-041","account":"work","subject":"Your Noteflow receipt for October ($15.00)","snippet":"Noteflow Team, October: $15.00 USD, paid on 1 Oct. Receipt attached for your records.","unread":false,"important":false,"starred":false,"userLabels":["Receipts"],
+"messages":[
+{"from":{"name":"Noteflow Billing","email":"billing@noteflow.example"},"to":"alex@studio.example","cc":"","hoursAgo":1000,"text":"Thanks for your payment.\n\nNoteflow Team (monthly)\nAmount: $15.00 USD\nDate: 1 Oct\n\nThe receipt is attached for your records.","attachments":[{"filename":"receipt-noteflow-oct.pdf","mimeType":"application/pdf","size":42190}]}
+],
+"expect":{"category":"finance","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"15.00","currency":"USD","merchant":"Noteflow","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Monthly SaaS receipt"}},
+
+{"key":"w-042","account":"work","subject":"Mailroom Cloud receipt: $19.00","snippet":"Mailroom Cloud Starter, monthly: $19.00 USD, paid 1 Nov with the card ending 4421. Receipt attached.","unread":false,"important":false,"starred":false,"userLabels":["Receipts"],
+"messages":[
+{"from":{"name":"Mailroom Cloud","email":"billing@mailroomcloud.example"},"to":"alex@studio.example","cc":"","hoursAgo":1420,"text":"Receipt\n\nMailroom Cloud Starter (monthly)\nAmount: $19.00 USD\nDate: 1 Nov\nCard ending 4421\n\nThe PDF receipt is attached.","attachments":[{"filename":"receipt-mailroom-nov.pdf","mimeType":"application/pdf","size":38112}]}
+],
+"expect":{"category":"finance","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"19.00","currency":"USD","merchant":"Mailroom Cloud","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Old receipt sitting in the work account"}},
+
+{"key":"w-043","account":"work","subject":"Payment failed for Cloudbeam invoice INV-20498","snippet":"Payment of $312.75 failed. Update your card by {{+3d}} to avoid suspension of the staging server.","unread":true,"important":true,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Cloudbeam Billing","email":"billing@cloudbeam.example"},"to":"alex@studio.example","cc":"","hoursAgo":6.5,"text":"We could not take payment for invoice INV-20498.\n\nAmount due: $312.75 USD\nReason: card declined (the card ending 4421 has expired)\n\nPlease update your payment method by {{+3d}} to avoid suspension of the staging server.\n\nUpdate billing in the Cloudbeam dashboard.","attachments":[]}
+],
+"expect":{"category":"finance","needsAction":true,"actionKind":"pay","reason":"Cloudbeam payment of $312.75 failed, update card by {{+3d}}","due":"+3d","important":true,"facts":{"amount":"312.75","currency":"USD","merchant":"Cloudbeam Hosting","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Failed payment; the staging server is at risk of suspension"}},
+
+{"key":"w-044","account":"work","subject":"Your Canvasly Team plan renews on {{+5d}}","snippet":"Canvasly Team (12 seats, $96.00 USD) renews on {{+5d}}. Seat changes before renewal apply to the next invoice.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Canvasly Billing","email":"billing@canvasly.example"},"to":"alex@studio.example","cc":"","hoursAgo":74,"text":"Hi studio team,\n\nYour Canvasly Team plan (12 seats) renews on {{+5d}}.\n\nAmount: $96.00 USD (monthly billing, 12 seats at $8)\nPlan: Team\n\nSeat changes before renewal apply to the next invoice. Manage your plan in Canvasly settings.\n\nCanvasly Billing","attachments":[]}
+],
+"expect":{"category":"subscription","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"96.00","currency":"USD","merchant":"Canvasly","renewsOn":"+5d","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Renewal notice in five days; no action unless seats change"}},
+
+{"key":"w-045","account":"work","subject":"Tracklane is raising seat prices from January","snippet":"From 1 January, Tracklane Business seats move from $18 to $22 per user, per month. Your price is locked until March.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Tracklane","email":"hello@tracklane.example"},"to":"alex@studio.example","cc":"","hoursAgo":330,"text":"Hello,\n\nFrom 1 January, Tracklane Business seats move from $18 to $22 per user, per month.\n\nYour current price is locked until your annual renewal in March. No change is needed now.\n\nThe Tracklane team","attachments":[]}
+],
+"expect":{"category":"subscription","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"Tracklane","renewsOn":"","trialEndsOn":"","priceChange":"+$4 per seat per month from 1 Jan","trip":null,"package":null,"event":null},"edge":"Price increase notice that does not change anything today"}},
+
+{"key":"w-046","account":"work","subject":"Your Vectorine Pro trial ends in 2 days","snippet":"Your Vectorine Pro trial ends {{+2d}}. Change plans before then or it moves to Pro at $79.00 per month.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Vectorine Billing","email":"billing@vectorine.example"},"to":"alex@studio.example","cc":"","hoursAgo":36,"text":"Your free trial of Vectorine Pro ends {{+2d}}.\n\nAfter that, the trial converts to Pro at $79.00 per month unless you change plans before then.\n\nPro includes the shared libraries and the brand kit. The Team plan is $48.00 per month.\n\nVectorine","attachments":[]}
+],
+"expect":{"category":"subscription","needsAction":true,"actionKind":"review","reason":"Decide on Vectorine Pro before the trial ends {{+2d}}","due":"+2d","important":false,"facts":{"amount":"79.00","currency":"USD","merchant":"Vectorine","renewsOn":"","trialEndsOn":"+2d","priceChange":"","trip":null,"package":null,"event":null},"edge":"Trial ending soon; charge starts automatically unless Alex chooses"}},
+
+{"key":"w-047","account":"work","subject":"A Codehub Team seat was released","snippet":"The seat for Noor Haddad was released after 30 days without a login. Your plan now has 9 active seats.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Codehub Billing","email":"billing@codehub.example"},"to":"alex@studio.example","cc":"","hoursAgo":880,"text":"Hello,\n\nThe seat for Noor Haddad was released after 30 days without a login. Your Codehub Team plan now has 9 active seats.\n\nNo action is needed. You can add the seat again at any time.","attachments":[]}
+],
+"expect":{"category":"subscription","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"Codehub","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Seat change notice on a work tool"}},
+
+{"key":"w-048","account":"work","subject":"Kerning Club #142: the year of the variable font","snippet":"This week: variable fonts in small studios, a note on kerning pairs for Greek, and five picks from the archive.","unread":true,"important":false,"starred":false,"userLabels":["News"],
+"messages":[
+{"from":{"name":"The Kerning Club","email":"hello@kerningclub.example"},"to":"alex@studio.example","cc":"","hoursAgo":52,"text":"Kerning Club #142\n\nThis week: variable fonts in small studios, a note on kerning pairs for Greek, and five picks from the archive.\n\nIn the studio: how a three-person team moved a whole brand to variable axes in six weeks.\n\nPicks: a free grotesk, a serif for long reads, and a monospace that finally has a bold.\n\nThanks for reading.\n\nThe Kerning Club","attachments":[],"unsubscribe":"https://kerningclub.example/unsub","html":"<h2>Kerning Club #142</h2><p>This week: variable fonts in small studios, a note on kerning pairs for Greek, and five picks from the archive.</p><p><a href=\"https://kerningclub.example/issue/142\">Read online</a></p>"}
+],
+"expect":{"category":"newsletter","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Design newsletter"}},
+
+{"key":"w-049","account":"work","subject":"Issue 88: variable fonts in production, and a note on licensing","snippet":"Long read on shipping variable fonts, plus a short guide to reading font licences without a lawyer.","unread":false,"important":false,"starred":false,"userLabels":["News"],
+"messages":[
+{"from":{"name":"Type & Tone","email":"notes@typeandtone.example"},"to":"alex@studio.example","cc":"","hoursAgo":1310,"text":"Type & Tone, Issue 88\n\nLong read: shipping variable fonts in production, what breaks and what does not.\n\nA short guide to reading font licences without a lawyer. Web, app, print and embedding are separate lines in most contracts.\n\nSee you next issue.\n\nType & Tone","attachments":[],"unsubscribe":"https://typeandtone.example/unsubscribe"}
+],
+"expect":{"category":"newsletter","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Newsletter that mentions licences; it is reading material, not a request"}},
+
+{"key":"w-050","account":"work","subject":"Grid Notes weekly: 5 layouts that broke on mobile","snippet":"Five real layouts that broke at 375px, how they were fixed, and the one CSS rule we now use on every project.","unread":false,"important":false,"starred":false,"userLabels":["News"],
+"messages":[
+{"from":{"name":"Grid Notes","email":"team@gridnotes.example"},"to":"alex@studio.example","cc":"","hoursAgo":193,"text":"Grid Notes weekly\n\nFive real layouts that broke at 375px, how each was fixed, and the one CSS rule we now use on every project.\n\nReaders sent in more examples. Three made the cut this week.\n\nGrid Notes team","attachments":[],"unsubscribe":"https://gridnotes.example/unsubscribe"}
+],
+"expect":{"category":"newsletter","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Design newsletter with a practical tip"}},
+
+{"key":"w-051","account":"work","subject":"Brief Notes: the design jobs board, this week","snippet":"Twelve design roles this week, from product studios to in-house teams. Salary ranges shown where posted.","unread":true,"important":false,"starred":false,"userLabels":["News"],
+"messages":[
+{"from":{"name":"Brief Notes","email":"hi@briefnotes.example"},"to":"alex@studio.example","cc":"","hoursAgo":26,"text":"Brief Notes\n\nThis week on the design jobs board: twelve roles, from product studios to in-house teams.\n\nSalary ranges are shown where they were posted.\n\nSee all roles on the site.\n\nBrief Notes","attachments":[],"unsubscribe":"https://briefnotes.example/unsub"}
+],
+"expect":{"category":"newsletter","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Job board newsletter; no application is requested of Alex"}},
+
+{"key":"w-052","account":"work","subject":"Last chance: 30% off tents until Sunday","snippet":"Our spring tent range is 30% off until Sunday. Free shipping on orders over $80. Shop the sale now.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Harbourline Outdoors","email":"offers@harbourline.example"},"to":"alex@studio.example","cc":"","hoursAgo":11,"text":"Last chance to save\n\nOur spring tent range is 30% off until Sunday.\n\nFree shipping on orders over $80.\n\nShop the sale now at harbourline.example.","attachments":[],"unsubscribe":"https://harbourline.example/unsubscribe"}
+],
+"expect":{"category":"promotion","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Retail promotion with a deadline that does not need a response"}},
+
+{"key":"w-053","account":"work","subject":"Your Brightwell reward: a free bag of beans","snippet":"You have a free 250g bag of beans waiting. Show this email at any Brightwell shop to claim it.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Brightwell Coffee","email":"hello@brightwell.example"},"to":"alex@studio.example","cc":"","hoursAgo":530,"text":"Hi Alex,\n\nYou have a free 250g bag of beans waiting. Show this email at any Brightwell shop to claim it.\n\nThanks for being a regular.\n\nBrightwell Coffee","attachments":[],"unsubscribe":"https://brightwell.example/unsub"}
+],
+"expect":{"category":"promotion","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Loyalty promotion"}},
+
+{"key":"w-054","account":"work","subject":"FYI: power test on {{+9d}}, Level 2 closed","snippet":"The building runs a power test on {{+9d}} from 7am to 9am. Level 2 is closed, so print room and back desks are out.","unread":true,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Jordan Liu","email":"jordan@studio.example"},"to":"all@studio.example","cc":"","hoursAgo":44,"text":"Heads up, everyone.\n\nThe building runs a power test on {{+9d}} between 7am and 9am. Level 2 will be closed, so the print room and the back desks are out.\n\nNo action needed. Plan around it if you have a morning deadline.\n\nJordan","attachments":[]}
+],
+"expect":{"category":"work","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Office notice sent to a list; informational"}},
+
+{"key":"w-055","account":"work","subject":"FYI: Q3 portfolio deck moved to the archive folder","snippet":"Moved the Q3 portfolio deck to Archive, Portfolio, 2026. Old links still work. No reply needed.","unread":false,"important":false,"starred":false,"userLabels":[],
+"messages":[
+{"from":{"name":"Maya Chen","email":"maya@studio.example"},"to":"alex@studio.example","cc":"","hoursAgo":1500,"text":"Hi Alex,\n\nI moved the Q3 portfolio deck to Archive, Portfolio, 2026. Old links still work.\n\nNo reply needed.\n\nMaya","attachments":[]}
+],
+"expect":{"category":"work","needsAction":false,"actionKind":"none","reason":"","due":"","important":false,"facts":{"amount":"","currency":"","merchant":"","renewsOn":"","trialEndsOn":"","priceChange":"","trip":null,"package":null,"event":null},"edge":"Colleague FYI with explicit no-reply note"}}
+]

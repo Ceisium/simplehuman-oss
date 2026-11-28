@@ -1,0 +1,33 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "allowJs": true,
+    "paths": {
+      "@/lib/auth-client": [
+        "./src/lib/auth-client.ts"
+      ],
+      "@/*": [
+        "./src/ui/*"
+      ],
+      "next/image": [
+        "./src/components/Image.tsx"
+      ]
+    },
+    "types": [
+      "@cloudflare/workers-types",
+      "node"
+    ]
+  },
+  "include": [
+    ".astro/types.d.ts",
+    "src/**/*"
+  ],
+  "exclude": [
+    "dist",
+    "node_modules",
+    "src/ui",
+    "src/core"
+  ]
+}
