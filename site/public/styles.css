@@ -96,7 +96,7 @@ main:focus { outline: none; }
 
 .container {
   width: 100%;
-  max-width: 980px;
+  max-width: 1240px;
   margin-inline: auto;
   padding-inline: 24px;
 }
@@ -121,6 +121,20 @@ main:focus { outline: none; }
   text-decoration: none;
 }
 .brand img { width: 24px; height: 24px; }
+.header-actions { display: flex; align-items: center; gap: 8px; }
+.header-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  text-decoration: none;
+  transition: color .15s;
+}
+.header-link:hover { color: var(--foreground); }
 
 /* Controls */
 .button {
@@ -191,37 +205,49 @@ main:focus { outline: none; }
   text-decoration-color: var(--foreground);
 }
 
-/* Main single-fold hero */
-main { flex: 1; display: flex; flex-direction: column; }
+/* Main single-fold hero: centred copy, the screenshot runs off the bottom. */
+main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
 
 .hero {
-  padding-block: 14px 16px;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: clamp(28px, 7vh, 96px);
 }
 .hero h1 {
   margin: 0;
-  font: 400 clamp(1.75rem, 2.85vw, 2.45rem)/1.14 "Geist Pixel Square", Geist, ui-sans-serif, system-ui, sans-serif;
-  letter-spacing: -0.02em;
+  max-width: 26ch;
+  font: 400 clamp(2.25rem, 4.2vw, 4.5rem)/1.06 "Geist Pixel Square", Geist, ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.025em;
   font-synthesis: none;
   text-wrap: balance;
 }
 .lead {
-  margin: 10px 0 0;
+  margin: clamp(14px, 2.2vh, 22px) 0 0;
+  max-width: 46ch;
   color: var(--muted-foreground);
-  font-size: 16px;
+  font-size: clamp(16px, 1.3vw, 19px);
   line-height: 1.5;
+  text-wrap: balance;
 }
 .hero-actions {
-  margin-top: 18px;
+  margin-top: clamp(20px, 3.4vh, 32px);
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
   gap: 8px 12px;
 }
 
 .shot {
-  margin-top: 22px;
+  width: 100%;
+  margin-top: clamp(32px, 6vh, 72px);
   border: 1px solid var(--border);
-  border-radius: calc(var(--radius) + 4px);
+  border-bottom: 0;
+  border-radius: calc(var(--radius) + 6px) calc(var(--radius) + 6px) 0 0;
   overflow: hidden;
   background: var(--card);
   box-shadow: var(--shadow);
@@ -229,6 +255,12 @@ main { flex: 1; display: flex; flex-direction: column; }
 .shot img {
   width: 100%;
   height: auto;
+}
+
+/* One screen on desktop: the page never scrolls, the shot fills what is left. */
+@media (min-height: 560px) {
+  body.fold { height: 100svh; overflow: hidden; }
+  .fold .shot { flex: 1; min-height: 160px; }
 }
 
 /* Not-found layout */
@@ -291,13 +323,13 @@ main { flex: 1; display: flex; flex-direction: column; }
 
 @media (max-width: 640px) {
   .container { padding-inline: 16px; }
-  .hero { padding-block: 22px 28px; }
+  .hero { padding-top: 28px; }
+  .hero h1 { font-size: 2.1rem; }
   .lead { font-size: 15px; margin-top: 12px; }
   .hero-actions { margin-top: 20px; }
-  .text-link { margin-left: 0; padding-inline: 0; }
+  .text-link { margin-left: 0; }
   .shot { margin-top: 24px; }
   /* Crop the desktop shot so the mail list stays readable on a phone. */
-  .shot { max-height: 380px; }
   .shot img { width: 820px; max-width: none; }
   .footer-row {
     border-top: 1px solid var(--border);
